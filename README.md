@@ -2826,9 +2826,10 @@ not end while it plays.
 
 ## 📌 Project Status — Active
 
-The project is in active development. **6.8.5** (Find Stations) is in production on Google Play;
-**6.9**, with the improved reconnect and resume, is in internal testing and follows it. Each change goes through
-internal testing first.
+The project is in active development. **6.9.3** is in production on Google Play since 08.12.2026: the improved
+reconnect and resume, on/off switches for track covers and station logos, and a new speaker icon. Coming
+next: covers taken from the record the song comes from rather than a compilation, and the album
+title in the app, over Bluetooth and in Android Auto. Each change goes through internal testing first.
 
 **The Windows port is done.** The same C# codebase and the same LibVLC engine run on Windows 11 —
 equalizer, metadata, cover art, skins and the sleep timer included, plus a real VU meter that measures
