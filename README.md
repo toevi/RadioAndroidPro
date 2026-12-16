@@ -1,7 +1,7 @@
 📻 RadioAndroid PRO
 > 📄 **License:** This documentation is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to read, share and reuse with attribution. This repository is documentation only and contains no application source code.
 ---
-> 🌐 **[Project Website & Google Play → toevi.github.io/RadioAndroidPro](https://toevi.github.io/RadioAndroidPro/)**
+> 🌐 **[Project Website & Google Play → tmfgroup.dev/RadioAndroidPro](https://tmfgroup.dev/RadioAndroidPro/)**
 --- 
 
 ## Get it
@@ -12,9 +12,9 @@
 | **Windows 11** (x64) — RadioA for Windows | [![Get it from the Microsoft Store](https://img.shields.io/badge/Microsoft_Store-get_it-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NJPCB908XPS) |
 | **Linux** (amd64, `.deb`) — RadioA for Linux | [![Download from GitHub Releases](https://img.shields.io/badge/GitHub_Releases-download_.deb-2E9E5B?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/toevi/RadioA-Linux/releases/latest) |
 
-The Windows edition is called **RadioA for Windows** in the Microsoft Store, the only place to get it. Its page: <https://toevi.github.io/RadioAndroid-Windows/>
+The Windows edition is called **RadioA for Windows** in the Microsoft Store, the only place to get it. Its page: <https://tmfgroup.dev/RadioAndroid-Windows/>
 
-The Linux edition is called **RadioA for Linux**, first installed as a `.deb` package from its GitHub Releases, then updated through its own APT repository. Its page: <https://toevi.github.io/RadioA-Linux/>
+The Linux edition is called **RadioA for Linux**, first installed as a `.deb` package from its GitHub Releases, then updated through its own APT repository. Its page: <https://tmfgroup.dev/RadioA-Linux/>
 
 ---
 
@@ -102,8 +102,8 @@ That is the real technical challenge — and the reason stream stability require
 | 📱 Android phones & tablets | Android 8 and newer (API 26+), `targetSdk` 36; the test matrix runs Android 8, 9, 10, 11, 12, 16 and 17 |
 | 📺 TV | Not an Android TV app: there is no TV launcher entry. A TV works as a sound output through Chromecast, the way a Bluetooth speaker does; it plays the sound and shows the logo, station, song and cover, and the phone stays the player |
 | 🖥 Android Desktop | Supported — large-screen layout scales correctly |
-| 🪟 Windows 11 only (x64) | **Port done** — same C# / .NET MAUI codebase with the LibVLC engine: 10-band equalizer, ICY metadata, cover art, skins, sleep timer and a real VU meter that measures the sound the app plays. Windows 10 is not supported. The Android car and phone layer (Android Auto, Bluetooth media session, cellular fallback) does not apply on the desktop. **In the Microsoft Store as RadioA for Windows** — [get it](https://apps.microsoft.com/detail/9NJPCB908XPS) · [Windows page](https://toevi.github.io/RadioAndroid-Windows/). |
-| 🐧 Linux (amd64, `.deb`) | **Released** — the same playback engine with its own desktop interface (Avalonia) and LibVLC from the system repositories: 10-band equalizer, ICY metadata, cover art, skins, sleep timer and a real VU meter that measures the sound the app plays. Tested on Linux Mint 22.3. The Android car and phone layer does not apply on the desktop. **RadioA for Linux** — [download](https://github.com/toevi/RadioA-Linux/releases/latest) · [Linux page](https://toevi.github.io/RadioA-Linux/). |
+| 🪟 Windows 11 only (x64) | **Port done** — same C# / .NET MAUI codebase with the LibVLC engine: 10-band equalizer, ICY metadata, cover art, skins, sleep timer and a real VU meter that measures the sound the app plays. Windows 10 is not supported. The Android car and phone layer (Android Auto, Bluetooth media session, cellular fallback) does not apply on the desktop. **In the Microsoft Store as RadioA for Windows** — [get it](https://apps.microsoft.com/detail/9NJPCB908XPS) · [Windows page](https://tmfgroup.dev/RadioAndroid-Windows/). |
+| 🐧 Linux (amd64, `.deb`) | **Released** — the same playback engine with its own desktop interface (Avalonia) and LibVLC from the system repositories: 10-band equalizer, ICY metadata, cover art, skins, sleep timer and a real VU meter that measures the sound the app plays. Tested on Linux Mint 22.3. The Android car and phone layer does not apply on the desktop. **RadioA for Linux** — [download](https://github.com/toevi/RadioA-Linux/releases/latest) · [Linux page](https://tmfgroup.dev/RadioA-Linux/). |
 | 🚗 Android Auto | Tested and passed Google Play AA review |
 | 🚙 Android Automotive OS | Port abandoned — technical implementation complete but incompatible with Google Play Automotive Android content policy (see section below) |
 | 🎵 Bluetooth devices | Headphones, speakers, car head units, steering wheel controls, HiFi receivers — any BT device that uses Android media session. A Hi-Fi amplifier with built-in Bluetooth controls the app the same way as headphones or the steering-wheel buttons in a car, so its **remote control** does next / previous station and play / stop. Wear OS watches not supported. |
@@ -2719,6 +2719,30 @@ so it has to be set explicitly. Then smoke-test on a device before uploading.
 obfuscation and shrinking for an app with more than 10 MB of DEX, so 6.7.6 also turned R8 optimisation back
 on, after the same scripted matrix (Android 8, 9, 10, 11, 12, 16, 17) ran clean.
 
+**Update, December 2026 — when Play Console stops reading `r8.json`.** For 6.9.3 (versionCode 140) the
+console showed optimisation / obfuscation / shrinking as 54 / 29 / 56 %, exactly what Google's own
+`android analyze` command (Android CLI 1.1) reports from the `r8.json` inside the bundle. From
+versionCode 141 on, the same console shows **"Low", "–" / 6 % / "–", R8 configuration "–"** — and nothing
+in the build explains it: 140 and 141 have byte-identical `classes*.dex`, mapping file and `r8.json`.
+What was tried and changed nothing: a clean rebuild, a newer R8 in the same minor line (9.4.38 instead
+of the SDK's 9.4.17, because Google asks for "the latest patch version"), a library update with a new
+Visual Studio. Finally 6.10.3 (145) and 6.10.4 (146) are byte-identical in dex, mapping and `r8.json`,
+and both read "Low / 6 %".
+
+The 6 % is not random. `android analyze` prints a second figure, **"Mapping Obfuscation"** (6.82 % for
+145 and 146), computed from the mapping file alone, and that is what the console shows. So the console
+behaves as if it had fallen back from `r8.json` to the mapping file; `android analyze` also reports
+"AGP Version: N/A" for every .NET build, and whether the console now wants that field is unknown.
+
+**What to do if you see the same.** Run `android analyze <your.aab>` first: if its `Stats` line is at
+or above 25 % in each column, your build is doing what Google asks and the reading is on their side. Do
+**not** edit the `version` field of `r8.json` or invent an AGP version to coax the console — that is
+falsifying build metadata. Keep the analyze output and a screenshot of the console card for each
+version, and report it through Play Console help (Android vitals → code optimisation); this was
+reported in December 2026 and passed to Google's technical team, with no answer yet. The requirement
+applies to apps with more than 10 MB of DEX; this one is just under it, so the reading does not block
+an update here.
+
 ---
 
 ### 15. A singleton subscription leaks the whole previous activity
@@ -2756,7 +2780,7 @@ before guessing where the size went**, and build every release artifact from a c
 2025–2026
 
 Support the author: [buycoffee.to/toevi](https://buycoffee.to/toevi)
-🌐 [toevi.github.io/RadioAndroidPro](https://toevi.github.io/RadioAndroidPro/)
+🌐 [tmfgroup.dev/RadioAndroidPro](https://tmfgroup.dev/RadioAndroidPro/)
 
 ---
 
@@ -2835,12 +2859,12 @@ title in the app, over Bluetooth and in Android Auto. Each change goes through i
 equalizer, metadata, cover art, skins and the sleep timer included, plus a real VU meter that measures
 the sound the app plays rather than a simulation. It targets Windows 11 only; Windows 10 is not
 supported. It is in the Microsoft Store as **RadioA for Windows**: <https://apps.microsoft.com/detail/9NJPCB908XPS>; the Windows page is
-<https://toevi.github.io/RadioAndroid-Windows/>.
+<https://tmfgroup.dev/RadioAndroid-Windows/>.
 
 **There is a Linux version too.** The same playback engine runs on Linux with its own desktop interface
 (Avalonia instead of .NET MAUI), as a `.deb` package tested on Linux Mint 22.3. It is **RadioA for Linux**:
 <https://github.com/toevi/RadioA-Linux/releases/latest>; the Linux page is
-<https://toevi.github.io/RadioA-Linux/>.
+<https://tmfgroup.dev/RadioA-Linux/>.
 
 ---
 
