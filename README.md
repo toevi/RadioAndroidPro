@@ -2081,26 +2081,28 @@ Between Visual Studio 2026 for development and Android Studio for extended emula
 
 ### Core (all platforms)
 
+*Versions as of update 6.10.x (6.10.3 onwards); 6.9.3 and older were built on MAUI 10.0.100, CommunityToolkit 15.0.1, LibVLCSharp 3.10.1 and Media3 1.10.1.1.*
+
 | Package | Version | Purpose |
 |---|---|---|
-| `Microsoft.Maui.Controls` | 10.0.100 | .NET MAUI UI framework |
-| `Microsoft.Maui.Essentials` | 10.0.100 | Platform APIs (Connectivity, Preferences, etc.) |
-| `Microsoft.Maui.Graphics` | 10.0.100 | Drawing and graphics primitives |
-| `Microsoft.Maui.Resizetizer` | 10.0.100 | SVG → platform icon/splash generation |
-| `Microsoft.Extensions.Logging.Debug` | 10.0.11 | Debug logging |
-| `CommunityToolkit.Maui` | 15.0.1 | MAUI community extensions |
-| `LibVLCSharp` | 3.10.1 | C# bindings for LibVLC audio engine |
+| `Microsoft.Maui.Controls` | 10.0.130 | .NET MAUI UI framework |
+| `Microsoft.Maui.Essentials` | 10.0.130 | Platform APIs (Connectivity, Preferences, etc.) |
+| `Microsoft.Maui.Graphics` | 10.0.130 | Drawing and graphics primitives |
+| `Microsoft.Maui.Resizetizer` | 10.0.130 | SVG → platform icon/splash generation |
+| `Microsoft.Extensions.Logging.Debug` | 10.0.16 | Debug logging |
+| `CommunityToolkit.Maui` | 16.0.0 | MAUI community extensions |
+| `LibVLCSharp` | 3.10.2 | C# bindings for LibVLC audio engine |
 
 ### Android-only
 
 | Package | Version | Purpose |
 |---|---|---|
 | `VideoLAN.LibVLC.Android` | 3.7.0-beta | Native LibVLC library (`.so` binaries for ARM and x86_64). **Beta is intentional** — it is the only build with the 16 KB ELF page alignment Google Play requires; 3.6.5 is 4 KB. Google Play accepts and distributes it without issues. |
-| `LibVLCSharp` | 3.10.1 | C# bindings for LibVLC — the only VLC wrapper used in this project |
-| `LibVLCSharp.Android.AWindowModern` | 3.10.1 | Android surface/window integration for LibVLC |
-| `Xamarin.AndroidX.Media3.ExoPlayer` + `.Hls` | 1.10.1.1 | Plays HLS (`.m3u8`) streams — see the hybrid engine above |
+| `LibVLCSharp` | 3.10.2 | C# bindings for LibVLC — the only VLC wrapper used in this project |
+| `LibVLCSharp.Android.AWindowModern` | 3.10.2 | Android surface/window integration for LibVLC |
+| `Xamarin.AndroidX.Media3.ExoPlayer` + `.Hls` | 1.11.1 | Plays HLS (`.m3u8`) streams — see the hybrid engine above |
 | `Xamarin.AndroidX.Media` | 1.8.0.1 | `MediaBrowserServiceCompat` — required for Android Auto |
-| `Xamarin.AndroidX.Lifecycle.*` | 2.11.0.1 | Must be explicitly pinned — see below |
+| `Xamarin.AndroidX.Lifecycle.*` | 2.11.0.1 | Must be explicitly pinned — see below  Stays on 2.11.0.1 on purpose: 2.11.1 pulls in kotlinx-serialization 1.13.0, on which the SDK's R8 9.4.17 fails on Windows (`InvalidPathException`) |
 | `Xamarin.AndroidX.SavedState.SavedState.Ktx` | 1.5.0.1 | SavedState Kotlin extensions (AndroidX dependency) |
 
 > ⚠️ **AndroidX.Lifecycle version pinning — required for build**
@@ -2819,8 +2821,14 @@ The deep dives above were written up to 6.6.7. These came after it.
 | 29.10 | 6.7.23 | Legal Notice in Help; second audit: release builds write no logs, privacy policy updated |
 | 29.10 | 6.7.23 | Notification tone on every title change, Android 14 and older (GitHub issue #3) |
 | 30.10 | 6.8.0 | Station editor: saving under its own name, renaming onto another station, leaving during the URL check; a one-time notice about RadioA for Windows |
+| 10.12 | 6.10.0 | Covers taken from the record the song comes from, not a compilation; album title in the app, over Bluetooth and in Android Auto; a second meter in Vintage |
+| 11.12 | 6.10.0 | One key design in every screen; Chromecast no longer loses covers after Next; a phone call during a reconnect keeps the audio focus; skins Brown and Black replace Forest and Night |
+| 11.12 | 6.10.0 | A network outage of the station-logo directory was cached as "no logo" for 7 days |
+| 12.12 | 6.10.3 | **Help closed the app on Android 8:** a card taller than the GPU texture limit (8192 px) kills the process on API 26–27; the card is split and the layer dropped there |
+| 12.12 | 6.10.3 | Library update: MAUI 10.0.130, CommunityToolkit 16.0.0, LibVLCSharp 3.10.2, Media3 1.11.1 |
+| 16.12 | 6.10.4 | Picking the Custom skin scrolls the settings drawer to its colour sliders, which used to open below the screen |
 
-Versions reach Google Play through internal testing first, so the listing can be behind this table.
+Versions reach Google Play through internal testing first, so the listing can be behind this table. The 6.10.x rows describe the update that follows 6.9.3; until it is published, the store still has 6.9.3.
 
 ### 6.8 – 6.9: a station search, and a second pass over reconnecting
 
@@ -2850,10 +2858,11 @@ not end while it plays.
 
 ## 📌 Project Status — Active
 
-The project is in active development. **6.9.3** is in production on Google Play since 08.12.2026: the improved
-reconnect and resume, on/off switches for track covers and station logos, and a new speaker icon. Coming
-next: covers taken from the record the song comes from rather than a compilation, and the album
-title in the app, over Bluetooth and in Android Auto. Each change goes through internal testing first.
+The project is in active development. **6.9.3** is in production on Google Play since 08.12.2026. The
+next update, **6.10.x** (6.10.4 at the time of writing), is in internal testing and goes to production
+next: covers taken from the record the song comes from rather than a compilation, the album title in the
+app, over Bluetooth and in Android Auto, one key design across the app, updated libraries, and a fix for
+Help closing the app on Android 8. Each change goes through internal testing first.
 
 **The Windows port is done.** The same C# codebase and the same LibVLC engine run on Windows 11 —
 equalizer, metadata, cover art, skins and the sleep timer included, plus a real VU meter that measures
