@@ -2745,6 +2745,17 @@ reported in December 2026 and passed to Google's technical team, with no answer 
 applies to apps with more than 10 MB of DEX; this one is just under it, so the reading does not block
 an update here.
 
+**It is not .NET, and it is not only us (17 December 2026).** The same change is tracked publicly in
+[dotnet/android#14211](https://github.com/dotnet/android/issues/14211): since about 15 December 2026
+developers on .NET 10 and .NET 11 (R8 9.4.17 and 9.5.26) see the console ignore a valid `r8.json` and
+show only the mapping-based figure (3–5 %) with dashes elsewhere, while earlier uploads of the same code
+were read correctly. A .NET for Android maintainer reproduced it with a plain Kotlin / Jetpack Compose
+app built by AGP 9.5.3 and R8 9.5.29 — no .NET at all — and got 15 % in the console against 57 % in
+`r8.json`; adding the AGP `app-metadata.properties` to the bundle changed nothing, so the missing AGP
+version is not the cause. Native Kotlin developers report the same in that thread. A second app of ours
+built the same way (AndroidMD, 1.2) reads 4 % in the console against 53 / 51 / 28 % in `r8.json`. Until
+Google fixes the reading, there is nothing to change in the build.
+
 ---
 
 ### 15. A singleton subscription leaks the whole previous activity
