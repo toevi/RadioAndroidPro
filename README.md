@@ -2839,7 +2839,7 @@ The deep dives above were written up to 6.6.7. These came after it.
 | 12.12 | 6.10.3 | Library update: MAUI 10.0.130, CommunityToolkit 16.0.0, LibVLCSharp 3.10.2, Media3 1.11.1 |
 | 16.12 | 6.10.4 | Picking the Custom skin scrolls the settings drawer to its colour sliders, which used to open below the screen |
 
-Versions reach Google Play through internal testing first, so the listing can be behind this table. The 6.10.x rows describe the update that follows 6.9.3; until it is published, the store still has 6.9.3.
+Versions reach Google Play through internal testing first, so the listing can be behind this table. 6.10.4 is on Google Play since 18.12.2026.
 
 ### 6.8 – 6.9: a station search, and a second pass over reconnecting
 
@@ -2867,13 +2867,13 @@ not end while it plays.
 
 ---
 
-## 📌 Project Status — Active
+## 📌 Project Status — Maintained
 
-The project is in active development. **6.9.3** is in production on Google Play since 08.12.2026. The
-next update, **6.10.x** (6.10.4 at the time of writing), is in internal testing and goes to production
-next: covers taken from the record the song comes from rather than a compilation, the album title in the
-app, over Bluetooth and in Android Auto, one key design across the app, updated libraries, and a fix for
-Help closing the app on Android 8. Each change goes through internal testing first.
+**6.10.4** is in production on Google Play since 18.12.2026: covers taken from the record the song comes
+from rather than a compilation, the album title in the app, over Bluetooth and in Android Auto, one key
+design across the app, updated libraries, and a fix for Help closing the app on Android 8. 6.10.4 is the
+final feature set of the Android app: from here on it receives bug fixes and library updates only. Each
+change still goes through internal testing first.
 
 **The Windows port is done.** The same C# codebase and the same LibVLC engine run on Windows 11 —
 equalizer, metadata, cover art, skins and the sleep timer included, plus a real VU meter that measures
