@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Benutzerhandbuch (Deutsch)</title>
+<meta name="description" content="Benutzerhandbuch für RadioAndroid auf Android auf Deutsch: Sender hinzufügen, Equalizer, PLS-Listen, Android Auto, Bluetooth und Wiederverbindung."/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=1"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Sprache">
+    <a href="../es/index.html">ES</a><span class="on">DE</span><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><a href="../pl/index.html">PL</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Benutzerhandbuch</h1>
+  <p>Alles, was die Internetradio-App für Android kann, Schritt für Schritt erklärt.</p>
+  <div class="note">Aus dem Englischen übersetzt. Die App selbst ist englisch, deshalb stehen die Namen der Schaltflächen hier so, wie du sie auf dem Bildschirm siehst (zum Beispiel <b>Find Stations</b> oder <b>Save Station</b>). Dieses Handbuch gilt für die Android-Version; die Versionen für Windows und Linux haben eine eigene Hilfe.</div>
+</header>
+
+<main>
+<div class="toc" id="inhalt">
+  <h2>Inhalt</h2>
+  <h3>SENDER</h3>
+  <a href="#willkommen">• Willkommen</a>
+  <a href="#hinzufuegen">• Radiosender hinzufügen</a>
+  <a href="#adresse">• Stream-Adresse: was funktioniert</a>
+  <a href="#verwalten">• Sender verwalten (Editor)</a>
+  <a href="#liste">• Bedienelemente der Senderliste</a>
+  <a href="#player">• Bedienelemente des Players</a>
+  <a href="#sleep">• Sleep-Timer</a>
+  <h3>KLANG &amp; PLAYLISTS</h3>
+  <a href="#equalizer">• 10-Band-Equalizer</a>
+  <a href="#pls">• PLS: speichern, laden, teilen</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>AUSSEHEN</h3>
+  <a href="#aussehen">• Hintergründe, Design und Player-Stil</a>
+  <a href="#vu">• VU-Meter</a>
+  <h3>WO DAS RADIO SPIELT</h3>
+  <a href="#cover">• Cover (Senderlogo und Album)</a>
+  <a href="#hintergrund">• Wiedergabe im Hintergrund</a>
+  <a href="#bluetooth">• Bluetooth</a>
+  <a href="#android-auto">• Android Auto und Automodus</a>
+  <a href="#sprache">• Sender per Sprache finden</a>
+  <a href="#tv">• TV (Chromecast)</a>
+  <h3>MEHR</h3>
+  <a href="#verbindung">• Stream-Schutz und Wiederverbindung</a>
+  <a href="#rechtliches">• Rechtlicher Hinweis</a>
+  <a href="#unterstuetzen">• RadioAndroid unterstützen</a>
+  <a href="#technik">• Technik und Kompatibilität</a>
+</div>
+
+<section id="willkommen">
+  <h2>Willkommen!</h2>
+  <p>Mit RadioAndroid hörst du Internetradiosender, verwaltest eigene Playlists und genießt guten Klang mit einem 10-Band-Equalizer.</p>
+  <p class="lead">Beim ersten Start fragt Android, ob die App Benachrichtigungen senden darf. Das Radio funktioniert in beiden Fällen: Hintergrundwiedergabe, Android Auto und die Player-Karte im Benachrichtigungsfeld hängen nicht davon ab.</p>
+  <p class="lead">Unter Android 8–9 fragt die App außerdem nach Speicherzugriff – nötig zum Speichern und Laden von Playlists und Equalizer-Presets. Tippe auf <b>Allow</b>, wenn der Dialog erscheint.</p>
+  <p>Die App startet mit einigen Beispielsendern (bereits als Favoriten <span class="mi">star</span> markiert), damit du sie sofort ausprobieren kannst – auch in Android Auto: mehrere Kanäle von SomaFM (ein werbefreier, von Hörern getragener Sender, der Apps von Drittanbietern ausdrücklich zulässt) und France Musique vom öffentlichen Sender Radio France. Es sind nur Beispiele – lösche oder ersetze sie jederzeit durch deine eigenen.</p>
+  <p class="tip">Die Beispielsender werden rechtmäßig genutzt: Es sind öffentliche Stream-Adressen, deren Betreiber den Zugriff durch Drittanbieter-Apps erlauben. Die App speichert und verbreitet keine Audioinhalte; sie verbindet sich nur mit den Streams der Sender selbst. Für Sender, die du selbst hinzufügst, bist du verantwortlich – stelle sicher, dass du sie hören darfst.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="hinzufuegen">
+  <h2>Radiosender hinzufügen</h2>
+  <h3>Am schnellsten: Find Stations</h3>
+  <ol>
+    <li>Reiter <b>Stations</b> → oranges ➕ → tippe auf <span class="mi">search</span> <b>Find Stations</b> und gib einen Teil des Sendernamens ein. Land und Genre grenzen die Liste ein.</li>
+    <li>Tippe auf ▶ vor ＋: Der Sender spielt kurz, damit du ihn zuerst hörst. Ein Sender, der jetzt nicht spielt, spielt auch nach dem Hinzufügen nicht – du würdest nur die Wartemusik und „Connection failed“ hören. Beim Verlassen der Suche kommt zurück, was vorher lief.</li>
+    <li>＋ trägt Name und Adresse ein – prüfe den Namen und tippe auf <b>Save Station</b>.</li>
+  </ol>
+  <p>Unter den Feldern <b>Country</b> und <b>Genre</b> zeigt eine Liste zuerst die beliebtesten Länder und Genres (mit den meisten Sendern). Tippe ein paar Buchstaben, zum Beispiel „ger“ für Germany oder „ja“ für Jazz, und tippe auf einen Eintrag: Die Suche startet sofort. Ein leeres Feld Country bedeutet alle Länder. Bei Genre kannst du auch ein beliebiges eigenes Wort eingeben.</p>
+  <p>Die Suche merkt sich Name, Land und Genre. Nach dem Speichern eines Senders öffnest du Find Stations erneut und hast dieselbe Liste wieder vor dir, bereit für den nächsten. Leere ein Feld, um diesen Filter zu entfernen.</p>
+  <p>Die Liste zeigt 50 Sender auf einmal, die meistgehörten zuerst. Gibt es mehr, blättern die Schaltflächen am Ende der Liste weiter (<b>Next 50</b>) oder zurück (<b>Prev 50</b>).</p>
+  <p class="tip">Die Suche nutzt Radio Browser (radio-browser.info), ein kostenloses, von Hörern gepflegtes Verzeichnis. Es ist ein unabhängiges Gemeinschaftsprojekt: Die App ist nicht damit verbunden und nicht für seine Einträge verantwortlich; die Sender und ihre Inhalte gehören den Rundfunkanbietern. Was du eintippst, wird dorthin gesendet. Antwortet es nicht, versucht die Suche es selbst erneut. Manche lokalen Sender fehlen dort, und ein Sender oder seine Adresse kann veraltet sein. Spielt ein Ergebnis nicht, hörst du die Wartemusik mit der Stimme „Please wait, connecting“ und danach „Connection failed“: Das ist kein Fehler der App, der Sender existiert einfach nicht mehr – nimm ein anderes Ergebnis oder suche den Sender im Web.</p>
+
+  <h3>Find in Web, Schritt für Schritt</h3>
+  <ol>
+    <li>Öffne den Reiter <b>Stations</b>.</li>
+    <li><b>Tippe auf das orange ➕</b> – der Sender-Editor öffnet sich.</li>
+    <li>Tippe auf <span class="mi">public</span> <b>Find in Web</b>, um fmstream.org zu öffnen.</li>
+    <li>Suche deinen Lieblingssender.</li>
+    <li><b>Prüfe auf der Website, ob der Stream funktioniert!</b></li>
+    <li>Kopiere die Stream-Adresse (URL).</li>
+    <li>Zurück in der App erscheint die kopierte Adresse von selbst im Feld <b>Stream URL</b> (Android zeigt eventuell kurz an, dass die App die Zwischenablage gelesen hat).</li>
+    <li>Gib einen Sendernamen ein.</li>
+    <li>Tippe auf <span class="mi">save</span> <b>Save Station</b>, um den Sender hinzuzufügen.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="Sender-Editor mit den Schaltflächen Find Stations und Find in Web" loading="lazy"/></figure>
+  <h3>Noch einfacher: der DIRECT-Link</h3>
+  <p>Tippe nach der Wahl einer Bitrate unten auf der Seite unter dem Player auf <b>↗DIRECT</b>. Der Stream öffnet sich in einem neuen Browser-Tab, die Adresszeile enthält also genau die Stream-URL, bereit zum Kopieren, und mit ▶ in diesem Tab prüfst du, ob er spielt. Meist schneller, als die Adresse unter dem Player zu markieren.</p>
+  <p class="tip">Tipp: Du kannst auch eigene Streams nutzen – das Radio spielt jede funktionierende, öffentlich erreichbare Stream-Adresse.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="adresse">
+  <h2>Stream-Adresse: was funktioniert</h2>
+  <p>Ein Sender braucht eine funktionierende Stream-Adresse (http://, https://, rtsp://, rtsps://, mms://, mmsh:// oder mmst://). Die App prüft das Format vor dem Speichern. Ist eine Adresse falsch oder nicht erreichbar, stoppt die App einfach die Wiedergabe – sie stürzt nicht ab.</p>
+  <p>Ein Playlist-Link (.pls oder .m3u) wird beim Speichern in den Stream umgewandelt, auf den er zeigt – der Sender behält die Stream-Adresse, nicht die Playlist.</p>
+  <ul>
+    <li>Jede Website, die einen Sender im Browser abspielt, kann Quelle für die Stream-Adresse sein.</li>
+    <li>Nimm lieber eine stabile, öffentlich erreichbare Adresse.</li>
+  </ul>
+  <p class="lead">Empfohlene Bitrate: im Auto / über Bluetooth 32–96 kbps; im WLAN zu Hause 128–320 kbps. Beste Verbindung: WLAN, 5G oder 4G.</p>
+  <p class="tip">Wegen der enormen Vielfalt an Stream-Formaten ist keine vollständige automatische Prüfung möglich – ein kurzer Test von Hand ist immer am sichersten.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="verwalten">
+  <h2>Sender verwalten</h2>
+  <p>Schaltflächen im Sender-Editor (Reiter Stations → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b> – fügt einen neuen Sender hinzu oder aktualisiert einen vorhandenen (bei gleichem Namen).</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b> – entfernt den gewählten Sender.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b> – öffnet fmstream.org (siehe „Radiosender hinzufügen“).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b> – Sender nach Namen suchen, anhören, hinzufügen (siehe „Radiosender hinzufügen“).</li>
+  </ul>
+  <p class="tip">Ganze Playlists speicherst, lädst und teilst du im Reiter PLS (siehe Abschnitt PLS).</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="liste">
+  <h2>Bedienelemente der Senderliste</h2>
+  <p class="lead">Runde Schaltflächen oben im Reiter Stations:</p>
+  <h3>➕ Sender hinzufügen</h3>
+  <p>Der orange Kreis ➕ öffnet den Sender-Editor (siehe „Sender verwalten“).</p>
+  <h3>⊞ / ☰ Ansicht</h3>
+  <ul>
+    <li>⊞ <b>Liste</b> – Sender als scrollbare Liste mit einer Bearbeiten-Schaltfläche <span class="mi">edit</span>.</li>
+    <li>☰ <b>Kacheln</b> – Sender als Raster quadratischer Kacheln: zwei Spalten auf dem Handy, mehr auf einem Tablet oder breiten Bildschirm. Eine neue Installation startet in der Kachelansicht.</li>
+  </ul>
+  <h3>Sortieren per Ziehen</h3>
+  <p>Halte einen Sender gedrückt und ziehe ihn an eine neue Stelle. Die Reihenfolge wird automatisch gespeichert.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Verhalten beim Antippen</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Zum Radio</b> – Antippen startet die Wiedergabe und wechselt zum Reiter Radio.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Hier bleiben</b> – Antippen startet die Wiedergabe, du bleibst im Reiter Stations.</li>
+  </ul>
+  <p>Tippe auf die Kachel des laufenden Senders, um ihn zu stoppen; tippe erneut, um ihn zu spielen. Im Auto ist die Kachel die größte Play-/Stop-Taste auf dem Bildschirm.</p>
+  <p class="lead">Mini-Player – im Modus „Hier bleiben“ erscheint unten in der Liste eine orange Leiste: Senderlogo, ▶/⏹ links und der Sendername mit einem Pfeil ⌃ rechts – tippe auf eins davon, um den vollen Player zu öffnen.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Senderliste mit dem orangen Mini-Player" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Favoriten</h3>
+  <ul>
+    <li>Tippe auf den Stern neben einem Sender, um ihn als Favoriten zu markieren. Der Stern wird golden.</li>
+    <li>Die Schaltfläche <span class="mi">star</span> in der Leiste schaltet den Favoritenfilter. Ist er aktiv, arbeiten Senderliste, Prev/Next, Wischen, die Android-Auto-Warteschlange und die Bluetooth-Tasten nur mit deinen Favoriten.</li>
+  </ul>
+  <p class="tip">⚠ Sortieren per Ziehen ist bei aktivem Favoritenfilter abgeschaltet – das Umsortieren einer Teilliste würde die Reihenfolge der ganzen Liste zerstören.</p>
+  <p class="tip">Schaltest du den Filter ein, ohne Favoriten zu haben, zeigt die App automatisch die ganze Liste – es geht kein Sender verloren.</p>
+  <p class="tip">Ansicht, Verhalten beim Antippen und Favoriten werden automatisch gespeichert und beim nächsten Start wiederhergestellt.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="player">
+  <h2>Bedienelemente des Players</h2>
+  <ul>
+    <li>▶ <b>Play</b> startet die Wiedergabe, ■ <b>Stop</b> beendet sie.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> wechseln den Sender – Wischen nach links / rechts über die Senderkarte oder das Cover tut dasselbe.</li>
+    <li>Doppeltippen auf das Cover oder die Senderkarte startet oder stoppt – das ganze Bild ist die Taste, du musst im fahrenden Auto nicht das kleine ▶ treffen. Die Taste ▶ / ■ pulsiert zur Bestätigung. Es braucht absichtlich zwei schnelle Tipps: eine einzelne Berührung oder ein Schlagloch bewirken nichts.</li>
+    <li>Die Zeile unter dem Sendernamen zeigt Interpret - Titel und, sobald die Platte gefunden ist, auch das Album. Eine zu lange Zeile läuft langsam seitwärts durch. Ein Titel, den der Sender zweimal hintereinander schickt, erscheint nur einmal. Ist das Radio gestoppt, steht dort <i>♪ RadioAndroid welcome</i>.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Gesten im Player: Wischen und Doppeltippen" loading="lazy"/></figure>
+  <ul>
+    <li>Der Schieberegler unter Play / Stop ist die Medienlautstärke des Handys – dieselbe, die die Lautstärketasten an der Seite ändern. Drückst du eine Taste, bewegt sich der Regler; bewegst du den Regler, folgt das Handy. Er ändert auch die Lautstärke jeder anderen Medien-App.</li>
+    <li><span class="mi">volume_up</span> am linken Ende des Reglers schaltet stumm, ohne das Radio zu stoppen: Der Sender spielt lautlos weiter, der Ton ist also sofort wieder da, ohne neue Verbindung. Das Symbol wird orange und zeigt <span class="mi">volume_off</span>. Tippe erneut, bewege den Regler oder drücke Lauter, um die Stummschaltung aufzuheben. Auf manchen Handys zeigt das erste Drücken von Lauter nur das Lautstärkefeld – drücke noch einmal.</li>
+    <li>Ein goldener <span class="mi">star</span> erscheint neben dem Sendernamen, wenn der laufende Sender ein Favorit ist.</li>
+    <li>Lautstärkeregler und Prev / Next gibt es nur auf diesem Bildschirm. Im Reiter Stations ist Play / Stop die Kachel des laufenden Senders oder der Mini-Player.</li>
+  </ul>
+  <h3>Symbole der oberen Leiste (Seite Radio)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span> – markiert den aktuellen Sender als Favoriten; sofort gespeichert.</li>
+    <li><span class="mi">tune</span> – öffnet den 10-Band-Equalizer.</li>
+    <li><span class="mi">settings</span> – öffnet die Einstellungen: <b>Sound</b> (ob Ansagen anderer Apps das Radio leiser machen, <b>Play on start</b>) und <b>Appearance</b> (VU-Meter, Design, Player-Stil, Cover-Deckkraft, Titelcover, Hintergründe).</li>
+    <li><span class="mi">menu_book</span> – öffnet das Benutzerhandbuch.</li>
+    <li><span class="mi">bedtime</span> – der Sleep-Timer, links vom <span class="mi">star</span>. Tippe auf den Mond, um ihn zu stellen.</li>
+    <li>Das Abzeichen ganz links (mp3, AAC, m3u8…) ist das Format des laufenden Streams. Tippe darauf für mehr – siehe unten.</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, standardmäßig aus): Öffnest du die App über ihr Symbol, spielt der zuletzt gehörte Sender. Ohne Netz wartet sie bis zu 30 s darauf. Sie startet nicht über ein Radio, das bereits spielt, etwa aus Android Auto.</p>
+  <h3>Was der Stream über sich verrät</h3>
+  <p>Das Abzeichen zeigt das Format des laufenden Streams, zum Beispiel mp3, AAC oder m3u8. Tippe darauf, und es klappt alles auf, was der Stream angibt: Sender und Adresse, Bitrate, Abtastrate, Kanalzahl und das Genre, wenn der Server eines nennt. Tippe erneut zum Zuklappen.</p>
+  <p>Zeilen, die du nicht siehst, hat der Stream nicht geliefert. Kein Sender muss seine Bitrate angeben, und viele tun es nicht – statt einer Null oder „unbekannt“ lässt das Feld die Zeile weg. Eine fehlende Bitrate ist ein schweigsamer Stream, kein Fehler der App. Wo der Wert gemessen statt gelesen wird, steht ein ~ davor.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="sleep">
+  <h2>Sleep-Timer</h2>
+  <p class="lead">Lass das Radio sich selbst ausschalten. Der Mond in der oberen Leiste ist die Taste und, sobald ein Timer läuft, der Countdown.</p>
+  <p>Tippe auf den Mond <span class="mi">bedtime</span> links vom <span class="mi">star</span> und wähle eins von beidem:</p>
+  <ul>
+    <li><b>Stop playback after</b> – 15, 30 oder 45 Minuten, 1 h, 1,5 h oder 2 h. Das Feld bleibt offen, damit du nachjustieren kannst.</li>
+    <li>…oder <b>Stop at a set time</b> – öffnet zwei Räder, Stunden und Minuten. Sie folgen der Uhrzeit-Einstellung des Handys: 00–23 im 24-Stunden-Format, sonst 1–12 mit AM/PM. Einstellen, OK tippen, und der Timer läuft sofort; Cancel lässt alles, wie es war. Eine Uhrzeit, die heute schon vorbei ist, gilt für morgen – wie bei einem Wecker. Diese Variante schließt das Feld.</li>
+  </ul>
+  <p>Sobald etwas gestellt ist, erscheint <b>+5 min</b>. Es addiert zum Vorhandenen: 15 min und ein Tipp ergeben 20 – jede Summe, nicht nur die sechs Vorgaben. Eine andere Vorgabe ersetzt den Timer, statt zu addieren. Schließe das Feld mit ✕ oder durch Tippen daneben.</p>
+  <h3>Während er läuft</h3>
+  <p>Der Mond wird zu einem orangen Countdown-Chip, und die Wiedergabe-Benachrichtigung zeigt die Restzeit, also kannst du nachsehen, ohne die App zu öffnen. Öffne das Feld erneut für +5 min oder <b>Cancel timer</b> – das entfernt nur den Timer, die Musik läuft weiter.</p>
+  <p>Ist die Zeit um, stoppt die Wiedergabe und die Benachrichtigung verschwindet. Sonst nichts: Die App bleibt offen, dein Sender bleibt gewählt, ein Tipp auf Play startet ihn wieder.</p>
+  <p class="tip">Tipp: Stoppst du die Wiedergabe selbst, wird der Timer ebenfalls gelöscht – aus der App, der Benachrichtigung, dem Auto oder per Kopfhörertaste. Das ist Absicht: Sonst würde ein später neu gestarteter Sender zu einer längst vergessenen Uhrzeit abbrechen. Eine Unterbrechung, die du nicht ausgelöst hast, wird anders behandelt – ein Anruf oder das Abziehen der Kopfhörer pausiert die Musik, der Timer läuft weiter. Einen Neustart der App überlebt ein Timer nicht.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="equalizer">
+  <h2>10-Band-Equalizer</h2>
+  <p>Der eingebaute Equalizer arbeitet in Echtzeit und verbessert den Klang deutlich, auch bei Streams mit niedriger Bitrate. Öffne ihn mit der Schaltfläche <span class="mi">tune</span> im Reiter Radio oder Stations.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b> – speichert die aktuelle Einstellung als .json-Datei in <code>Downloads/RadioAndroid/EQ/</code>.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b> – lädt eine beliebige .json-Presetdatei über die Dateiauswahl.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b> – holt die Startkurve der App zurück. Sie ist nicht linear: Um den Sender genau so zu hören, wie er gesendet wird, schalte den Equalizer aus.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b> – verschiebt die ganze Kurve in 2-dB-Schritten leiser oder lauter, ihre Form bleibt erhalten.</li>
+    <li><span class="mi">link</span> <b>Link</b> – bewegt benachbarte Bänder mit dem, das du ziehst.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b> – die runde Taste ganz rechts schaltet den ganzen Equalizer aus und wieder ein. Deine Einstellungen bleiben dabei erhalten.</li>
+  </ul>
+  <p>Um ein Preset zu teilen, nutze <span class="mi">share</span> <b>Share PLS</b> im Reiter PLS und öffne in der Auswahl den Ordner EQ. Der Empfänger speichert es im selben Ordner und wendet es mit Load EQ an.</p>
+  <h3>Pegel der ganzen Kurve (▼ ▲)</h3>
+  <p>Jeder Tipp verschiebt alle Bänder gleichzeitig um 2 dB, die Form der Kurve bleibt also genau gleich. Nutze es, wenn ein Preset gut klingt, aber selbst mit den Lautstärketasten zu laut oder zu leise ist. Der Schritt endet, sobald das erste Band am Anschlag ist, und die Taste wird grau. Nichts wird plattgedrückt – tippe auf den Gegenpfeil, und die Kurve ist wieder da.</p>
+  <p class="tip">Tipp: Verzerrt ein Sender bei lauten Stellen, schiebe die Kurve ein paar Schritte nach unten.</p>
+  <h3>Verbundene Bänder (<span class="mi">link</span>)</h3>
+  <p>Mit Link an zieht ein Regler beim Ziehen seine Nachbarn in dieselbe Richtung mit – je näher das Band, desto mehr. So entsteht eine weiche Kurve (mehr Bass, hellere Höhen) statt einer schmalen Kerbe. Mit Link aus bewegt sich jedes Band allein – für feine Korrekturen an einer Frequenz. Die Taste ändert nur, wie das Ziehen funktioniert; sie bewegt nie selbst etwas, und Load oder Reset liefern immer das exakte Preset.</p>
+  <p class="tip">Tipp: Mit Link an findest du schnell den gewünschten Klang, danach schaltest du es aus, um einzelne Bänder zu verfeinern.</p>
+  <h3>Presets im Auto (Android Auto)</h3>
+  <p>Android Auto hat neben deinen Sendern den Reiter <b>Presets EQU</b>. Er listet die Presets, die du mit Save EQ gespeichert hast – sonst nichts. Tippe auf eins, und es wird auf den laufenden Stream angewendet; die Musik stoppt nicht, du kannst also eins nach dem anderen probieren. Ein Preset zu wählen schaltet den Equalizer auch ein. Weil der Equalizer ein paar Dezibel unter dem unbearbeiteten Signal arbeitet, klingt der Wechsel von EQ Off zu einem Preset auch etwas leiser – dreh die Lautstärke eine Stufe hoch oder hebe die Kurve mit ▲ an.</p>
+  <p>Was du hier änderst, erscheint im Auto, und was du im Auto wählst, erscheint auf diesen Reglern – es ist eine Einstellung, nicht zwei.</p>
+  <p>Der Reiter zeigt die Presets, die diese Installation der App gespeichert hat. Ein App-Update ändert nichts. Ein Preset, das dir jemand geschickt hat, oder eins, das eine frühere Installation im Ordner hinterlassen hat (Neuinstallation, kein Update), erscheint dort nicht: Android erlaubt einer App nicht, Dateien in einem gemeinsamen Ordner zu lesen, die sie nicht selbst geschrieben hat. Verloren sind sie nicht: Öffne eins mit Load EQ und speichere es mit Save EQ erneut – danach erscheint es im Auto.</p>
+  <p class="tip">Tipp: Speichere ein Preset pro problematischer Quelle (ein dünner AAC-Stream oder die Autolautsprecher) und wechsle im Reiter zwischen ihnen.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="pls">
+  <h2>Reiter PLS: Playlists speichern, laden und teilen</h2>
+  <p>Speichere deine Senderliste als Playlist, lade eine zurück, teile Dateien mit anderen oder leere die Liste für einen Neuanfang.</p>
+  <p class="lead">Wo die Dateien liegen:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code> – Playlists (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code> – Equalizer-Presets (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code> – Hintergründe (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: Zum Speichern von Playlists und Presets in Downloads/RadioAndroid/ ist die Speicherberechtigung nötig. Erscheint der Systemdialog, tippe auf Allow; ohne sie funktioniert Speichern und Laden nicht.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Speichert die aktuelle Senderliste als .json und .pls in <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li>Gibt es schon eine Datei mit diesem Namen, wird automatisch eine Nummer angehängt.</li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Öffnet die Dateiauswahl des Systems – wähle eine .json- oder .pls-Datei.</li>
+    <li>Nach dem Import wechselt die App automatisch in den Reiter Stations.</li>
+    <li>Favoritenmarkierungen deiner bisherigen Liste bleiben erhalten.</li>
+    <li>Doppelte Einträge (gleiche URL oder gleicher Name) werden automatisch entfernt.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Öffnet die Auswahl in <code>Downloads/RadioAndroid/PLS/</code> – wähle eine oder mehrere Dateien und sende sie mit einer beliebigen App (Gmail, WhatsApp, Drive …).</li>
+    <li>Es ist dieselbe Auswahl für alle Dateitypen – wechsle in den Ordner EQ, um ein Preset zu teilen, oder in Skins für einen Hintergrund. Der Empfänger speichert die Datei im passenden Ordner und lädt sie in der App.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b> – entfernt ALLE Sender aus deiner Liste (mit Vorsicht benutzen!).</p>
+  <h3>Unterstützte Importformate</h3>
+  <ul>
+    <li><b>JSON</b> – nur das RadioAndroid-Format, von dieser App exportiert.</li>
+    <li><b>PLS</b> – Standardformat. Alle http://- und https://-Adressen werden importiert. Lokale Dateien und Netzwerkpfade werden übersprungen.</li>
+  </ul>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: neue Playlist aus gespeicherten</h2>
+  <p>Zu finden im Reiter PLS. Er setzt eine neue Playlist aus Sendern zusammen, die in bereits gespeicherten Playlists stehen – er legt keine Sender neu an.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Öffnet die Dateiauswahl (startet in <code>Downloads/RadioAndroid/PLS/</code>). Wähle eine oder mehrere .json- oder .pls-Playlists.</li>
+    <li>Alle Streams werden zu einer Liste zusammengeführt. Einträge mit doppeltem Namen werden automatisch entfernt.</li>
+  </ul>
+  <h3>☑ Streams auswählen</h3>
+  <ul>
+    <li>Hake jeden Stream an, der in die neue Playlist soll.</li>
+    <li><b>Select all</b> wählt alle auf einmal aus oder ab. Der Zähler über der Liste zeigt, wie viele gewählt sind.</li>
+  </ul>
+  <h3>↕ Umsortieren</h3>
+  <ul>
+    <li>Halte einen Stream gedrückt und ziehe ihn am Griff ≡ rechts an die gewünschte Stelle.</li>
+    <li>Die Liste wird nie automatisch sortiert – die Reihenfolge bestimmst du, und die neue Playlist wird genau so gespeichert.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Fragt nach einem Dateinamen und speichert ein neues Dateipaar (.json und .pls) in deiner Reihenfolge in <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li><b>Die neue Playlist wird nur gespeichert, NICHT in die App geladen.</b> Nutze Reiter PLS → Load PLS, um sie zu importieren.</li>
+  </ul>
+  <p class="tip">💡 Rezept: Playlists von Freunden per Gmail, WhatsApp oder Drive bekommen? Speichere die .json- / .pls-Dateien auf dem Gerät, tippe auf Load und wähle alle auf einmal, hake die gewünschten Sender an, ordne sie und tippe auf Create – fertig ist deine eigene kombinierte Playlist.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="aussehen">
+  <h2><span class="mi">palette</span> Aussehen anpassen</h2>
+  <p>Passe das Aussehen auf mehrere unabhängige Arten an – kombiniere frei.</p>
+  <h3>App-Design: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Legt die Farbe der Reiter und der oberen Leiste fest, unabhängig vom Systemdesign:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b> – weiße Leisten, dunkle Schrift.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b> – schwarze Leisten, orange Schrift.</li>
+    <li><span class="mi">palette</span> <b>Auto</b> – die Leisten nehmen die Durchschnittsfarbe des aktuellen Hintergrunds an, und alles darauf wird weiß oder schwarz, je nachdem, was besser lesbar ist.</li>
+  </ul>
+  <h3>Player-Stil: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b> – das Cover füllt den Bildschirm; die Karten nehmen die Farbe der Leisten an, und jede Taste außer der orangen Hauptaktion ist schiefergrau, passend zu deinem Hintergrund.</li>
+    <li><b>Vintage</b> – eine Hi-Fi-Anlage: das Cover in einem quadratischen Fenster, der Sendername in Punktmatrix, Zeigerinstrumente und Metalltasten; der Rest der App folgt diesem Stil.</li>
+  </ul>
+  <p class="lead">Tasten neben dem Cover (Vintage):</p>
+  <ul>
+    <li><b>EQ</b> – Equalizer an/aus, die Lampe zeigt den Zustand.</li>
+    <li><b>EDIT</b> – öffnet die Equalizer-Seite.</li>
+    <li><b>SILVER / BLACK</b> – die Oberfläche; Modern bringt deinen Hintergrund und dein Design zurück.</li>
+    <li><b>DUCK</b> – Lampe an: Das Radio wird bei Navigationsansagen und Benachrichtigungen leiser; aus: Es behält den vollen Pegel. Anrufe pausieren es immer; danach läuft es weiter. Auch unter Settings → Sound.</li>
+  </ul>
+  <p>Die Lampen über dem Namen zeigen, was der Sender meldet: Format, Bitrate, STEREO, DIGITAL EQ und einen Stern für Favoriten. Eine dunkle Lampe heißt nur, dass der Sender es nicht angibt. Wische seitlich über das Messgerät, um die Zeiger gegen Säulen aus leuchtenden Punkten zu tauschen und zurück. Beides ist Optik – es misst den Klang nicht. In der Senderliste leuchtet der laufende Sender türkis.</p>
+  <p class="tip">Auf einem kleinen Bildschirm wird das Coverfenster kleiner oder klappt weg. Die App startet in Modern.</p>
+  <h3>Hintergrund (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 Farbhintergründe plus ein ganz eigener. Tippe auf ein Farbfeld, um sofort zu wechseln: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b> – gestalte deinen eigenen Hintergrund mit RGB-Reglern. Nach dem Antippen erscheinen drei Reglergruppen:</p>
+  <ul>
+    <li><b>Start colour</b> – linke obere Ecke des Verlaufs.</li>
+    <li><b>End colour</b> – rechte untere Ecke des Verlaufs.</li>
+    <li><b>Dots colour</b> – Farbe und Deckkraft des Punktmusters.</li>
+  </ul>
+  <p class="tip">Jede Bewegung wirkt sofort – ohne Übernehmen-Taste – und wird automatisch gespeichert. Den Vorschaustreifen unter den Reglern kannst du zum Vergrößern antippen.</p>
+  <h3><span class="mi">save</span> Hintergrund-Presets: speichern, laden, teilen</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b> – benenne deine Farbkombination; sie wird im Ordner Skins gespeichert.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b> – öffnet die Auswahl im Ordner Skins; wähle eine Datei, um sie sofort anzuwenden.</li>
+  </ul>
+  <p>Hake vor dem Speichern <b>„Also save VU meter, cover art &amp; theme“</b> an, um VU-Modus und -Farbe, Cover-Deckkraft, den Schalter Track covers und das Design Dark/Light mitzuspeichern. Beim Laden kommt dann alles zurück. Ohne Haken ändert das Preset nur die Hintergrundfarben.</p>
+  <p class="tip">⚠️ Eine falsche Datei zu laden (ein EQ-Preset, eine Playlist oder anderes JSON) ist ungefährlich – die App prüft sie und zeigt einen Fehler, ohne etwas zu ändern.</p>
+  <p class="lead">7 Hintergründe × 5 VU-Modi × 9 VU-Farben = 315 Kombinationen, dazu unbegrenzt eigene Verläufe. Alles wird automatisch gespeichert.</p>
+  <p class="tip">💡 Tipp: Bei dunklen Hintergründen (Black, Purple, Ocean) gibt die VU-Farbe White den besten Kontrast; der Hintergrund Brown passt gut zum Farbschema Rainbow.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> VU-Meter</h2>
+  <h3>Anzeigemodus (VU-Meter nach links / rechts wischen)</h3>
+  <ul>
+    <li>▬▬ Waagerechte Balken – fünf Streifen.</li>
+    <li>▮▮ Senkrechte Balken – Säulen wie bei einer Spektrumanzeige.</li>
+    <li>〜 Oszilloskop – fließende Kurven.</li>
+    <li>░░ LED-Balken – Pegelanzeige in Punktmatrix.</li>
+    <li>▀▀ LED-Laufband – durchlaufender Balken über die volle Breite.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="VU-Stile im Player Modern" loading="lazy"/></figure>
+  <p>Diese 5 Stile gehören zum Player Modern. Vintage hat hinter dem Glas eigene zwei Anzeigen – schwingende Zeiger oder zehn Säulen leuchtender Punkte – und ein Wischen über das Messgerät wechselt zwischen ihnen. Jeder Stil merkt sich seine Wahl.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="VU-Meter im Player Vintage" loading="lazy"/></figure>
+  <p class="tip">In Vintage ändert Antippen des Messgeräts nichts – seine Farbe ist das Eigenleuchten der Anzeige.</p>
+  <p class="tip">Das Messgerät ist eine Animation, die die Wiedergabe begleitet – sie zeigt, dass ein Sender spielt, misst aber nicht den Klang.</p>
+  <p>Das VU-Meter lässt sich in den Einstellungen ganz ausblenden (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). Es ist das Einzige auf dem Bildschirm, das sich ständig bewegt, solange ein Sender spielt. Ausgeschaltet braucht die App etwa ein Drittel der Prozessorzeit, in beiden Player-Stilen – lohnend auf einem älteren oder schwächeren Handy oder bei langer Fahrt im Akkubetrieb. Der Klang bleibt gleich.</p>
+  <h3>Farbschema (VU-Meter antippen zum Wechseln)</h3>
+  <p>9 Paletten: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="cover">
+  <h2>🖼 Cover: Senderlogo und Albumcover</h2>
+  <p>RadioAndroid findet und zeigt Cover automatisch – ohne Einrichtung.</p>
+  <ul>
+    <li><b>Senderlogo</b> – beim Start eines Senders sucht die App sein Logo online (Radio Browser und der RadioTunes-Katalog) und zeigt das, das zum Sendernamen passt. Der Name muss nicht exakt stimmen, aber erkennbar sein.</li>
+    <li><b>Albumcover</b> – sendet der Stream „Interpret - Titel“, sucht die App in den Katalogen von iTunes und Deezer das Cover des laufenden Songs und aktualisiert es bei jedem Titelwechsel. Das funktioniert mit jedem Sender, der diese Angaben sendet. Das Cover stammt von der Platte, auf der der Song zuerst erschien – zuerst das Originalalbum, Compilations und Neuauflagen zuletzt.</li>
+  </ul>
+  <p><b>Cover, die nicht zur Musik passen</b> – das Songcover wird über Interpret und Titel gesucht, ein Sender, der einen Sendungsnamen oder Werbung in den Titel schreibt, kann also ein unpassendes Bild bekommen. Schalte <b>Track covers</b> in den Einstellungen (⚙) aus: Dann bleibt das Senderlogo stehen, und ohne Logo das Radiobild.</p>
+  <p><b>Lieber gar keine Logos?</b> Schalte <b>Station logos</b> in den Einstellungen aus: Die App sucht keine Senderlogos mehr und zeigt stattdessen das RadioAndroid-Bild. Mit eingeschaltetem Track covers erscheint das Songcover weiterhin, wenn es gefunden wird.</p>
+  <p><b>Bild zu hell?</b> Settings (⚙) → <b>Cover Art Opacity</b> dämpft es. Modern und Vintage merken sich jeweils ihren eigenen Wert.</p>
+  <p class="tip">Cover erscheinen auf der Seite Radio, in der Benachrichtigung, auf Bluetooth-Geräten und in Android Auto – die Schalter Track covers und Station logos gelten für alle.</p>
+  <p class="tip">Für RadioTunes-Sender lädst du am einfachsten deine Favoritenliste bei RadioTunes als .pls-Datei herunter und lädst sie mit Load PLS – die Namen kommen schon richtig formatiert. Von Hand: „RadioTunes - “ gefolgt vom genauen Kanalnamen (z. B. „RadioTunes - Smooth Jazz“).</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="hintergrund">
+  <h2>Wiedergabe im Hintergrund</h2>
+  <p>Das Radio spielt im Hintergrund weiter. Du kannst:</p>
+  <ul>
+    <li>beim Hören zu anderen Apps wechseln,</li>
+    <li>den Bildschirm ausschalten und weiterhören,</li>
+    <li>die Wiedergabe über das Benachrichtigungsfeld steuern,</li>
+    <li>auf die Benachrichtigung oder die Medienkarte in den Schnelleinstellungen tippen, um direkt zum Radio zurückzukehren – das öffnet RadioAndroid, auch wenn die App geschlossen war und ein anderer Player angezeigt wird.</li>
+  </ul>
+  <h3>Das Fenster schließen stoppt das Radio nicht</h3>
+  <p>Das ist Absicht: Den Bildschirm zu verlassen oder Zurück zu drücken legt die App nur beiseite – die Musik spielt weiter, wie bei einem Musikplayer. Genau das hält das Radio in der Tasche, im Auto oder bei ausgeschaltetem Bildschirm am Leben.</p>
+  <p>So beendest du die Wiedergabe:</p>
+  <ul>
+    <li>Drücke <b>Stop</b> in der App – das rote Quadrat. Diese Taste beendet die Sitzung und lässt die App sich schließen.</li>
+    <li>Im Auto: Der Stop-Befehl vom Autoradio oder aus Android Auto tut dasselbe.</li>
+    <li>Vom Sperrbildschirm, aus der Benachrichtigung oder per Kopfhörertaste kannst du pausieren: Der Ton stoppt, ein Druck bringt ihn zurück.</li>
+  </ul>
+  <p>Die App aus der Liste der zuletzt genutzten Apps wegzuwischen beendet die Wiedergabe nicht – das Radio spielt absichtlich weiter. Nutze Stop.</p>
+  <h3>Wenn das Radio von selbst verstummt</h3>
+  <p>Manche Handys, Tablets und Autoradios haben einen eigenen Energiesparmodus oder Speicherbereiniger, der Apps im Hintergrund schlafen legt – das Radio kann dann bei ausgeschaltetem Bildschirm nach einer Weile verstummen, obwohl du nicht Stop gedrückt hast.</p>
+  <ul>
+    <li>Öffne in den Handyeinstellungen Apps → RadioAndroid → Akku und wähle „Uneingeschränkt“ (die Bezeichnung variiert je nach Hersteller).</li>
+    <li>Hat dein Gerät eine Liste geschützter oder Autostart-Apps, nimm RadioAndroid auf.</li>
+    <li>Sperre in der Liste der zuletzt genutzten Apps die Karte von RadioAndroid, wenn dein Handy das anbietet (meist ein Schloss oder langes Drücken).</li>
+  </ul>
+  <p class="tip">Tipp: Es gibt keine eigene Beenden-Taste. Unter Android würde sie genau das tun, was Stop bereits tut.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Bluetooth-Geräte</h2>
+  <p class="lead">Volle Bluetooth-Unterstützung – Kopfhörer, Ohrhörer, Lautsprecher, Autoradios sowie Hi-Fi-Anlagen und Receiver mit eingebautem Bluetooth.</p>
+  <ul>
+    <li>Audioübertragung an jedes Bluetooth-Gerät.</li>
+    <li>Wiedergabetasten (Play / Next / Prev / Stop / Lautstärke).</li>
+    <li>Sendername und Cover auf dem Display des Geräts.</li>
+    <li>Auch die Fernbedienung einer Hi-Fi-Anlage oder eines Receivers funktioniert: Ihre Play- und Skip-Tasten starten, stoppen und wechseln Sender.</li>
+    <li>Trennt sich das Gerät, pausiert das Radio, statt laut über den Handylautsprecher weiterzuspielen – drücke Play, um fortzufahren.</li>
+  </ul>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto und Automodus</h2>
+  <p class="lead">Volle Android-Auto-Integration – Radio im Auto, freihändig und ohne Ablenkung.</p>
+  <p>Damit Android Auto funktioniert, muss mindestens ein Sender in der App sein. Hinzufügen, Löschen oder Laden von Sendern aktualisiert Android Auto automatisch, ohne Neustart.</p>
+  <p class="lead">Auf dem Autobildschirm und am Lenkrad kannst du:</p>
+  <ul>
+    <li>die ganze Senderliste durchsehen und einen Sender antippen, um ihn zu spielen,</li>
+    <li>Play / Pause / Stop und nächsten / vorherigen Sender nutzen,</li>
+    <li>Sendername und Cover sehen,</li>
+    <li>Song und Interpret sehen, wenn der Stream sie liefert,</li>
+    <li>neben den Wiedergabetasten (Android 13 und neuer) zwei Tasten nutzen: Die Schieberegler schalten den Equalizer ein oder aus, wie On/Off auf der Equalizer-Seite (grau = aus). Aus ergibt den sauberen, von der App unberührten Klang – richtig, wenn das Auto einen eigenen Equalizer hat. Der Stern fügt den laufenden Sender zu den Favoriten hinzu oder entfernt ihn; das Entfernen stoppt die Musik nicht. Das Handy folgt sofort. Beide Tasten erscheinen nur, solange Android Auto verbunden ist,</li>
+    <li>per Sprache suchen – tippe auf das Suchsymbol und sag den Namen oder einen Teil davon (siehe unten).</li>
+  </ul>
+  <p>Favoriten im Auto – ist der Filter <span class="mi">star</span> an, zeigt und wechselt auch das Auto nur deine Favoriten.</p>
+  <h3>Equalizer-Presets im Auto</h3>
+  <p>Sender klingen unterschiedlich, die Kurve für einen kann für den nächsten falsch sein. Android Auto hat neben deinen Sendern den Reiter <b>Presets EQU</b>: Wähle ein mit Save EQ gespeichertes Preset, und es wird angewendet, ohne das Handy in die Hand zu nehmen. Die Musik läuft weiter, also kannst du eins nach dem anderen probieren. Es erscheinen nur selbst gespeicherte Presets – die App bringt keine eigenen mit; ohne gespeicherte zeigt der Reiter eine einzige Zeile, die darauf hinweist.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="sprache">
+  <h2>Sender per Sprache finden</h2>
+  <p class="lead">Zwei Wege zu einem Sender ohne Tippen: das Suchfeld in der App und der Assistent. Im fahrenden Auto ist das Suchfeld der richtige.</p>
+  <h3>Im Auto – das Suchfeld</h3>
+  <p>Öffne RadioAndroid auf dem Autobildschirm und tippe auf das Suchsymbol. Während der Fahrt lässt das Autoradio kein Tippen zu und bietet stattdessen das Mikrofon an – das ist der Weg hinein, keine Einschränkung.</p>
+  <p>Sag nur den Namen oder einen Teil davon. Kein App-Name, kein „spiele“ – du bist schon in RadioAndroid.</p>
+  <p class="say">„Caroline“   „Top Hits“   „Blue“</p>
+  <ul>
+    <li>Alles Passende kommt als Senderkacheln zurück, das Beste zuerst – tippe eine an, und sie spielt.</li>
+    <li>Mehrere Ergebnisse sind hier normal und nützlich; sag mehr vom Namen, um einzugrenzen.</li>
+    <li>Eine leere Suche zeigt deine ganze Senderliste.</li>
+  </ul>
+  <h3>Der Assistent (Google Assistant / Gemini)</h3>
+  <p>Praktisch, wenn die App schon spielt und du gar nicht auf den Bildschirm schauen willst. Er hat eine Bedingung und eine feste Form.</p>
+  <p>Die Sprache kann RadioAndroid nicht für dich starten. Öffne die App selbst – auf dem Autobildschirm oder am Handy – und frag erst dann nach einem Sender. Ist die App geschlossen, antwortet der Assistent selbst, und die Bitte erreicht deine Senderliste nie.</p>
+  <p class="lead">Sag es so:</p>
+  <p class="say">„Spiele Groove Salad in RadioAndroid“</p>
+  <p>Wichtig ist hier der App-Name am Ende – er sagt dem Assistenten, die Bitte an RadioAndroid weiterzugeben, statt selbst zu antworten. Das ist das Gegenteil des Suchfelds, wo der App-Name nur stört.</p>
+  <p class="tip">Vermeide das Wort „Station“ – auf vielen Autobildschirmen öffnet der Assistent dann Maps und sucht eine Tankstelle. Sprich wie mit einem Musikplayer: „spiele“, „leg auf“, „spiele den Titel“.</p>
+  <h3>Was beide verstehen</h3>
+  <ul>
+    <li>Füllwörter werden ignoriert – „Radio“, „Titel“, „Song“, „spiele“, Artikel usw.</li>
+    <li>Akzente und kleine Fehler werden verziehen – „groov salat“ findet trotzdem Groove Salad.</li>
+    <li>Ein Teil des Namens reicht – meist ein Wort von dreien.</li>
+    <li>„Spiele Musik“ ohne Namen setzt den zuletzt gehörten Sender fort.</li>
+    <li>Play, Pause, Weiter und Zurück funktionieren allein und brauchen keinen App-Namen.</li>
+  </ul>
+  <h3>Wo sie sich unterscheiden</h3>
+  <p>Das Suchfeld darf ungenau sein: Es listet alle passenden Sender und lässt dich wählen. Der Assistent nicht – er muss einen auswählen und starten. Passen zwei deiner Sender gleich gut, startet er absichtlich keinen. Den falschen Sender während der Fahrt zu spielen ist schlimmer als keinen. Sag mehr vom Namen oder nutze das Suchfeld. In jedem Fall unterbricht ein Befehl, der auf nichts passt, nie das, was gerade spielt.</p>
+  <p class="tip">Hinweis: Beides funktioniert im Auto (Android Auto) bei geöffnetem RadioAndroid. Befehle, die die App starten sollen – „öffne Groove Salad in RadioAndroid“ bei geschlossener App – bewirken nichts. Am Handy öffnet Gemini RadioAndroid bestenfalls, ohne den Sendernamen weiterzugeben; nutze dort das Suchsymbol im Bildschirm Stations. Beide Grenzen liegen bei Google und lassen sich in der App nicht beheben.</p>
+  <p class="tip">Tipp: Benenne deine Sender so, wie du sie aussprechen würdest. Ein Name voller Symbole ist per Sprache schwerer zu treffen.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="tv">
+  <h2>TV über Chromecast</h2>
+  <p>Der Fernseher dient als Tonausgabe, wie ein Bluetooth-Lautsprecher. Wähle den Chromecast am Handy als Audioausgabe – über die Ausgabetaste auf der Player-Karte im Benachrichtigungsfeld. Der Fernseher spielt dann das Radio und zeigt Senderlogo, Sendername, Song und Albumcover.</p>
+  <p>Die App wird nicht auf dem Fernseher installiert – das Handy bleibt der Player, Sender wechselst und stoppst du also am Handy.</p>
+  <p class="tip">Tipp: Handy und Chromecast im selben WLAN lassen.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="verbindung">
+  <h2>Stream-Schutz und Wiederverbindung</h2>
+  <p class="lead">Unterbrechungen kommen von der Verbindung, nicht von der App – und du solltest nicht jedes Mal Play drücken müssen. Musst du auch nicht.</p>
+  <p>Ein Stream kann aus Gründen abbrechen, die keine App kontrolliert: Das Signal fällt während der Fahrt weg, das WLAN wechselt, der Server des Senders hakt. Dann verbindet sich RadioAndroid selbst neu, und die Wiedergabe geht fast sofort weiter – keine Meldung wegzuklicken, keine Taste zu drücken.</p>
+  <p class="lead">Zwei Fälle sind gut zu wissen:</p>
+  <ul>
+    <li>Ist das WLAN verbunden, überträgt aber nichts – ein Hotspot, aus dessen Reichweite du gefahren bist –, wechselt die App auf mobile Daten und zeigt „Playing via mobile data“. Das verbraucht dein Datenvolumen; sobald das WLAN wieder funktioniert, wechselt die App von selbst zurück. Ist das WLAN ganz weg, verschwindet der Hinweis und die Wiedergabe bleibt einfach auf mobilen Daten.</li>
+    <li>Ein kurzer Aussetzer – WLAN-Wechsel, ein Moment ohne Empfang – ist meist nicht zu hören: Das Radio spielt aus dem, was es schon geladen hat, weiter. Bleibt die Verbindung weg, pausiert die Wiedergabe und wartet. Sie startet von selbst, sobald du wieder online bist, wenn das innerhalb von 3 Minuten geschieht. Während sie wartet, zeigt die Play-Taste Stop: Tippe darauf, um das Warten zu beenden. Wechselst du währenddessen den Sender, spielt der neue, wenn das Netz zurück ist.</li>
+  </ul>
+  <p>Endlos zu versuchen würde nur den Akku leeren, also gibt die App irgendwann auf und sagt, welcher der beiden Fälle es war. Ein Sender bleibt unerreichbar: „Lost connection to this station — pick another from the list, or press &lt; or &gt;.“ 3 Minuten kein Netz: „No internet connection — playback stopped.“ – drücke Play, sobald du wieder online bist.</p>
+  <p class="lead">Am Klang erkennst du, was die App gerade tut, ohne auf den Bildschirm zu sehen – im Kopfhörer, im Auto oder am Handylautsprecher, in Radiolautstärke:</p>
+  <ul>
+    <li>Ruhige Musik mit einer kurzen Ansage „please wait, connecting“: Die App versucht noch, den Sender zurückzuholen, oder wartet auf das Netz. Ein Aussetzer, der sich in wenigen Sekunden erledigt, bleibt still.</li>
+    <li>Das Radio: Es ist zurück. Die Musik endet, sobald der Sender wieder spielt.</li>
+    <li>Eine Stimme sagt „connection failed“: Die App hat aufgegeben und wartet auf Play.</li>
+  </ul>
+  <p>Die Musik spielt nie während eines Anrufs und stoppt sofort, wenn du Stop oder Pause drückst oder die Kopfhörer abziehst.</p>
+  <p class="tip">Tipp: Fällt ein Sender immer wieder aus, während andere gut spielen, liegt es am Server dieses Senders, nicht an deiner Verbindung. Ein zweiter Sender ist der schnellste Weg, das zu unterscheiden.</p>
+  <p class="tip">Tipp: Nutzt du ein VPN (zum Beispiel Tailscale)? Über mobile Daten kann ein VPN die Adressen der Sender nicht mehr auflösen, und dann fallen alle Sender auf einmal aus, obwohl das Netz funktioniert. Schalte das VPN oder seine eigene DNS-Option aus, und das Radio verbindet sich sofort.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="rechtliches">
+  <h2>Rechtlicher Hinweis</h2>
+  <p class="lead">RadioAndroid ist ein Player für Internetradio-Streams. Die App speichert, hostet oder verbreitet keine Audioinhalte.</p>
+  <p>Sender fügst du selbst hinzu, indem du eine öffentliche Stream-Adresse eingibst. Damit bestätigst du, dass du sie hören darfst und die Bedingungen des jeweiligen Betreibers einhältst. Die Rechte an jedem Stream liegen bei seinem Betreiber oder dessen Lizenzgebern.</p>
+  <p>Die App enthält nur Beispielsender von SomaFM und Radio France. Du kannst sie jederzeit löschen.</p>
+  <p>Die App wird „wie besehen“ bereitgestellt. Für Streams Dritter übernehmen wir keine Verantwortung.</p>
+  <h3>Liebe Nutzerin, lieber Nutzer</h3>
+  <p>RadioAndroid ist ein Werkzeug. Wie du es nutzt, liegt ganz bei dir. Es ist keine App, die ohne Zutun alles fertig mitbringt – sie verlangt ein wenig Einsatz von dir, aber du darfst jeden Sender hinzufügen, den du hören darfst. Die App setzt keine andere Grenze als die, ob ein Sender gerade sendet. Ich tue mein Bestes, damit die App zuverlässig läuft. Viel Spaß. Viel Glück.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="unterstuetzen">
+  <h2>RadioAndroid unterstützen</h2>
+  <p class="lead">Ein privates Ein-Personen-Projekt. Keine Firma dahinter, keine Sponsoren, keine Werbung.</p>
+  <p>RadioAndroid entsteht in meiner Freizeit und wird aus eigener Tasche bezahlt – das Entwicklerkonto, die Testgeräte, die Stunden. Alle Funktionen der App stehen allen zur Verfügung: jeder Sender, der Equalizer, Playlists, Hintergründe, Android Auto. Es gibt keine Bezahlversion und nichts, was erst nach einer Zahlung freigeschaltet wird.</p>
+  <p class="lead">Wenn du helfen möchtest</p>
+  <ul>
+    <li>Tippe auf die Tasse <span class="mi">local_cafe</span> in der oberen Leiste. Diese Seite hat zwei Spendenlinks; beide öffnen sich in deinem normalen Browser.</li>
+  </ul>
+  <p class="tip">Spenden ist völlig freiwillig und ändert nichts an der App. Es schaltet keine Funktionen frei und bringt keinen Vorteil – Unterstützer und alle anderen nutzen genau dasselbe RadioAndroid.</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+
+<section id="technik">
+  <h2>Technik und Kompatibilität</h2>
+  <p>Die App ist mit C# und .NET MAUI gebaut, für .NET 10.</p>
+  <h3>Hybridmodus – zwei Audio-Engines</h3>
+  <p>Die App spielt über zwei Engines und wählt automatisch die richtige für jeden Sender:</p>
+  <ul>
+    <li><b>VLC</b> – LibVLC (LGPL-Lizenz). Spielt die meisten Sender.</li>
+    <li><b>EXO</b> – ExoPlayer / AndroidX Media3 (Apache-2.0-Lizenz). Spielt HLS-Sender (.m3u8).</li>
+  </ul>
+  <p>Der Equalizer und deine Presets funktionieren auf beiden genau gleich – nichts einzurichten.</p>
+  <p>Unterstützt Android 8 und neuer (API 26+), getestet bis Android 17.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – dasselbe Radio für Windows-PCs, im Microsoft Store.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – dasselbe Radio für Linux-PCs, als .deb-Paket (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>Mehr zu beiden auf der <a href="../../index.html">RadioAndroid-Seite</a>. Die vollständigen Lizenzen der Open-Source-Komponenten stehen in der App (Hilfe → Licenses).</p>
+  <a class="top" href="#inhalt">⤴ Inhalt</a>
+</section>
+</main>
+
+<footer>
+  Danke, dass du RadioAndroid nutzt · <a href="../../index.html">RadioAndroid</a> · Entwickelt von Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>

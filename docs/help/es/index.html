@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Guía de usuario (español)</title>
+<meta name="description" content="Guía de usuario de RadioAndroid para Android en español: añadir emisoras, ecualizador, listas PLS, Android Auto, Bluetooth y reconexión."/>
+<link rel="alternate" hreflang="es" href="https://tmfgroup.dev/RadioAndroidPro/help/es/"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=1"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Idioma">
+    <span class="on">ES</span><a href="../de/index.html">DE</a><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><a href="../pl/index.html">PL</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Guía de usuario</h1>
+  <p>Todo lo que hace la app de radio por internet para Android, explicado paso a paso.</p>
+  <div class="note">Traducido del inglés. La app está en inglés, así que los nombres de los botones aparecen aquí tal y como los ves en pantalla (por ejemplo <b>Find Stations</b> o <b>Save Station</b>). Esta guía corresponde a la versión de Android; las versiones para Windows y Linux tienen su propia ayuda.</div>
+</header>
+
+<main>
+<div class="toc" id="indice">
+  <h2>Contenido</h2>
+  <h3>EMISORAS</h3>
+  <a href="#bienvenida">• Bienvenida</a>
+  <a href="#anadir">• Añadir emisoras de radio</a>
+  <a href="#direccion">• Dirección del stream: qué funciona</a>
+  <a href="#gestionar">• Gestionar emisoras (editor)</a>
+  <a href="#lista">• Controles de la lista de emisoras</a>
+  <a href="#reproductor">• Controles del reproductor</a>
+  <a href="#temporizador">• Temporizador de apagado</a>
+  <h3>SONIDO Y LISTAS</h3>
+  <a href="#ecualizador">• Ecualizador de 10 bandas</a>
+  <a href="#pls">• PLS: guardar, cargar y compartir</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>APARIENCIA</h3>
+  <a href="#apariencia">• Fondos, tema y estilo del reproductor</a>
+  <a href="#vu">• Vúmetro</a>
+  <h3>DÓNDE SUENA LA RADIO</h3>
+  <a href="#portadas">• Portadas (logotipo y álbum)</a>
+  <a href="#segundo-plano">• Reproducción en segundo plano</a>
+  <a href="#bluetooth">• Bluetooth</a>
+  <a href="#android-auto">• Android Auto y modo coche</a>
+  <a href="#voz">• Buscar una emisora por voz</a>
+  <a href="#tv">• TV (Chromecast)</a>
+  <h3>MÁS</h3>
+  <a href="#reconexion">• Protección del stream y reconexión</a>
+  <a href="#legal">• Aviso legal</a>
+  <a href="#apoyo">• Apoyar RadioAndroid</a>
+  <a href="#tecnologia">• Tecnología y compatibilidad</a>
+</div>
+
+<section id="bienvenida">
+  <h2>¡Bienvenido!</h2>
+  <p>RadioAndroid te permite escuchar emisoras de radio por internet, gestionar tus propias listas y disfrutar de un sonido de calidad con un ecualizador de 10 bandas.</p>
+  <p class="lead">En el primer inicio, Android pregunta si la app puede enviar notificaciones. La radio funciona igual con cualquier respuesta: la reproducción en segundo plano, Android Auto y la tarjeta del reproductor en el panel de notificaciones no dependen de ello.</p>
+  <p class="lead">En Android 8–9 la app también pide acceso al almacenamiento, necesario para guardar y cargar listas y ajustes del ecualizador. Pulsa <b>Allow</b> cuando aparezca el aviso.</p>
+  <p>La app empieza con algunas emisoras de ejemplo (ya marcadas como favoritas <span class="mi">star</span>) para que la pruebes enseguida, también en Android Auto: varios canales de SomaFM (una emisora sin publicidad, mantenida por sus oyentes, que acepta apps de terceros) y France Musique, de la radio pública Radio France. Son solo ejemplos: bórralos o sustitúyelos por los tuyos cuando quieras.</p>
+  <p class="tip">Las emisoras de ejemplo se usan de forma legítima: son direcciones públicas cuyos operadores permiten el acceso desde apps de terceros. La app no aloja ni retransmite audio; solo se conecta a los streams de las propias emisoras. Las emisoras que añadas tú son tu responsabilidad: asegúrate de tener derecho a escucharlas.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="anadir">
+  <h2>Cómo añadir emisoras de radio</h2>
+  <h3>La forma más rápida: Find Stations</h3>
+  <ol>
+    <li>Pestaña <b>Stations</b> → botón naranja ➕ → pulsa <span class="mi">search</span> <b>Find Stations</b> y escribe parte del nombre de la emisora. Un país y un género acotan la lista.</li>
+    <li>Pulsa ▶ antes de ＋: la emisora suena un momento para que la oigas primero. Una emisora que no suena ahora tampoco sonará después de añadirla; solo oirías la música de espera y «Connection failed». Al salir de la búsqueda vuelve lo que estaba sonando.</li>
+    <li>＋ rellena el nombre y la dirección: revisa el nombre y pulsa <b>Save Station</b>.</li>
+  </ol>
+  <p>Bajo los campos <b>Country</b> y <b>Genre</b> aparece una lista con los países y géneros más populares primero (los que tienen más emisoras). Escribe unas letras para acotarla, por ejemplo «spa» para Spain o «ja» para jazz, y pulsa una entrada para elegirla: la búsqueda empieza al momento. Un campo Country vacío significa todos los países. En Genre también puedes escribir cualquier palabra.</p>
+  <p>La búsqueda recuerda el último nombre, país y género. Después de guardar una emisora, abre de nuevo Find Stations y la misma lista vuelve a estar ahí, lista para la siguiente. Vacía un campo para quitar ese filtro.</p>
+  <p>La lista muestra 50 emisoras cada vez, las más escuchadas primero. Si hay más, los botones al final de la lista avanzan (<b>Next 50</b>) o retroceden (<b>Prev 50</b>).</p>
+  <p class="tip">La búsqueda usa Radio Browser (radio-browser.info), un directorio gratuito mantenido por oyentes. Es un proyecto comunitario independiente: la app no está vinculada a él ni responde de sus datos, y las emisoras y sus contenidos pertenecen a sus emisores. Lo que escribes se envía a ese servicio. Si no responde, la búsqueda lo vuelve a intentar sola. Faltan algunas emisoras locales, y una emisora o su dirección puede estar desactualizada. Si un resultado no suena, oirás la música de espera con la voz «Please wait, connecting» y después «Connection failed»: no es un fallo de la app, la emisora ya no existe; elige otro resultado o busca la emisora en la web.</p>
+
+  <h3>Find in Web, paso a paso</h3>
+  <ol>
+    <li>Ve a la pestaña <b>Stations</b>.</li>
+    <li><b>Pulsa el botón naranja ➕</b>: se abre el editor de emisoras.</li>
+    <li>Pulsa <span class="mi">public</span> <b>Find in Web</b> para abrir fmstream.org.</li>
+    <li>Navega y encuentra tu emisora favorita.</li>
+    <li><b>¡Comprueba en la web que el stream funciona!</b></li>
+    <li>Copia la dirección (URL) del stream.</li>
+    <li>Vuelve a la app: la dirección copiada aparece sola en el campo <b>Stream URL</b> (Android puede avisar brevemente de que la app ha leído el portapapeles).</li>
+    <li>Escribe el nombre de la emisora.</li>
+    <li>Pulsa <span class="mi">save</span> <b>Save Station</b> para añadirla.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="Editor de emisoras con los botones Find Stations y Find in Web" loading="lazy"/></figure>
+  <h3>Más fácil: el enlace DIRECT</h3>
+  <p>Después de pulsar una tasa de bits, pulsa <b>↗DIRECT</b> bajo el reproductor, al final de la página. El stream se abre solo en una pestaña nueva del navegador, así que la barra de direcciones contiene la URL exacta, lista para copiar, y ▶ en esa pestaña te deja comprobar que suena. Suele ser más rápido que seleccionar la dirección bajo el reproductor.</p>
+  <p class="tip">Consejo: también puedes usar tus propios streams; la radio admite cualquier dirección que funcione y sea de acceso público.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="direccion">
+  <h2>Dirección del stream: qué funciona</h2>
+  <p>Una emisora necesita una dirección de stream válida (http://, https://, rtsp://, rtsps://, mms://, mmsh:// o mmst://). La app comprueba el formato antes de guardar. Si la dirección es incorrecta o no está disponible, la app simplemente detiene la reproducción; no se cierra.</p>
+  <p>Un enlace a una lista (.pls o .m3u) se convierte al guardar en el stream al que apunta: la emisora guarda la dirección del stream, no la de la lista.</p>
+  <ul>
+    <li>Cualquier web que reproduzca una emisora en el navegador puede servir como fuente de la dirección.</li>
+    <li>Mejor una dirección estable y de acceso público.</li>
+  </ul>
+  <p class="lead">Tasa de bits recomendada: en el coche o por Bluetooth 32–96 kbps; con Wi-Fi en casa 128–320 kbps. Mejor conexión: Wi-Fi, 5G o 4G.</p>
+  <p class="tip">Por la enorme variedad de formatos no es posible una validación automática completa; una prueba rápida a mano es siempre lo más seguro.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="gestionar">
+  <h2>Gestionar emisoras</h2>
+  <p>Botones del editor de emisoras (pestaña Stations → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b>: añade una emisora nueva o actualiza una existente (si coincide el nombre).</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b>: elimina la emisora seleccionada.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b>: abre fmstream.org (ver «Cómo añadir»).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b>: busca emisoras por nombre, escúchalas y añádelas (ver «Cómo añadir»).</li>
+  </ul>
+  <p class="tip">Guardar, cargar y compartir listas completas se hace en la pestaña PLS (ver la sección PLS).</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="lista">
+  <h2>Controles de la lista de emisoras</h2>
+  <p class="lead">Botones redondos en la parte superior de la pestaña Stations:</p>
+  <h3>➕ Añadir una emisora</h3>
+  <p>El círculo naranja ➕ abre el editor de emisoras (ver «Gestionar emisoras»).</p>
+  <h3>⊞ / ☰ Vista</h3>
+  <ul>
+    <li>⊞ <b>Lista</b>: las emisoras en una lista con un botón de edición <span class="mi">edit</span>.</li>
+    <li>☰ <b>Mosaico</b>: las emisoras como cuadrícula de mosaicos: dos columnas en el móvil, más en una tableta o pantalla ancha. Una instalación nueva empieza en mosaico.</li>
+  </ul>
+  <h3>Reordenar arrastrando</h3>
+  <p>Mantén pulsada una emisora y arrástrala a su nuevo sitio. El orden se guarda solo.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Qué pasa al tocar</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Ir a la radio</b>: tocar una emisora la reproduce y cambia a la pestaña Radio.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Quedarse aquí</b>: tocar una emisora la reproduce sin salir de la pestaña Stations.</li>
+  </ul>
+  <p>Toca el mosaico de la emisora que suena para detenerla; tócalo otra vez para reproducirla. En el coche, el mosaico es el botón Play / Stop más grande de la pantalla.</p>
+  <p class="lead">Mini reproductor: en el modo «Quedarse aquí» aparece una barra naranja al final de la lista: logotipo de la emisora, ▶/⏹ a la izquierda, y el nombre de la emisora con una flecha ⌃ a la derecha; toca cualquiera de los dos para abrir el reproductor completo.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Lista de emisoras con el mini reproductor naranja" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Favoritos</h3>
+  <ul>
+    <li>Toca la estrella junto a cualquier emisora para marcarla como favorita. La estrella se vuelve dorada.</li>
+    <li>El botón <span class="mi">star</span> de la barra superior activa el filtro de favoritos. Con él activo, la lista, Prev/Next, el deslizamiento, la cola de Android Auto y los controles Bluetooth funcionan solo con tus favoritas.</li>
+  </ul>
+  <p class="tip">⚠ Reordenar arrastrando está desactivado con el filtro de favoritos: reordenar una lista parcial haría perder el orden completo.</p>
+  <p class="tip">Si activas el filtro sin tener favoritas, la app muestra la lista completa; no se pierde ninguna emisora.</p>
+  <p class="tip">La vista, el comportamiento al tocar y los favoritos se guardan solos y se recuperan en el siguiente inicio.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="reproductor">
+  <h2>Controles del reproductor</h2>
+  <ul>
+    <li>▶ <b>Play</b> inicia la reproducción, ■ <b>Stop</b> la detiene.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> cambian de emisora; deslizar a la izquierda o a la derecha sobre la tarjeta de la emisora o la portada hace lo mismo.</li>
+    <li>Doble toque en la portada o en la tarjeta de la emisora para reproducir o detener: toda la imagen es el botón, así que no hace falta apuntar al pequeño ▶ en un coche en marcha. El botón ▶ / ■ late para confirmarlo. Hacen falta dos toques rápidos a propósito: un solo toque o un bache no hace nada.</li>
+    <li>La línea bajo el nombre de la emisora muestra Artista - Título, y también el álbum cuando se encuentra el disco. Una línea demasiado larga se desplaza despacio. Un título que la emisora envía dos veces seguidas se muestra una sola vez. Con la radio parada la línea dice <i>♪ RadioAndroid welcome</i>.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Gestos del reproductor: deslizar y doble toque" loading="lazy"/></figure>
+  <ul>
+    <li>El control deslizante bajo Play / Stop es el volumen multimedia del teléfono, el mismo que cambian los botones laterales. Pulsa un botón y el control se mueve; mueve el control y el teléfono le sigue. También cambia el volumen de cualquier otra app multimedia.</li>
+    <li><span class="mi">volume_up</span> en el extremo izquierdo del control silencia el sonido sin detener la radio: la emisora sigue sonando en silencio, así que el sonido vuelve al instante, sin reconectar. El icono se vuelve naranja y muestra <span class="mi">volume_off</span>. Tócalo otra vez, mueve el control o sube el volumen para quitar el silencio. En algunos teléfonos la primera pulsación de subir volumen solo muestra el panel de volumen: púlsalo una vez más.</li>
+    <li>Una <span class="mi">star</span> dorada aparece junto al nombre cuando la emisora que suena es favorita.</li>
+    <li>El volumen y Prev / Next solo están en esta pantalla. En la pestaña Stations, Play / Stop es el mosaico de la emisora que suena o el mini reproductor.</li>
+  </ul>
+  <h3>Iconos de la barra superior (página Radio)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span>: marca la emisora actual como favorita; se guarda al instante.</li>
+    <li><span class="mi">tune</span>: abre el ecualizador de 10 bandas.</li>
+    <li><span class="mi">settings</span>: abre los ajustes: <b>Sound</b> (si los avisos de otras apps bajan la radio, <b>Play on start</b>) y <b>Appearance</b> (vúmetro, tema, estilo del reproductor, opacidad de la portada, portadas de canciones, fondos).</li>
+    <li><span class="mi">menu_book</span>: abre la guía de usuario.</li>
+    <li><span class="mi">bedtime</span>: el temporizador de apagado, a la izquierda de la <span class="mi">star</span>. Toca la luna para ponerlo.</li>
+    <li>La etiqueta del extremo izquierdo (mp3, AAC, m3u8…) es el formato de lo que suena. Tócala para ver el resto (abajo).</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, desactivado por defecto): abrir la app desde su icono reproduce la última emisora. Si aún no hay red, la espera hasta 30 s. No arranca encima de una radio que ya suena, por ejemplo desde Android Auto.</p>
+  <h3>Lo que el stream dice de sí mismo</h3>
+  <p>La etiqueta muestra el formato del stream que suena, por ejemplo mp3, AAC o m3u8. Tócala y se despliega todo lo que declara el stream: la emisora y su dirección, la tasa de bits, la frecuencia de muestreo, el número de canales y el género si el servidor lo anuncia. Tócala otra vez para plegarla.</p>
+  <p>Las filas que no ves son datos que el stream no envía. Nada obliga a una emisora a declarar su tasa de bits, y muchas no lo hacen; en vez de mostrar un cero o «desconocido», el panel omite esa línea. Una tasa de bits que falta es una emisora discreta, no un fallo de la app. Cuando la cifra se mide en vez de leerse, aparece con un ~ delante.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="temporizador">
+  <h2>Temporizador de apagado</h2>
+  <p class="lead">Deja que la radio se apague sola. La luna de la barra superior es el botón y, con un temporizador en marcha, la cuenta atrás.</p>
+  <p>Toca la luna <span class="mi">bedtime</span>, a la izquierda de la <span class="mi">star</span>, y elige una de dos cosas:</p>
+  <ul>
+    <li><b>Stop playback after</b>: 15, 30 o 45 minutos, 1 h, 1,5 h o 2 h. El panel sigue abierto para que puedas ajustarlo antes de salir.</li>
+    <li>…o <b>Stop at a set time</b>: abre dos ruedas, horas y minutos. Siguen el formato del reloj del teléfono: 00–23 con hora de 24 horas, si no 1–12 con AM/PM. Ajústalas, pulsa OK y el temporizador empieza en ese momento; Cancel lo deja todo como estaba. Una hora que ya ha pasado hoy se toma como de mañana, como en un despertador. Esta opción cierra el panel.</li>
+  </ul>
+  <p>Con algo programado aparece <b>+5 min</b>. Suma a lo que ya hay: 15 min y un toque dan 20, cualquier total que quieras, no solo los seis preajustes. Tocar otro preajuste sustituye el temporizador en vez de sumar. Cierra el panel con ✕ o tocando fuera.</p>
+  <h3>Mientras funciona</h3>
+  <p>La luna se convierte en una etiqueta naranja con la cuenta atrás, y la notificación de reproducción muestra cuánto queda, así que puedes mirarlo sin abrir la app. Abre de nuevo el panel para +5 min o para <b>Cancel timer</b>: cancelar solo quita el temporizador, la música sigue.</p>
+  <p>Al llegar la hora, la reproducción se detiene y la notificación desaparece. Nada más: la app sigue abierta y tu emisora seleccionada, así que un toque en Play la vuelve a poner.</p>
+  <p class="tip">Consejo: detener la reproducción tú mismo también borra el temporizador, desde la app, la notificación, el coche o un botón de los auriculares. Es a propósito: si no, una emisora que pusieras más tarde se cortaría a una hora que ya habías olvidado. Una interrupción que no has pedido se trata distinto: una llamada o desconectar los auriculares pausa la música pero deja el temporizador en marcha. Un temporizador tampoco sobrevive a reiniciar la app.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="ecualizador">
+  <h2>Ecualizador de 10 bandas</h2>
+  <p>El ecualizador integrado funciona en tiempo real y mejora claramente el sonido, incluso con streams de baja tasa de bits. Ábrelo con el botón <span class="mi">tune</span> en la pestaña Radio o Stations.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b>: guarda el ajuste actual como archivo .json en <code>Downloads/RadioAndroid/EQ/</code>.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b>: carga cualquier archivo .json de ecualizador con el selector de archivos.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b>: recupera la curva inicial de la app. No es plana: para oír la emisora tal como se emite, apaga el ecualizador.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b>: baja o sube toda la curva en pasos de 2 dB, sin cambiar su forma.</li>
+    <li><span class="mi">link</span> <b>Link</b>: mueve las bandas vecinas junto con la que arrastras.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b>: el botón redondo de la derecha apaga y enciende todo el ecualizador. Tus ajustes se conservan mientras está apagado.</li>
+  </ul>
+  <p>Para compartir un ajuste, usa <span class="mi">share</span> <b>Share PLS</b> en la pestaña PLS y abre la carpeta EQ en el selector. Quien lo recibe lo guarda en la misma carpeta y lo aplica con Load EQ.</p>
+  <h3>Nivel de toda la curva (▼ ▲)</h3>
+  <p>Cada toque mueve todas las bandas 2 dB a la vez, así que la forma de la curva no cambia. Úsalo cuando un ajuste suena bien pero queda demasiado alto o bajo incluso con las teclas de volumen. El paso se detiene en cuanto la primera banda llega al tope, y el botón se pone gris. No se aplana nada: pulsa la flecha contraria y la curva vuelve.</p>
+  <p class="tip">Consejo: baja la curva unos pasos si una emisora distorsiona en los pasajes fuertes.</p>
+  <h3>Bandas enlazadas (<span class="mi">link</span>)</h3>
+  <p>Con Link activado, al arrastrar un control los de alrededor le siguen en la misma dirección: cuanto más cerca, más le siguen. Obtienes una curva suave (más graves, agudos más brillantes) en vez de un corte estrecho. Con Link desactivado, cada banda se mueve sola: úsalo para correcciones finas. El botón solo cambia cómo funciona el arrastre; nunca mueve nada por sí mismo, y Load o Reset siempre dan el ajuste exacto.</p>
+  <p class="tip">Consejo: activa Link para encontrar rápido el sonido que te gusta y desactívalo para pulir bandas sueltas.</p>
+  <h3>Ajustes del ecualizador en el coche</h3>
+  <p>Android Auto tiene una pestaña <b>Presets EQU</b> junto a tus emisoras. Muestra los ajustes que guardaste con Save EQ, nada más. Toca uno y se aplica a lo que escuchas; la música no se detiene, así que puedes probar uno tras otro hasta que la emisora suene bien. Elegir un ajuste también enciende el ecualizador. Como el ecualizador trabaja unos decibelios por debajo de la señal original, pasar de EQ Off a un ajuste suena también un poco más bajo: sube el volumen un paso o levanta la curva con ▲.</p>
+  <p>Lo que cambias en el teléfono aparece en el coche y al revés: es un solo ajuste, no dos.</p>
+  <p>La pestaña muestra los ajustes guardados por esta instalación de la app. Actualizar la app no cambia nada. Un ajuste que te han enviado, o uno dejado en la carpeta por una instalación anterior (instalar de cero, no actualizar), no aparece: Android no deja a una app leer archivos de una carpeta compartida que no ha escrito ella. No se pierden: ábrelo con Load EQ y guárdalo otra vez con Save EQ; desde entonces aparece en el coche.</p>
+  <p class="tip">Consejo: guarda un ajuste para cada fuente que te dé problemas (un stream AAC pobre o los altavoces del coche) y cambia entre ellos desde la pestaña.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="pls">
+  <h2>Pestaña PLS: guardar, cargar y compartir listas</h2>
+  <p>Guarda tu lista de emisoras como lista de reproducción, cárgala de nuevo, comparte archivos con otras personas o vacía la lista para empezar de cero.</p>
+  <p class="lead">Dónde están los archivos:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code>: listas (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code>: ajustes del ecualizador (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code>: fondos (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: hace falta el permiso de almacenamiento para guardar listas y ajustes en Downloads/RadioAndroid/. Si aparece el aviso del sistema, pulsa Allow; sin este permiso no se puede guardar ni cargar.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Guarda la lista actual en formato .json y .pls en <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li>Si ya existe un archivo con el mismo nombre, se añade un número automáticamente.</li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Abre el selector de archivos del sistema: elige un archivo .json o .pls.</li>
+    <li>Después de importar, la app cambia sola a la pestaña Stations.</li>
+    <li>Se conservan las marcas de favoritos de tu lista actual.</li>
+    <li>Las entradas repetidas (misma URL o nombre) se eliminan automáticamente.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Abre el selector en <code>Downloads/RadioAndroid/PLS/</code>: elige uno o varios archivos y envíalos con cualquier app (Gmail, WhatsApp, Drive…).</li>
+    <li>Es el mismo selector para todo: ve a la carpeta EQ para compartir un ajuste o a Skins para compartir un fondo. Quien lo recibe lo guarda en la carpeta correspondiente y lo carga en la app.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b>: elimina TODAS las emisoras de tu lista (¡con cuidado!).</p>
+  <h3>Formatos de importación</h3>
+  <ul>
+    <li><b>JSON</b>: solo el formato de RadioAndroid, exportado por esta app.</li>
+    <li><b>PLS</b>: formato estándar. Se importan todas las direcciones http:// y https://. Los archivos locales y las rutas de red local se omiten.</li>
+  </ul>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: una lista nueva a partir de las guardadas</h2>
+  <p>Está en la pestaña PLS. Monta una lista nueva con emisoras de listas que ya guardaste; no crea emisoras desde cero.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Abre el selector (empieza en <code>Downloads/RadioAndroid/PLS/</code>). Elige una o varias listas .json o .pls.</li>
+    <li>Todos los streams se unen en una sola lista. Las entradas con nombre repetido se eliminan automáticamente.</li>
+  </ul>
+  <h3>☑ Elegir streams</h3>
+  <ul>
+    <li>Marca la casilla de cada stream que quieras en la lista nueva.</li>
+    <li><b>Select all</b> marca o desmarca todos a la vez. El contador encima de la lista muestra cuántos hay marcados.</li>
+  </ul>
+  <h3>↕ Reordenar</h3>
+  <ul>
+    <li>Mantén pulsado un stream y arrástralo por el asa ≡ de la derecha.</li>
+    <li>La lista nunca se ordena sola: el orden es tuyo y la lista nueva se guarda tal cual.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Pide un nombre de archivo y guarda un par de archivos nuevos (.json y .pls) en <code>Downloads/RadioAndroid/PLS/</code> en tu orden.</li>
+    <li><b>La lista nueva solo se guarda; NO se carga en la app.</b> Usa la pestaña PLS → Load PLS para importarla.</li>
+  </ul>
+  <p class="tip">💡 Receta: ¿te han pasado listas por Gmail, WhatsApp o Drive? Guarda los archivos .json / .pls en el teléfono, pulsa Load y elígelos todos a la vez, marca las emisoras que te gusten, ordénalas y pulsa Create para tener tu propia lista combinada.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="apariencia">
+  <h2><span class="mi">palette</span> Personalizar la apariencia</h2>
+  <p>Personaliza el aspecto de varias formas independientes; combínalas como quieras.</p>
+  <h3>Tema de la app: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Define el color de las pestañas y la barra superior, sin depender del tema del sistema:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b>: barras blancas, texto oscuro.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b>: barras negras, texto naranja.</li>
+    <li><span class="mi">palette</span> <b>Auto</b>: las barras toman el color medio del fondo actual, y todo lo que hay en ellas se vuelve blanco o negro, lo que mejor se lea.</li>
+  </ul>
+  <h3>Estilo del reproductor: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b>: la portada llena la pantalla; las tarjetas toman el color de las barras y cada tecla que no es la acción naranja principal es gris pizarra, a juego con tu fondo.</li>
+    <li><b>Vintage</b>: un equipo hi-fi: la portada en una ventana cuadrada, el nombre de la emisora en matriz de puntos, vúmetros de aguja y teclas metálicas; el resto de la app sigue el mismo estilo.</li>
+  </ul>
+  <p class="lead">Teclas junto a la portada (Vintage):</p>
+  <ul>
+    <li><b>EQ</b>: ecualizador encendido/apagado; la lámpara muestra el estado.</li>
+    <li><b>EDIT</b>: abre la página del ecualizador.</li>
+    <li><b>SILVER / BLACK</b>: el acabado; Modern recupera tu fondo y tu tema.</li>
+    <li><b>DUCK</b>: lámpara encendida, la radio baja bajo los avisos de navegación y notificaciones; apagada, mantiene el nivel. Las llamadas la pausan siempre y vuelve después. También en Settings → Sound.</li>
+  </ul>
+  <p>Las lámparas encima del nombre muestran lo que informa la emisora: formato, tasa de bits, STEREO, DIGITAL EQ y una estrella para las favoritas. Una lámpara apagada solo significa que la emisora no lo dice. Desliza el medidor de lado para cambiar las agujas por columnas de puntos y al revés. Son decorativos: no miden el sonido. En la lista, la emisora que suena se ilumina en turquesa.</p>
+  <p class="tip">En una pantalla pequeña la ventana de la portada se reduce o se oculta. La app empieza en Modern.</p>
+  <h3>Fondo (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 fondos de color más uno totalmente personalizado. Toca una muestra para cambiar al instante: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b>: diseña tu propio fondo con controles RGB. Al tocar la muestra aparecen tres grupos de controles:</p>
+  <ul>
+    <li><b>Start colour</b>: esquina superior izquierda del degradado.</li>
+    <li><b>End colour</b>: esquina inferior derecha del degradado.</li>
+    <li><b>Dots colour</b>: color y opacidad del patrón de puntos.</li>
+  </ul>
+  <p class="tip">Cada movimiento se aplica al instante, sin botón Aplicar, y se guarda solo. La franja de vista previa bajo los controles se puede tocar para ampliarla.</p>
+  <h3><span class="mi">save</span> Ajustes de fondo: guardar, cargar y compartir</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b>: pon nombre a tu combinación; se guarda en la carpeta Skins.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b>: abre el selector en la carpeta Skins; elige un archivo para aplicarlo.</li>
+  </ul>
+  <p>Antes de guardar, marca <b>«Also save VU meter, cover art &amp; theme»</b> para incluir el modo y color del vúmetro, la opacidad de la portada, el interruptor Track covers y el tema Dark/Light. Al cargar el ajuste se recupera todo. Sin marcar, el ajuste solo cambia los colores del fondo.</p>
+  <p class="tip">⚠️ Cargar un archivo equivocado (un ajuste de ecualizador, una lista u otro JSON) es seguro: la app lo comprueba y muestra un error sin cambiar nada.</p>
+  <p class="lead">7 fondos × 5 modos de vúmetro × 9 colores = 315 combinaciones, más degradados personalizados sin límite. Todo se guarda solo.</p>
+  <p class="tip">💡 Consejo: con fondos oscuros (Black, Purple, Ocean) el vúmetro White da el mejor contraste; el fondo Brown combina bien con el tema Rainbow.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> Vúmetro</h2>
+  <h3>Modo de visualización (desliza el vúmetro a izquierda / derecha)</h3>
+  <ul>
+    <li>▬▬ Barras horizontales: cinco franjas.</li>
+    <li>▮▮ Barras verticales: columnas, como un analizador de espectro.</li>
+    <li>〜 Osciloscopio: curvas que fluyen.</li>
+    <li>░░ Barra LED: medidor de nivel en matriz de puntos.</li>
+    <li>▀▀ Banner LED: barra a todo lo ancho que se desplaza.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="Estilos del vúmetro en el reproductor Modern" loading="lazy"/></figure>
+  <p>Estos 5 estilos son del reproductor Modern. Vintage tiene sus propios dos medidores tras el cristal (agujas o diez columnas de puntos luminosos), y deslizar el medidor cambia entre ellos. Cada estilo recuerda su elección.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="Vúmetro del reproductor Vintage" loading="lazy"/></figure>
+  <p class="tip">En Vintage tocar el medidor no cambia nada: su color es el brillo propio del panel.</p>
+  <p class="tip">El medidor es una animación que acompaña la reproducción: muestra que una emisora suena, no mide el sonido.</p>
+  <p>El vúmetro se puede ocultar del todo en Settings (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). Es lo único en pantalla que no para de moverse mientras suena una emisora; al apagarlo la app usa aproximadamente un tercio del tiempo de procesador, en cualquier estilo. Vale la pena en un teléfono antiguo o en un viaje largo con batería. El sonido no cambia.</p>
+  <h3>Color del vúmetro (toca el vúmetro para cambiarlo)</h3>
+  <p>9 paletas: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="portadas">
+  <h2>🖼 Portadas: logotipo de la emisora y del álbum</h2>
+  <p>RadioAndroid busca y muestra las portadas automáticamente, sin configurar nada.</p>
+  <ul>
+    <li><b>Logotipo de la emisora</b>: al poner una emisora, la app busca su logotipo en internet (Radio Browser y el catálogo de RadioTunes) y muestra el que coincide con el nombre de la emisora. El nombre no tiene que ser exacto, pero sí reconocible.</li>
+    <li><b>Portada del álbum</b>: cuando el stream envía «Artista - Título», la app busca la portada de la canción en los catálogos de iTunes y Deezer y la actualiza con cada cambio de canción. Funciona con cualquier emisora que envíe esos datos. La portada viene del disco en el que apareció primero la canción: primero el álbum original, al final recopilatorios y reediciones.</li>
+  </ul>
+  <p><b>Portadas que no encajan con la música</b>: la portada se busca por artista y título, así que una emisora que pone el nombre de un programa o un anuncio en el título puede mostrar una imagen sin relación. Desactiva <b>Track covers</b> en Settings (⚙): entonces se queda el logotipo de la emisora, y sin logotipo la imagen de la radio.</p>
+  <p><b>¿Prefieres no ver logotipos?</b> Desactiva <b>Station logos</b> en Settings: la app deja de buscar los logotipos y muestra en su lugar la imagen de RadioAndroid. Con Track covers activado, la portada de la canción sigue apareciendo cuando se encuentra.</p>
+  <p><b>¿Imagen demasiado brillante?</b> Settings (⚙) → <b>Cover Art Opacity</b> la atenúa. Modern y Vintage recuerdan cada uno su nivel.</p>
+  <p class="tip">Las portadas se muestran en la página Radio, en la notificación, en dispositivos Bluetooth y en Android Auto; los ajustes Track covers y Station logos valen para todos ellos.</p>
+  <p class="tip">Para emisoras de RadioTunes, lo más fácil es descargar tu lista de favoritas de RadioTunes como archivo .pls y cargarla con Load PLS: los nombres llegan ya en el formato correcto. A mano: «RadioTunes - » seguido del nombre exacto del canal (por ejemplo «RadioTunes - Smooth Jazz»).</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="segundo-plano">
+  <h2>Reproducción en segundo plano</h2>
+  <p>La radio sigue sonando en segundo plano. Puedes:</p>
+  <ul>
+    <li>Cambiar a otras apps mientras escuchas.</li>
+    <li>Apagar la pantalla y seguir escuchando.</li>
+    <li>Controlar la reproducción desde el panel de notificaciones.</li>
+    <li>Tocar la notificación, o la tarjeta multimedia de los ajustes rápidos, para volver directamente a la radio; abre RadioAndroid aunque la app estuviera cerrada y otro reproductor esté en pantalla.</li>
+  </ul>
+  <h3>Cerrar la ventana no detiene la radio</h3>
+  <p>Es a propósito: salir de la pantalla o pulsar Atrás solo aparta la app; la música sigue, como en un reproductor de música. Eso es lo que mantiene la radio viva en el bolsillo, en el coche o con la pantalla apagada.</p>
+  <p>Cómo terminar la reproducción:</p>
+  <ul>
+    <li>Pulsa <b>Stop</b> en la app, el cuadrado rojo. Es el botón que termina la sesión y deja que la app se cierre.</li>
+    <li>En el coche: la orden Stop desde la unidad del coche o desde Android Auto hace lo mismo.</li>
+    <li>Desde la pantalla de bloqueo, la notificación o un botón de los auriculares puedes pausar: el sonido se para y una pulsación lo devuelve.</li>
+  </ul>
+  <p>Quitar la app de la lista de apps recientes no termina la reproducción; la radio sigue sonando a propósito. Usa Stop.</p>
+  <h3>Si la radio se calla sola</h3>
+  <p>Algunos teléfonos, tabletas y unidades de coche tienen su propio ahorro de energía o limpiador de memoria que duerme las apps en segundo plano; la radio puede callarse al rato con la pantalla apagada aunque no hayas pulsado Stop.</p>
+  <ul>
+    <li>En los ajustes del teléfono abre Aplicaciones → RadioAndroid → Batería y elige «Sin restricciones» (el nombre cambia según la marca).</li>
+    <li>Si tu dispositivo tiene una lista de apps protegidas o de inicio automático, añade RadioAndroid.</li>
+    <li>En la lista de apps recientes, bloquea la tarjeta de RadioAndroid si tu teléfono lo permite (normalmente un candado o una pulsación larga).</li>
+  </ul>
+  <p class="tip">Consejo: no hay botón Salir aparte. En Android haría exactamente lo mismo que Stop.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Dispositivos Bluetooth</h2>
+  <p class="lead">Compatibilidad Bluetooth completa: auriculares, altavoces, equipos de audio del coche, y equipos hi-fi o receptores con Bluetooth integrado.</p>
+  <ul>
+    <li>Audio hacia cualquier dispositivo Bluetooth.</li>
+    <li>Botones de control (Play / Next / Prev / Stop / volumen).</li>
+    <li>Nombre de la emisora y portada en la pantalla del dispositivo.</li>
+    <li>El mando de un equipo hi-fi o receptor también funciona: sus teclas de reproducir y saltar ponen, paran y cambian emisoras.</li>
+    <li>Cuando el dispositivo se desconecta, la radio se pausa en vez de seguir a todo volumen por el altavoz del teléfono; pulsa Play para continuar.</li>
+  </ul>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto y modo coche</h2>
+  <p class="lead">Integración completa con Android Auto: radio en el coche sin manos y sin distracciones.</p>
+  <p>Para que Android Auto funcione debe haber al menos una emisora en la app. Añadir, borrar o cargar emisoras actualiza Android Auto automáticamente, sin reiniciar.</p>
+  <p class="lead">En la pantalla del coche y en el volante puedes:</p>
+  <ul>
+    <li>Ver la lista completa de emisoras y tocar cualquiera para ponerla.</li>
+    <li>Usar Play / Pause / Stop y emisora siguiente / anterior.</li>
+    <li>Ver el nombre de la emisora y la portada.</li>
+    <li>Ver la canción y el artista cuando el stream los envía.</li>
+    <li>Junto a los controles (Android 13 y posteriores) hay dos botones: los controles deslizantes encienden o apagan el ecualizador, igual que On/Off en la página del ecualizador (gris = apagado). Apagado da el sonido limpio, sin tocar por la app: lo adecuado si el coche tiene su propio ecualizador. La estrella añade la emisora que suena a favoritos o la quita; quitarla no para la música. El teléfono lo refleja al instante. Ambos botones solo aparecen con Android Auto conectado.</li>
+    <li>Buscar por voz: toca el icono de búsqueda y di el nombre o parte de él (ver abajo).</li>
+  </ul>
+  <p>Favoritos en el coche: con el filtro <span class="mi">star</span> activado, el coche también muestra y cambia solo entre tus favoritas.</p>
+  <h3>Ajustes del ecualizador en el coche</h3>
+  <p>Las emisoras suenan distinto, así que la curva que va bien con una puede no ir con la siguiente. Android Auto tiene la pestaña <b>Presets EQU</b> junto a tus emisoras: elige un ajuste que guardaste con Save EQ y se aplica sin tocar el teléfono. La música sigue, así que puedes probar uno tras otro. Solo aparecen ajustes guardados por ti; la app no trae ninguno, así que sin ajustes guardados la pestaña muestra una sola línea que lo indica.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="voz">
+  <h2>Buscar una emisora por voz</h2>
+  <p class="lead">Dos formas de llegar a una emisora sin escribir: el campo de búsqueda dentro de la app y el asistente. En un coche en marcha, el campo de búsqueda es la buena.</p>
+  <h3>En el coche: el campo de búsqueda</h3>
+  <p>Abre RadioAndroid en la pantalla del coche y toca el icono de búsqueda. Con el coche en marcha la unidad no deja escribir, así que ofrece el micrófono: esa es la entrada, no una limitación.</p>
+  <p>Di solo el nombre, o solo una parte. Sin nombre de app y sin «pon»: ya estás dentro de RadioAndroid.</p>
+  <p class="say">«Caroline»   «Top Hits»   «Blue»</p>
+  <ul>
+    <li>Todo lo que encaja vuelve como mosaicos de emisoras, el mejor primero: toca uno y suena.</li>
+    <li>Varios resultados es normal y útil; di más del nombre para acotar.</li>
+    <li>Una búsqueda vacía muestra toda tu lista.</li>
+  </ul>
+  <h3>El asistente (Google Assistant / Gemini)</h3>
+  <p>Útil cuando la app ya está sonando y no quieres mirar la pantalla. Tiene una condición y una forma fija.</p>
+  <p>La voz no puede abrir RadioAndroid por ti. Ábrela tú, en la pantalla del coche o en el teléfono, y solo entonces pide una emisora. Con la app cerrada, el asistente responde por su cuenta y la petición nunca llega a tu lista.</p>
+  <p class="lead">Dilo así:</p>
+  <p class="say">«Reproduce la emisora Groove Salad en RadioAndroid»</p>
+  <p>Aquí lo importante es el nombre de la app al final: es lo que indica al asistente que pase la petición a RadioAndroid en vez de responderla él mismo. Es lo contrario que en el campo de búsqueda, donde nombrar la app solo estorba.</p>
+  <p class="tip">En muchas pantallas de coche, en inglés «station» hace que el asistente abra Maps y busque una gasolinera. Si eso te pasa, usa la forma que usarías con un reproductor de música: «pon», «reproduce», «pon la canción».</p>
+  <h3>Lo que entienden los dos</h3>
+  <ul>
+    <li>Las palabras de relleno se ignoran: «radio», «canción», «pon», artículos, etc.</li>
+    <li>Se perdonan acentos y pequeños errores: «groov salat» encuentra Groove Salad.</li>
+    <li>Basta con parte del nombre: una palabra de tres suele ser suficiente.</li>
+    <li>«Pon música» sin nombre reanuda la última emisora que escuchaste.</li>
+    <li>Play, Pause, Siguiente y Anterior funcionan solos, sin nombre de app.</li>
+  </ul>
+  <h3>En qué se diferencian</h3>
+  <p>El campo de búsqueda puede ser impreciso: lista todas las emisoras que encajan y te deja elegir. El asistente no: tiene que elegir una y ponerla, así que si dos de tus emisoras encajan igual de bien, a propósito no pone ninguna. Poner la emisora equivocada mientras conduces es peor que no poner ninguna. Di más del nombre o usa el campo de búsqueda. En cualquier caso, una orden que no encaja con nada nunca interrumpe lo que ya suena.</p>
+  <p class="tip">Nota: ambos funcionan en el coche (Android Auto) con RadioAndroid abierta. Las órdenes para abrirla («abre Groove Salad en RadioAndroid» con la app cerrada) no hacen nada. En el teléfono, Gemini como mucho abre RadioAndroid sin pasar el nombre de la emisora; ahí usa el icono de búsqueda en la pantalla Stations. Ambos límites son de Google y no se pueden arreglar desde la app.</p>
+  <p class="tip">Consejo: nombra tus emisoras como las dirías en voz alta. Un nombre lleno de símbolos es más difícil de acertar por voz.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="tv">
+  <h2>TV por Chromecast</h2>
+  <p>La TV funciona como salida de sonido, igual que un altavoz Bluetooth. Elige el Chromecast como salida de audio en el teléfono, con el botón de salida de la tarjeta del reproductor en el panel de notificaciones. La TV reproduce la radio y muestra el logotipo, el nombre de la emisora, la canción y la portada del álbum.</p>
+  <p>La app no se instala en la TV: el teléfono sigue siendo el reproductor, así que cambias de emisora y paras la radio en el teléfono.</p>
+  <p class="tip">Consejo: mantén el teléfono y el Chromecast en la misma red Wi-Fi.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="reconexion">
+  <h2>Protección del stream y reconexión</h2>
+  <p class="lead">Las interrupciones vienen de la conexión, no de la app, y no deberías tener que pulsar Play cada vez que ocurre una. Así que no hace falta.</p>
+  <p>Un stream puede cortarse por motivos que ninguna app controla: se pierde la señal mientras conduces, el Wi-Fi cambia, el servidor de la emisora falla un momento. Cuando pasa, RadioAndroid se reconecta sola y la reproducción vuelve casi al instante, sin mensajes que cerrar ni botones que pulsar.</p>
+  <p class="lead">Dos casos que conviene conocer:</p>
+  <ul>
+    <li>Si el Wi-Fi está conectado pero no transmite nada (una zona Wi-Fi de la que te has alejado), la app pasa la reproducción a datos móviles y muestra «Playing via mobile data». Esto consume tus datos, y la app vuelve sola al Wi-Fi cuando funciona de nuevo. Si el Wi-Fi desaparece del todo, el aviso se quita y la reproducción sigue con datos móviles.</li>
+    <li>Un corte breve (cambio de Wi-Fi, un momento sin señal) normalmente no se oye: la radio sigue con lo que ya tenía cargado. Si la conexión no vuelve, la reproducción se pausa y espera. Vuelve sola en cuanto hay conexión, si eso ocurre en 3 minutos. Mientras espera, la tecla Play muestra Stop: tócala para dejar de esperar. Si cambias de emisora mientras tanto, la nueva suena cuando vuelve la red.</li>
+  </ul>
+  <p>Reintentar sin fin solo gastaría batería, así que al final la app se rinde y dice cuál de los dos casos fue. Una emisora que sigue sin responder: «Lost connection to this station — pick another from the list, or press &lt; or &gt;.» Sin red durante 3 minutos: «No internet connection — playback stopped.»; pulsa Play cuando vuelvas a tener conexión.</p>
+  <p class="lead">Puedes saber de oído qué hace la app, sin mirar la pantalla (en los auriculares, el coche o el altavoz del teléfono, al volumen de la radio):</p>
+  <ul>
+    <li>Música tranquila con un breve mensaje «please wait, connecting»: la app sigue intentando recuperar la emisora o espera la red. Un corte que se arregla en pocos segundos no suena.</li>
+    <li>La radio: ha vuelto. La música para en cuanto la emisora suena de nuevo.</li>
+    <li>Una voz que dice «connection failed»: la app se ha rendido y espera que pulses Play.</li>
+  </ul>
+  <p>La música nunca suena durante una llamada, y se para al instante al pulsar Stop o Pause o al desconectar los auriculares.</p>
+  <p class="tip">Consejo: si una emisora falla una y otra vez mientras las demás suenan bien, el problema es el servidor de esa emisora, no tu conexión. Probar una segunda emisora es la forma más rápida de saberlo.</p>
+  <p class="tip">Consejo: ¿usas una VPN (Tailscale, por ejemplo)? Con datos móviles una VPN puede dejar de encontrar las direcciones de las emisoras, y entonces todas fallan a la vez aunque la red funcione. Apaga la VPN, o su opción de DNS, y la radio se conecta enseguida.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="legal">
+  <h2>Aviso legal</h2>
+  <p class="lead">RadioAndroid es un reproductor de streams de radio por internet. No aloja, almacena ni retransmite contenido de audio.</p>
+  <p>Las emisoras las añades tú introduciendo una dirección pública de stream. Al hacerlo confirmas que tienes derecho a escucharlas y que respetas las condiciones de cada operador. Los derechos de cada stream pertenecen a su operador o a sus licenciantes.</p>
+  <p>La app solo incluye emisoras de ejemplo de SomaFM y Radio France. Puedes borrarlas cuando quieras.</p>
+  <p>La app se ofrece «tal cual». No respondemos de los streams de terceros.</p>
+  <h3>Querido usuario</h3>
+  <p>RadioAndroid es una herramienta. Cómo la uses depende por completo de ti. No es una app lista para usar sin más: requiere un poco de esfuerzo por tu parte, pero eres libre de añadir cualquier emisora que tengas derecho a escuchar. La app no pone otro límite que el de si una emisora está emitiendo en ese momento. Hago lo posible para que la app funcione de forma fiable. Que la disfrutes. Buena suerte.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="apoyo">
+  <h2>Apoyar RadioAndroid</h2>
+  <p class="lead">Es un proyecto privado de una sola persona. Sin empresa detrás, sin patrocinadores, sin publicidad.</p>
+  <p>RadioAndroid se escribe en mi tiempo libre y se paga de mi bolsillo: la cuenta de desarrollador, los dispositivos de prueba, las horas. Todas las funciones de la app están disponibles para todos: cada emisora, el ecualizador, las listas, los fondos, Android Auto. No hay versión de pago ni nada bloqueado.</p>
+  <p class="lead">Si quieres ayudar</p>
+  <ul>
+    <li>Toca la taza <span class="mi">local_cafe</span> de la barra superior. Esa página tiene dos enlaces de donación; ambos se abren en tu navegador.</li>
+  </ul>
+  <p class="tip">Donar es totalmente voluntario y no cambia nada en la app. No desbloquea funciones ni da ventajas: quienes apoyan y todos los demás usan exactamente la misma RadioAndroid.</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+
+<section id="tecnologia">
+  <h2>Tecnología y compatibilidad</h2>
+  <p>La app está hecha con C# y .NET MAUI, para .NET 10.</p>
+  <h3>Modo híbrido: dos motores de audio</h3>
+  <p>La app reproduce con dos motores y elige el adecuado para cada emisora automáticamente:</p>
+  <ul>
+    <li><b>VLC</b>: LibVLC (licencia LGPL). Reproduce la mayoría de las emisoras.</li>
+    <li><b>EXO</b>: ExoPlayer / AndroidX Media3 (licencia Apache 2.0). Reproduce emisoras HLS (.m3u8).</li>
+  </ul>
+  <p>El ecualizador y tus ajustes funcionan exactamente igual en los dos; no hay nada que configurar.</p>
+  <p>Compatible con Android 8 y posteriores (API 26+), probado hasta Android 17.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b>: la misma radio para PC con Windows, en Microsoft Store.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b>: la misma radio para PC con Linux, como paquete .deb (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>Más información sobre ambas en la <a href="../../index.html">página de RadioAndroid</a>. Las licencias completas de los componentes de código abierto están en la app (ayuda → Licenses).</p>
+  <a class="top" href="#indice">⤴ Contenido</a>
+</section>
+</main>
+
+<footer>
+  Gracias por usar RadioAndroid · <a href="../../index.html">RadioAndroid</a> · Desarrollada por Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>

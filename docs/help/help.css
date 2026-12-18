@@ -1,0 +1,54 @@
+/* RadioAndroid - translated user guide. Shared by every language under docs/help/<lang>/ */
+:root{
+  --bg:#08080e;--bg2:#0d0d15;--bg3:#111119;--accent:#e8ff47;--accent2:#47ffb8;--orange:#ff9f43;
+  --border:rgba(255,255,255,0.07);--text:#dde1e7;--muted:#8a90a0;--head:#fff;
+  --mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;font-size:15px;}
+a{color:var(--accent2);}
+.mi{font-family:'Material Icons';font-weight:normal;font-style:normal;font-size:1.15em;line-height:1;
+  display:inline-block;vertical-align:-0.2em;letter-spacing:normal;text-transform:none;white-space:nowrap;
+  -webkit-font-feature-settings:'liga';font-feature-settings:'liga';-webkit-font-smoothing:antialiased;color:var(--orange);}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(8,8,14,0.94);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.brand{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--head);text-decoration:none;}
+.brand em{color:var(--accent);font-style:normal;}
+.langs{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;}
+.langs a,.langs span{font-family:var(--mono);font-size:11px;padding:3px 9px;border-radius:5px;border:1px solid var(--border);
+  color:var(--muted);text-decoration:none;}
+.langs .on{color:#000;background:var(--accent);border-color:var(--accent);font-weight:700;}
+.langs a:hover{color:var(--accent);border-color:rgba(232,255,71,0.3);}
+
+header{background:var(--bg2);border-bottom:1px solid rgba(232,255,71,0.12);padding:48px 20px 36px;text-align:center;}
+header h1{font-family:var(--mono);font-size:clamp(24px,5vw,40px);color:var(--head);}
+header h1 em{color:var(--accent);font-style:normal;}
+header p{color:var(--muted);max-width:640px;margin:10px auto 0;}
+.note{max-width:640px;margin:18px auto 0;font-size:13px;color:var(--muted);border:1px dashed var(--border);
+  border-radius:8px;padding:10px 14px;text-align:left;}
+
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px;}
+.toc{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin-bottom:28px;}
+.toc h2{font-family:var(--mono);font-size:15px;color:var(--head);margin-bottom:10px;}
+.toc h3{font-family:var(--mono);font-size:10px;letter-spacing:3px;color:var(--accent);margin:12px 0 4px;}
+.toc a{display:block;color:var(--text);text-decoration:none;padding:2px 0;}
+.toc a:hover{color:var(--accent2);}
+
+section{background:var(--bg3);border:1px solid var(--border);border-left:3px solid var(--accent2);border-radius:12px;
+  padding:22px 24px;margin-bottom:18px;scroll-margin-top:64px;}
+section h2{font-family:var(--mono);font-size:19px;color:var(--head);margin-bottom:6px;}
+section h3{font-size:15px;color:var(--head);margin:16px 0 4px;}
+section p{margin:6px 0;}
+section ul,section ol{margin:6px 0 6px 22px;}
+section li{margin:3px 0;}
+.lead{font-weight:600;color:var(--accent2);}
+.tip{font-size:13.5px;font-style:italic;color:var(--muted);margin-top:10px;}
+.say{font-family:var(--mono);color:var(--accent);}
+figure{margin:12px 0;text-align:center;}
+figure img{max-width:100%;max-height:520px;border-radius:10px;border:1px solid var(--border);}
+.top{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;color:var(--muted);text-decoration:none;}
+.top:hover{color:var(--accent);}
+code{font-family:var(--mono);font-size:13px;color:#7ee787;}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 20px 40px;border-top:1px solid var(--border);}

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Instrukcja obsługi (polski)</title>
+<meta name="description" content="Instrukcja obsługi RadioAndroid na Androida po polsku: dodawanie stacji, korektor, listy PLS, Android Auto, Bluetooth i ponowne łączenie."/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=1"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Język">
+    <a href="../es/index.html">ES</a><a href="../de/index.html">DE</a><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><span class="on">PL</span>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Instrukcja obsługi</h1>
+  <p>Wszystko, co potrafi aplikacja do słuchania radia internetowego na Androida, krok po kroku.</p>
+  <div class="note">Przetłumaczone z angielskiego. Aplikacja jest po angielsku, dlatego nazwy przycisków podaję tu tak, jak widać je na ekranie (na przykład <b>Find Stations</b> albo <b>Save Station</b>). Ta instrukcja dotyczy wersji na Androida; wersje na Windows i Linuksa mają własną pomoc.</div>
+</header>
+
+<main>
+<div class="toc" id="spis">
+  <h2>Spis treści</h2>
+  <h3>STACJE</h3>
+  <a href="#witaj">• Witaj</a>
+  <a href="#dodawanie">• Dodawanie stacji</a>
+  <a href="#adres">• Adres strumienia: co działa</a>
+  <a href="#zarzadzanie">• Zarządzanie stacjami (edytor)</a>
+  <a href="#lista">• Przyciski listy stacji</a>
+  <a href="#odtwarzacz">• Sterowanie odtwarzaczem</a>
+  <a href="#wylacznik">• Wyłącznik czasowy</a>
+  <h3>DŹWIĘK I PLAYLISTY</h3>
+  <a href="#korektor">• Korektor 10-pasmowy</a>
+  <a href="#pls">• PLS: zapis, wczytywanie, udostępnianie</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>WYGLĄD</h3>
+  <a href="#wyglad">• Tła, motyw i styl odtwarzacza</a>
+  <a href="#vu">• Wskaźnik VU</a>
+  <h3>GDZIE GRA RADIO</h3>
+  <a href="#okladki">• Okładki (logo i album)</a>
+  <a href="#w-tle">• Odtwarzanie w tle</a>
+  <a href="#bluetooth">• Bluetooth</a>
+  <a href="#android-auto">• Android Auto i tryb samochodowy</a>
+  <a href="#glos">• Szukanie stacji głosem</a>
+  <a href="#tv">• Telewizor (Chromecast)</a>
+  <h3>WIĘCEJ</h3>
+  <a href="#polaczenie">• Ochrona strumienia i ponowne łączenie</a>
+  <a href="#prawne">• Informacja prawna</a>
+  <a href="#wsparcie">• Wsparcie RadioAndroid</a>
+  <a href="#technika">• Technika i zgodność</a>
+</div>
+
+<section id="witaj">
+  <h2>Witaj!</h2>
+  <p>RadioAndroid pozwala słuchać stacji radia internetowego, układać własne playlisty i cieszyć się dobrym dźwiękiem dzięki 10-pasmowemu korektorowi.</p>
+  <p class="lead">Przy pierwszym uruchomieniu Android pyta, czy aplikacja może wysyłać powiadomienia. Radio działa przy każdej odpowiedzi: odtwarzanie w tle, Android Auto i karta odtwarzacza w panelu powiadomień od tego nie zależą.</p>
+  <p class="lead">Na Androidzie 8–9 aplikacja prosi też o dostęp do pamięci – potrzebny do zapisu i wczytywania playlist oraz ustawień korektora. Stuknij <b>Allow</b>, gdy pojawi się okno.</p>
+  <p>Aplikacja startuje z kilkoma przykładowymi stacjami (już oznaczonymi jako ulubione <span class="mi">star</span>), żeby można było od razu ją wypróbować – także w Android Auto: kilka kanałów SomaFM (rozgłośni bez reklam, utrzymywanej przez słuchaczy, która dopuszcza aplikacje zewnętrzne) oraz France Musique publicznego nadawcy Radio France. To tylko przykłady – usuń je albo zastąp własnymi, kiedy chcesz.</p>
+  <p class="tip">Przykładowe stacje są używane zgodnie z prawem: to publiczne adresy strumieni, których operatorzy pozwalają na dostęp z aplikacji zewnętrznych. Aplikacja nie przechowuje ani nie retransmituje dźwięku; łączy się wyłącznie ze strumieniami samych stacji. Za stacje dodane przez siebie odpowiadasz sam – upewnij się, że masz prawo ich słuchać.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="dodawanie">
+  <h2>Jak dodać stacje</h2>
+  <h3>Najszybciej: Find Stations</h3>
+  <ol>
+    <li>Zakładka <b>Stations</b> → pomarańczowy ➕ → stuknij <span class="mi">search</span> <b>Find Stations</b> i wpisz część nazwy stacji. Kraj i gatunek zawężają listę.</li>
+    <li>Stuknij ▶ przed ＋: stacja zagra na chwilę, żebyś najpierw ją usłyszał. Stacja, która nie gra teraz, nie zagra też po dodaniu – usłyszałbyś tylko muzykę oczekiwania i „Connection failed”. Po wyjściu z wyszukiwania wraca to, co grało wcześniej.</li>
+    <li>＋ wpisuje nazwę i adres – sprawdź nazwę i stuknij <b>Save Station</b>.</li>
+  </ol>
+  <p>Pod polami <b>Country</b> i <b>Genre</b> lista pokazuje najpierw najpopularniejsze kraje i gatunki (z największą liczbą stacji). Wpisz kilka liter, na przykład „pol” dla Poland albo „ja” dla jazz, i stuknij pozycję: wyszukiwanie rusza od razu. Puste pole Country oznacza wszystkie kraje. W Genre można też wpisać dowolne własne słowo.</p>
+  <p>Wyszukiwarka pamięta ostatnią nazwę, kraj i gatunek. Po zapisaniu stacji otwórz Find Stations ponownie – ta sama lista czeka na następną. Wyczyść pole, żeby zdjąć ten filtr.</p>
+  <p>Lista pokazuje 50 stacji naraz, najczęściej słuchane na początku. Jeśli jest ich więcej, przyciski na dole listy przechodzą dalej (<b>Next 50</b>) albo wstecz (<b>Prev 50</b>).</p>
+  <p class="tip">Wyszukiwarka korzysta z Radio Browser (radio-browser.info), darmowego katalogu prowadzonego przez słuchaczy. To niezależny projekt społecznościowy: aplikacja nie jest z nim powiązana i nie odpowiada za jego wpisy, a stacje i ich treści należą do nadawców. To, co wpisujesz, trafia do tego katalogu. Jeśli nie odpowiada, wyszukiwarka sama próbuje ponownie. Brakuje tam niektórych stacji lokalnych, a stacja albo jej adres mogą być nieaktualne. Gdy wynik nie gra, słychać muzykę oczekiwania z głosem „Please wait, connecting”, a potem „Connection failed”: to nie błąd aplikacji, tej stacji po prostu już nie ma – wybierz inny wynik albo znajdź stację w sieci.</p>
+
+  <h3>Find in Web, krok po kroku</h3>
+  <ol>
+    <li>Otwórz zakładkę <b>Stations</b>.</li>
+    <li><b>Stuknij pomarańczowy ➕</b> – otworzy się edytor stacji.</li>
+    <li>Stuknij <span class="mi">public</span> <b>Find in Web</b>, żeby otworzyć fmstream.org.</li>
+    <li>Znajdź swoją ulubioną stację.</li>
+    <li><b>Sprawdź na stronie, czy strumień działa!</b></li>
+    <li>Skopiuj adres (URL) strumienia.</li>
+    <li>Wróć do aplikacji – skopiowany adres sam pojawi się w polu <b>Stream URL</b> (Android może na chwilę pokazać, że aplikacja odczytała schowek).</li>
+    <li>Wpisz nazwę stacji.</li>
+    <li>Stuknij <span class="mi">save</span> <b>Save Station</b>, żeby dodać stację.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="Edytor stacji z przyciskami Find Stations i Find in Web" loading="lazy"/></figure>
+  <h3>Łatwiej: link DIRECT</h3>
+  <p>Po wybraniu bitrate'u stuknij <b>↗DIRECT</b> pod odtwarzaczem na dole strony. Strumień otworzy się sam w nowej karcie przeglądarki, więc pasek adresu zawiera dokładny adres strumienia, gotowy do skopiowania, a ▶ w tej karcie pozwala sprawdzić, czy gra. Zwykle szybciej niż zaznaczanie adresu pod odtwarzaczem.</p>
+  <p class="tip">Wskazówka: możesz też używać własnych strumieni – radio gra każdy działający, publicznie dostępny adres.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="adres">
+  <h2>Adres strumienia: co działa</h2>
+  <p>Stacja potrzebuje działającego adresu strumienia (http://, https://, rtsp://, rtsps://, mms://, mmsh:// albo mmst://). Aplikacja sprawdza format przed zapisem. Jeśli adres jest błędny albo niedostępny, aplikacja po prostu zatrzymuje odtwarzanie – nie zawiesza się.</p>
+  <p>Link do playlisty (.pls albo .m3u) przy zapisie zamienia się na strumień, na który wskazuje – stacja zachowuje adres strumienia, nie playlisty.</p>
+  <ul>
+    <li>Źródłem adresu może być każda strona, która gra stację w przeglądarce.</li>
+    <li>Lepiej wybrać adres stabilny i publicznie dostępny.</li>
+  </ul>
+  <p class="lead">Zalecany bitrate: w samochodzie / przez Bluetooth 32–96 kbps; na domowym Wi-Fi 128–320 kbps. Najlepsze połączenie: Wi-Fi, 5G albo 4G.</p>
+  <p class="tip">Przy ogromnej różnorodności formatów pełne automatyczne sprawdzenie nie jest możliwe – krótki test ręczny to zawsze najpewniejsza droga.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="zarzadzanie">
+  <h2>Zarządzanie stacjami</h2>
+  <p>Przyciski edytora stacji (zakładka Stations → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b> – dodaje nową stację albo aktualizuje istniejącą (przy tej samej nazwie).</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b> – usuwa wybraną stację.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b> – otwiera fmstream.org (patrz „Jak dodać stacje”).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b> – szukanie stacji po nazwie, odsłuch, dodanie (patrz „Jak dodać stacje”).</li>
+  </ul>
+  <p class="tip">Zapis, wczytywanie i udostępnianie całych playlist odbywa się w zakładce PLS (patrz sekcja PLS).</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="lista">
+  <h2>Przyciski listy stacji</h2>
+  <p class="lead">Okrągłe przyciski u góry zakładki Stations:</p>
+  <h3>➕ Dodaj stację</h3>
+  <p>Pomarańczowe kółko ➕ otwiera edytor stacji (patrz „Zarządzanie stacjami”).</p>
+  <h3>⊞ / ☰ Widok</h3>
+  <ul>
+    <li>⊞ <b>Lista</b> – stacje jako przewijana lista z przyciskiem edycji <span class="mi">edit</span>.</li>
+    <li>☰ <b>Kafelki</b> – stacje jako siatka kwadratowych kafelków: dwie kolumny na telefonie, więcej na tablecie albo szerokim ekranie. Nowa instalacja startuje w widoku kafelków.</li>
+  </ul>
+  <h3>Zmiana kolejności przeciąganiem</h3>
+  <p>Przytrzymaj stację i przeciągnij ją w nowe miejsce. Kolejność zapisuje się sama.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Co robi stuknięcie</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Przejdź do radia</b> – stuknięcie stacji włącza odtwarzanie i przełącza na zakładkę Radio.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Zostań tutaj</b> – stuknięcie stacji włącza odtwarzanie, a ty zostajesz w zakładce Stations.</li>
+  </ul>
+  <p>Stuknij kafelek grającej stacji, żeby ją zatrzymać; stuknij ponownie, żeby zagrała. W samochodzie kafelek to największy przycisk Play / Stop na ekranie.</p>
+  <p class="lead">Mini odtwarzacz – w trybie „Zostań tutaj” na dole listy pojawia się pomarańczowy pasek: logo stacji, ▶/⏹ po lewej oraz nazwa stacji ze strzałką ⌃ po prawej – stuknij którekolwiek, żeby otworzyć pełny odtwarzacz.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Lista stacji z pomarańczowym mini odtwarzaczem" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Ulubione</h3>
+  <ul>
+    <li>Stuknij gwiazdkę przy stacji, żeby oznaczyć ją jako ulubioną. Gwiazdka robi się złota.</li>
+    <li>Przycisk <span class="mi">star</span> na pasku włącza filtr ulubionych. Gdy jest włączony, lista stacji, Prev/Next, przesuwanie, kolejka Android Auto i przyciski Bluetooth działają tylko na ulubionych.</li>
+  </ul>
+  <p class="tip">⚠ Przy włączonym filtrze ulubionych przeciąganie jest wyłączone – przestawienie części listy zgubiłoby kolejkę całej playlisty.</p>
+  <p class="tip">Jeśli włączysz filtr, nie mając jeszcze ulubionych, aplikacja sama pokaże pełną listę – żadna stacja nie zginie.</p>
+  <p class="tip">Widok, zachowanie przy stuknięciu i ulubione zapisują się same i wracają przy następnym uruchomieniu.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="odtwarzacz">
+  <h2>Sterowanie odtwarzaczem</h2>
+  <ul>
+    <li>▶ <b>Play</b> włącza odtwarzanie, ■ <b>Stop</b> je zatrzymuje.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> zmieniają stację – przesunięcie palcem w lewo / w prawo po karcie stacji albo okładce robi to samo.</li>
+    <li>Podwójne stuknięcie okładki albo karty stacji włącza lub zatrzymuje – cały obraz jest przyciskiem, więc w jadącym samochodzie nie trzeba celować w mały ▶. Przycisk ▶ / ■ pulsuje na potwierdzenie. Celowo potrzebne są dwa szybkie stuknięcia: pojedynczy dotyk albo dziura w drodze nic nie robią.</li>
+    <li>Wiersz pod nazwą stacji pokazuje Wykonawca - Tytuł, a po znalezieniu płyty także album. Zbyt długi wiersz powoli przewija się w bok. Tytuł, który stacja wysyła dwa razy pod rząd, pojawia się raz. Gdy radio stoi, wiersz brzmi <i>♪ RadioAndroid welcome</i>.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Gesty odtwarzacza: przesuwanie i podwójne stuknięcie" loading="lazy"/></figure>
+  <ul>
+    <li>Suwak pod Play / Stop to głośność multimediów telefonu – ta sama, którą zmieniają przyciski z boku. Naciśniesz przycisk – suwak się przesunie; przesuniesz suwak – telefon pójdzie za nim. Zmienia też głośność każdej innej aplikacji multimedialnej.</li>
+    <li><span class="mi">volume_up</span> na lewym końcu suwaka wycisza dźwięk bez zatrzymywania radia: stacja gra dalej po cichu, więc dźwięk wraca od razu, bez ponownego łączenia. Ikona robi się pomarańczowa i pokazuje <span class="mi">volume_off</span>. Stuknij ją ponownie, przesuń suwak albo podgłośnij, żeby wyłączyć wyciszenie. Na niektórych telefonach pierwsze naciśnięcie „głośniej” pokazuje tylko panel głośności – naciśnij jeszcze raz.</li>
+    <li>Złota <span class="mi">star</span> pojawia się obok nazwy, gdy grająca stacja jest ulubiona.</li>
+    <li>Suwak głośności i Prev / Next są tylko na tym ekranie. W zakładce Stations Play / Stop to kafelek grającej stacji albo mini odtwarzacz.</li>
+  </ul>
+  <h3>Ikony górnego paska (strona Radio)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span> – oznacza bieżącą stację jako ulubioną; zapis natychmiast.</li>
+    <li><span class="mi">tune</span> – otwiera 10-pasmowy korektor.</li>
+    <li><span class="mi">settings</span> – otwiera ustawienia: <b>Sound</b> (czy komunikaty innych aplikacji ściszają radio, <b>Play on start</b>) i <b>Appearance</b> (wskaźnik VU, motyw, styl odtwarzacza, krycie okładki, okładki utworów, tła).</li>
+    <li><span class="mi">menu_book</span> – otwiera instrukcję.</li>
+    <li><span class="mi">bedtime</span> – wyłącznik czasowy, na lewo od <span class="mi">star</span>. Stuknij księżyc, żeby go ustawić.</li>
+    <li>Plakietka na lewym skraju (mp3, AAC, m3u8…) to format tego, co gra. Stuknij ją po resztę – patrz niżej.</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, domyślnie wyłączone): otwarcie aplikacji z ikony włącza ostatnią stację. Bez sieci czeka na nią do 30 s. Nie startuje, gdy radio już gra, na przykład z Android Auto.</p>
+  <h3>Co strumień mówi o sobie</h3>
+  <p>Plakietka pokazuje format grającego strumienia, na przykład mp3, AAC albo m3u8. Stuknij ją, a rozwinie wszystko, co strumień deklaruje: stację i jej adres, bitrate, częstotliwość próbkowania, liczbę kanałów i gatunek, jeśli serwer go podaje. Stuknij ponownie, żeby zwinąć.</p>
+  <p>Wierszy, których nie widać, strumień nie podał. Nic nie zmusza stacji do podawania bitrate'u i wiele tego nie robi – zamiast zera albo „nieznany” panel pomija ten wiersz. Brak bitrate'u to małomówna stacja, nie błąd aplikacji. Gdy wartość jest mierzona, a nie odczytana, ma przed sobą ~.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="wylacznik">
+  <h2>Wyłącznik czasowy</h2>
+  <p class="lead">Niech radio wyłączy się samo. Księżyc na górnym pasku to przycisk, a gdy wyłącznik działa – odliczanie.</p>
+  <p>Stuknij księżyc <span class="mi">bedtime</span> na lewo od <span class="mi">star</span> i wybierz jedno z dwóch:</p>
+  <ul>
+    <li><b>Stop playback after</b> – 15, 30 albo 45 minut, 1 h, 1,5 h albo 2 h. Panel zostaje otwarty, żeby można było jeszcze poprawić.</li>
+    <li>…albo <b>Stop at a set time</b> – otwiera dwa pokrętła, godziny i minuty. Trzymają się ustawienia zegara telefonu: 00–23 w trybie 24-godzinnym, w przeciwnym razie 1–12 z AM/PM. Ustaw, stuknij OK i wyłącznik rusza od razu; Cancel zostawia wszystko bez zmian. Godzina, która dziś już minęła, liczy się na jutro – jak w budziku. Ta opcja zamyka panel.</li>
+  </ul>
+  <p>Gdy coś jest ustawione, pojawia się <b>+5 min</b>. Dodaje do tego, co już jest: 15 min i jedno stuknięcie dają 20 – dowolna suma, nie tylko sześć gotowych wartości. Stuknięcie innej wartości zastępuje wyłącznik zamiast dodawać. Panel zamkniesz przez ✕ albo stuknięcie obok.</p>
+  <h3>Gdy odlicza</h3>
+  <p>Księżyc zmienia się w pomarańczową plakietkę z odliczaniem, a powiadomienie odtwarzania pokazuje, ile zostało – można sprawdzić bez otwierania aplikacji. Otwórz panel ponownie po +5 min albo <b>Cancel timer</b> – anulowanie usuwa tylko wyłącznik, muzyka gra dalej.</p>
+  <p>Gdy czas minie, odtwarzanie się zatrzymuje, a powiadomienie znika. Nic więcej: aplikacja zostaje otwarta, stacja zostaje wybrana, więc jedno stuknięcie Play włącza ją znowu.</p>
+  <p class="tip">Wskazówka: samodzielne zatrzymanie odtwarzania też kasuje wyłącznik – z aplikacji, z powiadomienia, z samochodu albo przyciskiem słuchawek. To celowe: inaczej stacja włączona później urwałaby się o dawno zapomnianej godzinie. Przerwa, o którą nie prosiłeś, jest traktowana inaczej – telefon albo odłączenie słuchawek pauzuje muzykę, ale wyłącznik liczy dalej. Wyłącznik nie przetrwa też ponownego uruchomienia aplikacji.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="korektor">
+  <h2>Korektor 10-pasmowy</h2>
+  <p>Wbudowany korektor działa w czasie rzeczywistym i wyraźnie poprawia dźwięk, także przy strumieniach o niskim bitrate. Otwierasz go przyciskiem <span class="mi">tune</span> w zakładce Radio albo Stations.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b> – zapisuje bieżące ustawienie jako plik .json w <code>Downloads/RadioAndroid/EQ/</code>.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b> – wczytuje dowolny plik .json z ustawieniem przez okno wyboru plików.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b> – przywraca startową krzywą aplikacji. Nie jest płaska: żeby usłyszeć stację dokładnie tak, jak nadaje, wyłącz korektor.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b> – przesuwa całą krzywą ciszej albo głośniej o 2 dB, zachowując jej kształt.</li>
+    <li><span class="mi">link</span> <b>Link</b> – przesuwa sąsiednie pasma razem z tym, które ciągniesz.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b> – okrągły przycisk po prawej wyłącza i włącza cały korektor. Twoje ustawienia zostają zachowane, gdy jest wyłączony.</li>
+  </ul>
+  <p>Żeby udostępnić ustawienie, użyj <span class="mi">share</span> <b>Share PLS</b> w zakładce PLS i otwórz w oknie wyboru folder EQ. Odbiorca zapisuje plik w tym samym folderze i wczytuje go przez Load EQ.</p>
+  <h3>Poziom całej krzywej (▼ ▲)</h3>
+  <p>Każde stuknięcie przesuwa wszystkie pasma naraz o 2 dB, więc kształt krzywej zostaje dokładnie ten sam. Przydaje się, gdy ustawienie brzmi dobrze, ale nawet z przyciskami głośności jest za głośno albo za cicho. Krok zatrzymuje się, gdy pierwsze pasmo dojdzie do końca zakresu, a przycisk robi się szary. Nic nie zostaje spłaszczone – stuknij przeciwną strzałkę i krzywa wraca.</p>
+  <p class="tip">Wskazówka: jeśli stacja przesterowuje w głośnych fragmentach, obniż krzywą o kilka kroków.</p>
+  <h3>Połączone pasma (<span class="mi">link</span>)</h3>
+  <p>Przy włączonym Link przeciąganie suwaka pociąga sąsiednie w tę samą stronę – im bliższe pasmo, tym mocniej. Wychodzi gładka krzywa (więcej basu, jaśniejsza góra) zamiast wąskiego wcięcia. Przy wyłączonym Link każde pasmo rusza się samo – do drobnych poprawek jednej częstotliwości. Przycisk zmienia tylko sposób przeciągania; sam niczego nie przesuwa, a Load i Reset zawsze dają dokładne ustawienie.</p>
+  <p class="tip">Wskazówka: włącz Link, żeby szybko znaleźć brzmienie, potem wyłącz go i dopracuj pojedyncze pasma.</p>
+  <h3>Ustawienia korektora w samochodzie (Android Auto)</h3>
+  <p>Android Auto ma obok stacji zakładkę <b>Presets EQU</b>. Wyświetla ustawienia zapisane przez Save EQ – nic więcej. Stuknij jedno, a zostanie zastosowane do tego, czego słuchasz; muzyka nie staje, więc można próbować jedno po drugim. Wybór ustawienia włącza też korektor. Ponieważ korektor pracuje kilka decybeli poniżej nieprzetworzonego sygnału, przejście z EQ Off na ustawienie brzmi też trochę ciszej – podgłośnij o jeden krok albo podnieś krzywą przez ▲.</p>
+  <p>To, co zmienisz tutaj, widać w samochodzie, a to, co wybierzesz w samochodzie, widać na tych suwakach – to jedno ustawienie, nie dwa.</p>
+  <p>Zakładka pokazuje ustawienia zapisane przez tę instalację aplikacji. Aktualizacja niczego nie zmienia. Ustawienie, które ktoś ci przysłał, albo takie, które w folderze zostawiła poprzednia instalacja (instalacja od nowa, nie aktualizacja), się tam nie pojawi: Android nie pozwala aplikacji czytać plików we wspólnym folderze, których sama nie zapisała. Nie przepadły: otwórz plik przez Load EQ i zapisz ponownie przez Save EQ – od tej chwili pojawi się w samochodzie.</p>
+  <p class="tip">Wskazówka: zapisz osobne ustawienie dla każdego kłopotliwego źródła (słaby strumień AAC albo głośniki w aucie) i przełączaj je w zakładce.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="pls">
+  <h2>Zakładka PLS: zapis, wczytywanie i udostępnianie playlist</h2>
+  <p>Zapisz listę stacji jako playlistę, wczytaj ją z powrotem, wyślij pliki innym albo wyczyść listę i zacznij od nowa.</p>
+  <p class="lead">Gdzie leżą pliki:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code> – playlisty (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code> – ustawienia korektora (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code> – tła (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: do zapisu playlist i ustawień w Downloads/RadioAndroid/ potrzebne jest uprawnienie do pamięci. Gdy pojawi się okno systemowe, stuknij Allow; bez niego zapis i wczytywanie nie zadziałają.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Zapisuje bieżącą listę stacji w formatach .json i .pls w <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li>Jeśli plik o tej nazwie już istnieje, do nazwy zostanie dodany numer.</li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Otwiera systemowe okno wyboru plików – wybierz plik .json albo .pls.</li>
+    <li>Po imporcie aplikacja sama przełącza się na zakładkę Stations.</li>
+    <li>Oznaczenia ulubionych z dotychczasowej listy zostają zachowane.</li>
+    <li>Powtórzone wpisy (ten sam adres albo ta sama nazwa) są usuwane automatycznie.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Otwiera okno wyboru w <code>Downloads/RadioAndroid/PLS/</code> – wybierz jeden lub kilka plików i wyślij dowolną aplikacją (Gmail, WhatsApp, Dysk…).</li>
+    <li>To samo okno dla każdego typu pliku – przejdź do folderu EQ, żeby wysłać ustawienie korektora, albo do Skins, żeby wysłać tło. Odbiorca zapisuje plik w odpowiednim folderze i wczytuje go w aplikacji.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b> – usuwa WSZYSTKIE stacje z listy (ostrożnie!).</p>
+  <h3>Obsługiwane formaty importu</h3>
+  <ul>
+    <li><b>JSON</b> – tylko format RadioAndroid, wyeksportowany przez tę aplikację.</li>
+    <li><b>PLS</b> – format standardowy. Importowane są wszystkie adresy http:// i https://. Pliki lokalne i ścieżki sieci lokalnej są pomijane.</li>
+  </ul>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: nowa playlista z zapisanych</h2>
+  <p>Znajdziesz go w zakładce PLS. Składa nową playlistę ze stacji zawartych w już zapisanych playlistach – nie tworzy stacji od zera.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Otwiera okno wyboru (startuje w <code>Downloads/RadioAndroid/PLS/</code>). Wybierz jedną lub kilka playlist .json albo .pls.</li>
+    <li>Wszystkie strumienie łączą się w jedną listę. Wpisy o powtórzonej nazwie są usuwane automatycznie.</li>
+  </ul>
+  <h3>☑ Wybór strumieni</h3>
+  <ul>
+    <li>Zaznacz pole przy każdym strumieniu, który ma trafić do nowej playlisty.</li>
+    <li><b>Select all</b> zaznacza albo odznacza wszystko naraz. Licznik nad listą pokazuje, ile jest zaznaczonych.</li>
+  </ul>
+  <h3>↕ Zmiana kolejności</h3>
+  <ul>
+    <li>Przytrzymaj strumień i przeciągnij go za uchwyt ≡ po prawej.</li>
+    <li>Lista nigdy nie sortuje się sama – kolejność ustalasz ty, a nowa playlista zapisuje się dokładnie tak.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Pyta o nazwę pliku i zapisuje nową parę plików (.json i .pls) w <code>Downloads/RadioAndroid/PLS/</code> w twojej kolejności.</li>
+    <li><b>Nowa playlista jest tylko zapisywana, NIE jest wczytywana do aplikacji.</b> Użyj zakładka PLS → Load PLS, żeby ją zaimportować.</li>
+  </ul>
+  <p class="tip">💡 Przepis: dostałeś playlisty od znajomych przez Gmail, WhatsApp albo Dysk? Zapisz pliki .json / .pls w telefonie, stuknij Load i wybierz je wszystkie naraz, zaznacz stacje, które ci się podobają, ułóż je i stuknij Create – gotowa twoja własna, połączona playlista.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="wyglad">
+  <h2><span class="mi">palette</span> Wygląd</h2>
+  <p>Wygląd zmienisz na kilka niezależnych sposobów – łącz je dowolnie.</p>
+  <h3>Motyw aplikacji: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Ustala kolor zakładek i górnego paska niezależnie od motywu systemu:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b> – białe paski, ciemny tekst.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b> – czarne paski, pomarańczowy tekst.</li>
+    <li><span class="mi">palette</span> <b>Auto</b> – paski przyjmują średni kolor bieżącego tła, a wszystko na nich robi się białe albo czarne, zależnie od tego, co lepiej widać.</li>
+  </ul>
+  <h3>Styl odtwarzacza: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b> – okładka wypełnia ekran; karty przyjmują kolor pasków, a każdy klawisz poza główną pomarańczową akcją jest łupkowoszary, dopasowany do tła.</li>
+    <li><b>Vintage</b> – zestaw hi-fi: okładka w kwadratowym okienku, nazwa stacji w matrycy punktowej, wskaźniki wychyłowe i metalowe klawisze; reszta aplikacji idzie w tym samym stylu.</li>
+  </ul>
+  <p class="lead">Klawisze obok okładki (Vintage):</p>
+  <ul>
+    <li><b>EQ</b> – korektor włącz/wyłącz, lampka pokazuje stan.</li>
+    <li><b>EDIT</b> – otwiera stronę korektora.</li>
+    <li><b>SILVER / BLACK</b> – wykończenie; Modern przywraca twoje tło i motyw.</li>
+    <li><b>DUCK</b> – lampka świeci: radio ścisza się pod komunikaty nawigacji i powiadomienia; nie świeci: gra pełnym poziomem. Rozmowa telefoniczna zawsze je pauzuje, a po niej wraca. Także w Settings → Sound.</li>
+  </ul>
+  <p>Lampki nad nazwą pokazują, co podaje stacja: format, bitrate, STEREO, DIGITAL EQ i gwiazdkę dla ulubionej. Ciemna lampka oznacza tylko, że stacja tego nie podała. Przesuń palcem w bok po wskaźniku, żeby zamienić wskazówki na słupki świecących kropek i z powrotem. Jedno i drugie to wygląd – nie mierzy dźwięku. Na liście stacji grająca stacja podświetla się na turkusowo.</p>
+  <p class="tip">Na małym ekranie okienko okładki się zmniejsza albo chowa. Aplikacja startuje w stylu Modern.</p>
+  <h3>Tło (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 gotowych teł i jedno w pełni własne. Stuknij próbkę koloru, żeby od razu zmienić: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b> – zaprojektuj własne tło suwakami RGB. Po stuknięciu próbki pojawiają się trzy zestawy suwaków:</p>
+  <ul>
+    <li><b>Start colour</b> – lewy górny róg gradientu.</li>
+    <li><b>End colour</b> – prawy dolny róg gradientu.</li>
+    <li><b>Dots colour</b> – kolor i krycie wzoru kropek.</li>
+  </ul>
+  <p class="tip">Każdy ruch działa od razu – bez przycisku Zastosuj – i zapisuje się sam. Pasek podglądu pod suwakami można stuknąć, żeby go powiększyć.</p>
+  <h3><span class="mi">save</span> Zestawy tła: zapis, wczytywanie, udostępnianie</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b> – nazwij swoje połączenie kolorów; zapisze się w folderze Skins.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b> – otwiera okno wyboru w folderze Skins; wybierz plik, żeby od razu go zastosować.</li>
+  </ul>
+  <p>Przed zapisem zaznacz <b>„Also save VU meter, cover art &amp; theme”</b>, żeby dołączyć tryb i kolor wskaźnika VU, krycie okładki, przełącznik Track covers i motyw Dark/Light. Wczytanie zestawu przywróci wtedy wszystko. Bez zaznaczenia zestaw zmienia tylko kolory tła.</p>
+  <p class="tip">⚠️ Wczytanie złego pliku (ustawienia korektora, playlisty czy innego JSON) jest bezpieczne – aplikacja go sprawdza i pokazuje błąd, niczego nie zmieniając.</p>
+  <p class="lead">7 teł × 5 trybów VU × 9 kolorów VU = 315 połączeń, do tego dowolnie wiele własnych gradientów. Wszystko zapisuje się samo.</p>
+  <p class="tip">💡 Wskazówka: przy ciemnych tłach (Black, Purple, Ocean) najlepszy kontrast daje kolor VU White; tło Brown dobrze pasuje do schematu Rainbow.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> Wskaźnik VU</h2>
+  <h3>Tryb wyświetlania (przesuń wskaźnik w lewo / w prawo)</h3>
+  <ul>
+    <li>▬▬ Paski poziome – pięć pasów.</li>
+    <li>▮▮ Paski pionowe – słupki jak w analizatorze widma.</li>
+    <li>〜 Oscyloskop – płynące krzywe.</li>
+    <li>░░ Linijka LED – wskaźnik poziomu w matrycy punktowej.</li>
+    <li>▀▀ Baner LED – pasek przewijany na całą szerokość.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="Style wskaźnika VU w odtwarzaczu Modern" loading="lazy"/></figure>
+  <p>Tych 5 stylów należy do odtwarzacza Modern. Vintage ma za szybką własne dwa wskaźniki – wychylające się wskazówki albo dziesięć słupków świecących kropek – i przesunięcie po wskaźniku przełącza między nimi. Każdy styl pamięta swój wybór.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="Wskaźnik VU odtwarzacza Vintage" loading="lazy"/></figure>
+  <p class="tip">W Vintage stuknięcie wskaźnika niczego nie zmienia – jego kolor to własna poświata wyświetlacza.</p>
+  <p class="tip">Wskaźnik to animacja, która towarzyszy odtwarzaniu – pokazuje, że stacja gra, nie mierzy dźwięku.</p>
+  <p>Wskaźnik VU można całkiem ukryć w ustawieniach (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). To jedyna rzecz na ekranie, która stale się rusza, gdy stacja gra. Po wyłączeniu aplikacja zużywa mniej więcej jedną trzecią czasu procesora, w obu stylach – warto na starszym albo słabszym telefonie lub w długiej trasie na baterii. Dźwięk się nie zmienia.</p>
+  <h3>Kolory wskaźnika (stuknij wskaźnik, żeby zmienić)</h3>
+  <p>9 palet: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="okladki">
+  <h2>🖼 Okładki: logo stacji i okładka albumu</h2>
+  <p>RadioAndroid sam znajduje i pokazuje okładki – bez żadnej konfiguracji.</p>
+  <ul>
+    <li><b>Logo stacji</b> – po włączeniu stacji aplikacja szuka jej logo w sieci (Radio Browser i katalog RadioTunes) i pokazuje to, które pasuje do nazwy stacji. Nazwa nie musi być dokładna, ale musi być rozpoznawalna.</li>
+    <li><b>Okładka albumu</b> – gdy strumień podaje „Wykonawca - Tytuł”, aplikacja szuka okładki utworu w katalogach iTunes i Deezer i zmienia ją przy każdej zmianie utworu. Działa z każdą stacją, która wysyła te dane. Okładka pochodzi z płyty, na której utwór ukazał się najpierw – najpierw album oryginalny, składanki i wznowienia na końcu.</li>
+  </ul>
+  <p><b>Okładki niepasujące do muzyki</b> – okładkę szuka się po wykonawcy i tytule, więc stacja, która wpisuje w tytuł nazwę audycji albo reklamę, może dostać obrazek bez związku. Wyłącz <b>Track covers</b> w ustawieniach (⚙): wtedy na ekranie zostaje logo stacji, a bez logo – obrazek radia.</p>
+  <p><b>Wolisz bez logo?</b> Wyłącz <b>Station logos</b> w ustawieniach: aplikacja przestaje szukać logo stacji i pokazuje zamiast nich obrazek RadioAndroid. Przy włączonym Track covers okładka utworu dalej się pojawia, gdy zostanie znaleziona.</p>
+  <p><b>Obraz za jasny?</b> Settings (⚙) → <b>Cover Art Opacity</b> go przygasza. Modern i Vintage pamiętają każdy swój poziom.</p>
+  <p class="tip">Okładki widać na stronie Radio, w powiadomieniu, na urządzeniach Bluetooth i w Android Auto – przełączniki Track covers i Station logos działają wszędzie.</p>
+  <p class="tip">Dla stacji RadioTunes najprościej pobrać z RadioTunes listę ulubionych jako plik .pls i wczytać ją przez Load PLS – nazwy przychodzą już w dobrym formacie. Ręcznie: „RadioTunes - ” i dokładna nazwa kanału (np. „RadioTunes - Smooth Jazz”).</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="w-tle">
+  <h2>Odtwarzanie w tle</h2>
+  <p>Radio gra dalej w tle. Możesz:</p>
+  <ul>
+    <li>przełączać się do innych aplikacji podczas słuchania,</li>
+    <li>wyłączyć ekran i słuchać dalej,</li>
+    <li>sterować odtwarzaniem z panelu powiadomień,</li>
+    <li>stuknąć powiadomienie albo kartę multimediów w szybkich ustawieniach, żeby wrócić prosto do radia – otwiera RadioAndroid nawet wtedy, gdy aplikacja była zamknięta, a na ekranie jest inny odtwarzacz.</li>
+  </ul>
+  <h3>Zamknięcie okna nie zatrzymuje radia</h3>
+  <p>To celowe: wyjście z ekranu albo przycisk Wstecz tylko odkłada aplikację – muzyka gra dalej, jak w odtwarzaczu muzyki. Właśnie to utrzymuje radio przy życiu w kieszeni, w samochodzie i przy zgaszonym ekranie.</p>
+  <p>Jak zakończyć odtwarzanie:</p>
+  <ul>
+    <li>Naciśnij <b>Stop</b> w aplikacji – czerwony kwadrat. To jedyny przycisk, który kończy sesję i pozwala aplikacji się zamknąć.</li>
+    <li>W samochodzie: polecenie Stop z radia samochodowego albo z Android Auto robi to samo.</li>
+    <li>Z ekranu blokady, z powiadomienia albo przyciskiem słuchawek możesz zapauzować: dźwięk staje, jedno naciśnięcie go przywraca.</li>
+  </ul>
+  <p>Zsunięcie aplikacji z listy ostatnich aplikacji nie kończy odtwarzania – radio celowo gra dalej. Użyj Stop.</p>
+  <h3>Gdy radio samo cichnie</h3>
+  <p>Niektóre telefony, tablety i radia samochodowe mają własny oszczędzacz baterii albo czyściciel pamięci, który usypia aplikacje w tle – radio może wtedy po jakimś czasie ucichnąć przy zgaszonym ekranie, choć nie naciskałeś Stop.</p>
+  <ul>
+    <li>W ustawieniach telefonu otwórz Aplikacje → RadioAndroid → Bateria i wybierz „Bez ograniczeń” (nazwa różni się w zależności od producenta).</li>
+    <li>Jeśli urządzenie ma listę aplikacji chronionych albo autostartu, dodaj do niej RadioAndroid.</li>
+    <li>Na liście ostatnich aplikacji zablokuj kartę RadioAndroid, jeśli telefon na to pozwala (zwykle kłódka albo długie przytrzymanie).</li>
+  </ul>
+  <p class="tip">Wskazówka: nie ma osobnego przycisku Wyjście. Na Androidzie robiłby dokładnie to samo, co Stop.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Urządzenia Bluetooth</h2>
+  <p class="lead">Pełna obsługa Bluetooth – słuchawki, głośniki, radia samochodowe oraz zestawy hi-fi i amplitunery z wbudowanym Bluetooth.</p>
+  <ul>
+    <li>Dźwięk na dowolne urządzenie Bluetooth.</li>
+    <li>Przyciski sterowania (Play / Next / Prev / Stop / głośność).</li>
+    <li>Nazwa stacji i okładka na wyświetlaczu urządzenia.</li>
+    <li>Działa też pilot zestawu hi-fi albo amplitunera: jego przyciski odtwarzania i przeskoku włączają, zatrzymują i zmieniają stacje.</li>
+    <li>Po rozłączeniu urządzenia radio się pauzuje, zamiast grać dalej na cały głos z głośnika telefonu – naciśnij Play, żeby kontynuować.</li>
+  </ul>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto i tryb samochodowy</h2>
+  <p class="lead">Pełna integracja z Android Auto – radio w samochodzie bez użycia rąk i bez rozpraszania.</p>
+  <p>Żeby Android Auto działało, w aplikacji musi być przynajmniej jedna stacja. Dodanie, usunięcie albo wczytanie stacji odświeża Android Auto samo, bez restartu.</p>
+  <p class="lead">Na ekranie samochodu i na kierownicy możesz:</p>
+  <ul>
+    <li>przeglądać pełną listę stacji i stuknąć dowolną, żeby zagrała,</li>
+    <li>używać Play / Pause / Stop oraz następnej / poprzedniej stacji,</li>
+    <li>widzieć nazwę stacji i okładkę,</li>
+    <li>widzieć utwór i wykonawcę, gdy strumień je podaje,</li>
+    <li>obok przycisków odtwarzania (Android 13 i nowszy) używać dwóch przycisków: suwaki włączają albo wyłączają korektor, tak samo jak On/Off na stronie korektora (szare = wyłączony). Wyłączony daje czysty dźwięk, nietknięty przez aplikację – właściwy wybór, gdy samochód ma własny korektor. Gwiazdka dodaje grającą stację do ulubionych albo ją usuwa; usunięcie nie zatrzymuje muzyki. Telefon nadąża od razu. Oba przyciski pojawiają się tylko przy podłączonym Android Auto,</li>
+    <li>szukać głosem – stuknij ikonę wyszukiwania i powiedz nazwę albo jej część (patrz niżej).</li>
+  </ul>
+  <p>Ulubione w samochodzie – przy włączonym filtrze <span class="mi">star</span> samochód też pokazuje i przełącza tylko ulubione.</p>
+  <h3>Ustawienia korektora w samochodzie</h3>
+  <p>Stacje brzmią różnie, więc krzywa dobra dla jednej może nie pasować do następnej. Android Auto ma obok stacji zakładkę <b>Presets EQU</b>: wybierz ustawienie zapisane przez Save EQ, a zostanie zastosowane bez sięgania po telefon. Muzyka gra dalej, więc można próbować jedno po drugim. Widać tylko ustawienia zapisane przez ciebie – aplikacja nie ma własnych; bez zapisanych zakładka pokazuje jeden wiersz z tą informacją.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="glos">
+  <h2>Szukanie stacji głosem</h2>
+  <p class="lead">Dwie drogi do stacji bez pisania: pole wyszukiwania w aplikacji i asystent. W jadącym samochodzie właściwe jest pole wyszukiwania.</p>
+  <h3>W samochodzie – pole wyszukiwania</h3>
+  <p>Otwórz RadioAndroid na ekranie samochodu i stuknij ikonę wyszukiwania. Podczas jazdy radio samochodowe nie pozwala pisać, więc proponuje mikrofon – to jest wejście, nie ograniczenie.</p>
+  <p>Powiedz tylko nazwę albo jej kawałek. Bez nazwy aplikacji, bez „włącz” – jesteś już w RadioAndroid.</p>
+  <p class="say">„Caroline”   „Top Hits”   „Blue”</p>
+  <ul>
+    <li>Wszystko, co pasuje, wraca jako kafelki stacji, najlepsze dopasowanie na początku – stuknij jeden i gra.</li>
+    <li>Kilka wyników to tu norma i pomoc; powiedz więcej z nazwy, żeby zawęzić.</li>
+    <li>Puste wyszukiwanie pokazuje całą listę stacji.</li>
+  </ul>
+  <h3>Asystent (Asystent Google / Gemini)</h3>
+  <p>Przydaje się, gdy aplikacja już gra, a nie chcesz w ogóle patrzeć na ekran. Ma jeden warunek i jedną stałą formę.</p>
+  <p>Głos nie uruchomi RadioAndroid za ciebie. Otwórz aplikację sam – na ekranie samochodu albo w telefonie – i dopiero wtedy poproś o stację. Przy zamkniętej aplikacji asystent odpowiada sam, a prośba nigdy nie trafia do twojej listy stacji.</p>
+  <p class="lead">Powiedz tak:</p>
+  <p class="say">„Odtwórz utwór Groove Salad w RadioAndroid”</p>
+  <p>Ważna jest tu nazwa aplikacji na końcu – to ona mówi asystentowi, żeby przekazał prośbę do RadioAndroid, zamiast odpowiadać samemu. To odwrotnie niż w polu wyszukiwania, gdzie nazwa aplikacji tylko przeszkadza.</p>
+  <p class="tip">Unikaj słowa „stacja” – na wielu ekranach samochodowych asystent otwiera wtedy Mapy i szuka stacji benzynowej. Mów jak do odtwarzacza muzyki: „odtwórz”, „włącz”, „odtwórz utwór”.</p>
+  <h3>Co rozumieją oba</h3>
+  <ul>
+    <li>Słowa-wypełniacze są pomijane – „radio”, „utwór”, „piosenka”, „włącz” itp.</li>
+    <li>Akcenty i drobne błędy są wybaczane – „groov salat” i tak znajdzie Groove Salad.</li>
+    <li>Wystarczy część nazwy – zwykle jedno słowo z trzech.</li>
+    <li>„Włącz muzykę” bez nazwy wznawia ostatnio słuchaną stację.</li>
+    <li>Play, Pauza, Następny i Poprzedni działają same i nie potrzebują nazwy aplikacji.</li>
+  </ul>
+  <h3>Czym się różnią</h3>
+  <p>Pole wyszukiwania może być nieprecyzyjne: pokazuje wszystkie pasujące stacje i daje wybrać. Asystent nie – musi wybrać jedną i ją włączyć, więc gdy dwie twoje stacje pasują równie dobrze, celowo nie włącza żadnej. Zła stacja w czasie jazdy jest gorsza niż żadna. Powiedz więcej z nazwy albo użyj pola wyszukiwania. Tak czy inaczej polecenie, które do niczego nie pasuje, nigdy nie przerywa tego, co gra.</p>
+  <p class="tip">Uwaga: oba działają w samochodzie (Android Auto) przy otwartym RadioAndroid. Polecenia, które miałyby aplikację uruchomić – „otwórz Groove Salad w RadioAndroid” przy zamkniętej aplikacji – nic nie robią. W telefonie Gemini w najlepszym razie otwiera RadioAndroid bez przekazania nazwy stacji; tam użyj ikony wyszukiwania na ekranie Stations. Oba ograniczenia leżą po stronie Google i aplikacja ich nie naprawi.</p>
+  <p class="tip">Wskazówka: nazywaj stacje tak, jak wypowiadasz je na głos. Nazwę pełną symboli trudniej trafić głosem.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="tv">
+  <h2>Telewizor przez Chromecast</h2>
+  <p>Telewizor działa jako wyjście dźwięku, tak jak głośnik Bluetooth. Wybierz Chromecast jako wyjście audio w telefonie – przyciskiem wyjścia na karcie odtwarzacza w panelu powiadomień. Telewizor gra wtedy radio i pokazuje logo stacji, nazwę stacji, utwór i okładkę albumu.</p>
+  <p>Aplikacji nie instaluje się na telewizorze – odtwarzaczem zostaje telefon, więc stacje zmieniasz i radio zatrzymujesz w telefonie.</p>
+  <p class="tip">Wskazówka: telefon i Chromecast trzymaj w tej samej sieci Wi-Fi.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="polaczenie">
+  <h2>Ochrona strumienia i ponowne łączenie</h2>
+  <p class="lead">Przerwy biorą się z połączenia, nie z aplikacji – i nie powinieneś za każdym razem naciskać Play. Więc nie musisz.</p>
+  <p>Strumień może się urwać z powodów, na które żadna aplikacja nie ma wpływu: zasięg spada w trakcie jazdy, Wi-Fi się przełącza, serwer stacji się zatnie. Wtedy RadioAndroid sam łączy się ponownie i odtwarzanie wraca niemal od razu – bez komunikatu do zamknięcia i bez przycisku do naciśnięcia.</p>
+  <p class="lead">Dwa przypadki, które warto znać:</p>
+  <ul>
+    <li>Jeśli Wi-Fi jest połączone, ale nic nie przesyła – hotspot, z którego zasięgu wyjechałeś – aplikacja przenosi odtwarzanie na dane komórkowe i pokazuje „Playing via mobile data”. To zużywa pakiet danych, a gdy Wi-Fi znów działa, aplikacja sama na nie wraca. Gdy Wi-Fi znika całkiem, komunikat znika, a odtwarzanie po prostu zostaje na danych komórkowych.</li>
+    <li>Krótki zanik – przełączenie Wi-Fi, chwila bez zasięgu – zwykle jest niesłyszalny: radio gra dalej z tego, co już pobrało. Jeśli połączenie nie wraca, odtwarzanie się pauzuje i czeka. Rusza samo, gdy tylko znów jesteś online, o ile stanie się to w ciągu 3 minut. W czasie czekania klawisz Play pokazuje Stop: stuknij go, żeby przestać czekać. Jeśli w międzyczasie zmienisz stację, zagra nowa, gdy sieć wróci.</li>
+  </ul>
+  <p>Próby bez końca tylko rozładowałyby baterię, więc w końcu aplikacja się poddaje i mówi, który to był przypadek. Stacja dalej nieosiągalna: „Lost connection to this station — pick another from the list, or press &lt; or &gt;.” Brak sieci przez 3 minuty: „No internet connection — playback stopped.” – naciśnij Play, gdy znów będziesz online.</p>
+  <p class="lead">Na słuch poznasz, co robi aplikacja, bez patrzenia na ekran – w słuchawkach, w samochodzie albo z głośnika telefonu, przy głośności radia:</p>
+  <ul>
+    <li>Spokojna muzyka z krótkim komunikatem „please wait, connecting”: aplikacja wciąż próbuje odzyskać stację albo czeka na sieć. Zanik, który mija w kilka sekund, jest cichy.</li>
+    <li>Radio: wróciło. Muzyka urywa się, gdy tylko stacja znów gra.</li>
+    <li>Głos mówiący „connection failed”: aplikacja się poddała i czeka na Play.</li>
+  </ul>
+  <p>Muzyka nigdy nie gra w trakcie rozmowy telefonicznej i milknie od razu po naciśnięciu Stop albo Pause lub odłączeniu słuchawek.</p>
+  <p class="tip">Wskazówka: jeśli jedna stacja ciągle zawodzi, a inne grają dobrze, problem leży w serwerze tej stacji, nie w twoim połączeniu. Najszybciej odróżnisz to, włączając drugą stację.</p>
+  <p class="tip">Wskazówka: używasz VPN (na przykład Tailscale)? Na danych komórkowych VPN może przestać odnajdywać adresy stacji, i wtedy wszystkie zawodzą naraz, choć sieć działa. Wyłącz VPN albo jego własną opcję DNS, a radio połączy się od razu.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="prawne">
+  <h2>Informacja prawna</h2>
+  <p class="lead">RadioAndroid to odtwarzacz strumieni radia internetowego. Nie przechowuje, nie udostępnia ani nie retransmituje żadnych treści audio.</p>
+  <p>Stacje dodajesz sam, wpisując publiczny adres strumienia. Robiąc to, potwierdzasz, że masz prawo ich słuchać i przestrzegasz warunków każdego operatora. Prawa do każdego strumienia należą do jego operatora albo licencjodawców.</p>
+  <p>Aplikacja zawiera tylko przykładowe stacje SomaFM i Radio France. Możesz je w każdej chwili usunąć.</p>
+  <p>Aplikacja jest udostępniana „tak, jak jest”. Nie odpowiadamy za strumienie osób trzecich.</p>
+  <h3>Drogi Użytkowniku</h3>
+  <p>RadioAndroid to narzędzie. Jak go użyjesz, zależy wyłącznie od ciebie. To nie jest aplikacja, która wszystko ma gotowe bez twojego udziału – wymaga odrobiny wysiłku, ale możesz dodać każdą stację, której masz prawo słuchać. Aplikacja nie stawia innych ograniczeń poza tym, czy stacja akurat nadaje. Robię, co mogę, żeby aplikacja działała niezawodnie. Miłej zabawy. Powodzenia.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="wsparcie">
+  <h2>Wsparcie RadioAndroid</h2>
+  <p class="lead">To prywatny projekt jednej osoby. Bez firmy, bez sponsorów, bez reklam.</p>
+  <p>RadioAndroid powstaje w moim wolnym czasie i z moich własnych pieniędzy – konto deweloperskie, urządzenia testowe, godziny pracy. Wszystkie funkcje aplikacji są dostępne dla każdego: każda stacja, korektor, playlisty, tła, Android Auto. Nie ma wersji płatnej ani niczego zablokowanego.</p>
+  <p class="lead">Jeśli chcesz pomóc</p>
+  <ul>
+    <li>Stuknij filiżankę <span class="mi">local_cafe</span> na górnym pasku. Na tej stronie są dwa linki do wpłat; oba otwierają się w zwykłej przeglądarce.</li>
+  </ul>
+  <p class="tip">Wpłata jest całkowicie dobrowolna i niczego w aplikacji nie zmienia. Nie odblokowuje funkcji i nie daje przewagi – wspierający i wszyscy pozostali używają dokładnie tego samego RadioAndroid.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
+<section id="technika">
+  <h2>Technika i zgodność</h2>
+  <p>Aplikacja jest napisana w C# z .NET MAUI, na .NET 10.</p>
+  <h3>Tryb hybrydowy – dwa silniki dźwięku</h3>
+  <p>Aplikacja gra dwoma silnikami i sama dobiera właściwy dla każdej stacji:</p>
+  <ul>
+    <li><b>VLC</b> – LibVLC (licencja LGPL). Gra większość stacji.</li>
+    <li><b>EXO</b> – ExoPlayer / AndroidX Media3 (licencja Apache 2.0). Gra stacje HLS (.m3u8).</li>
+  </ul>
+  <p>Korektor i twoje ustawienia działają na obu dokładnie tak samo – nic nie trzeba ustawiać.</p>
+  <p>Obsługuje Androida 8 i nowsze (API 26+), testowana do Androida 17.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – to samo radio na komputery z Windows, w Microsoft Store.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – to samo radio na komputery z Linuksem, jako pakiet .deb (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>Więcej o obu na <a href="../../index.html">stronie RadioAndroid</a>. Pełne licencje komponentów open source są w aplikacji (pomoc → Licenses).</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+</main>
+
+<footer>
+  Dziękuję za korzystanie z RadioAndroid · <a href="../../index.html">RadioAndroid</a> · Autor: Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>
