@@ -51,8 +51,10 @@
   <h3>WIĘCEJ</h3>
   <a href="#polaczenie">• Ochrona strumienia i ponowne łączenie</a>
   <a href="#prawne">• Informacja prawna</a>
+  <a href="#o-aplikacji">• O aplikacji</a>
   <a href="#wsparcie">• Wsparcie RadioAndroid</a>
   <a href="#technika">• Technika i zgodność</a>
+  <a href="#licencje">• Licencje</a>
 </div>
 
 <section id="witaj">
@@ -507,6 +509,15 @@
   <a class="top" href="#spis">⤴ Spis treści</a>
 </section>
 
+<section id="o-aplikacji">
+  <h2>O aplikacji</h2>
+  <p class="lead">RadioAndroid</p>
+  <p>Autor: Tomasz Masłowski (tmfgroup), 2026.</p>
+  <p><i>Szczególne podziękowania dla 12 testerów, którzy pomogli wprowadzić ten prywatny projekt do publicznego wydania, zwłaszcza dla Iana Davidsona, Rudolfa K. i Nikosa Skiadasa.</i></p>
+  <p>Wsparcie: <a href="../../index.html">strona projektu</a> – i zobacz też „Wsparcie RadioAndroid” tuż poniżej. Zainstalowaną wersję pokazuje aplikacja, w sekcji About pomocy.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+
 <section id="wsparcie">
   <h2>Wsparcie RadioAndroid</h2>
   <p class="lead">To prywatny projekt jednej osoby. Bez firmy, bez sponsorów, bez reklam.</p>
@@ -534,7 +545,28 @@
     <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – to samo radio na komputery z Windows, w Microsoft Store.</li>
     <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – to samo radio na komputery z Linuksem, jako pakiet .deb (Debian, Ubuntu, Linux Mint).</li>
   </ul>
-  <p>Więcej o obu na <a href="../../index.html">stronie RadioAndroid</a>. Pełne licencje komponentów open source są w aplikacji (pomoc → Licenses).</p>
+  <p>Więcej o obu na <a href="../../index.html">stronie RadioAndroid</a>. Licencje komponentów open source: patrz <a href="#licencje">Licencje</a>.</p>
+  <a class="top" href="#spis">⤴ Spis treści</a>
+</section>
+<section id="licencje">
+  <h2>Licencje</h2>
+  <p class="tip">Tłumaczenie informacyjne. W razie wątpliwości obowiązuje angielski tekst w aplikacji (pomoc → Licenses).</p>
+  <h3>RadioAndroid (ta aplikacja)</h3>
+  <p class="lead">Copyright © 2026 Tomasz Masłowski. Wszelkie prawa zastrzeżone.</p>
+  <p>RadioAndroid można bezpłatnie pobrać i używać do celów osobistych, niekomercyjnych. Nie wolno aplikacji sprzedawać, wynajmować, rozpowszechniać ani ponownie publikować, a także dekompilować, poddawać inżynierii wstecznej ani modyfikować – z wyjątkiem zakresu, w jakim wyraźnie pozwalają na to licencje dołączonych komponentów open source (w szczególności LGPL-2.1 pozwala na inżynierię wsteczną i modyfikacje potrzebne do debugowania i wymiany biblioteki LibVLC). Aplikacja jest udostępniana „tak, jak jest”, bez jakiejkolwiek gwarancji. Ta licencja dotyczy samej aplikacji; używane przez nią komponenty open source zachowują własne licencje, wymienione poniżej.</p>
+  <h3>Komponenty open source</h3>
+  <ul>
+    <li><b>LibVLC 3.7.0-beta i LibVLCSharp 3.10.2</b> — GNU Lesser General Public License v2.1 lub nowsza (LGPL-2.1-or-later). Copyright © VideoLAN. Oficjalne, niezmienione kompilacje VideoLAN. Kod źródłowy: <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a></li>
+    <li><b>AndroidX Media3 / ExoPlayer 1.11.1</b> — Apache License 2.0. Copyright © The Android Open Source Project. Kod źródłowy: <a href="https://github.com/androidx/media">github.com/androidx/media</a></li>
+    <li><b>Material Icons</b> — Apache License 2.0. Copyright © Google LLC. Ikony na paskach i na liście stacji. Źródło: <a href="https://github.com/google/material-design-icons">github.com/google/material-design-icons</a></li>
+    <li><b>.NET MAUI 10.0.130 i Microsoft.Extensions.*</b> — MIT License. Copyright © Microsoft Corporation i .NET Foundation. Kod źródłowy: <a href="https://github.com/dotnet/maui">github.com/dotnet/maui</a></li>
+    <li><b>CommunityToolkit.Maui 16.0.0</b> — MIT License. Copyright © .NET Foundation and Contributors. Kod źródłowy: <a href="https://github.com/CommunityToolkit/Maui">github.com/CommunityToolkit/Maui</a></li>
+    <li><b>Biblioteki powiązań Xamarin.AndroidX.*</b> (w tym Media3 i Media) — MIT License dla powiązań (Copyright © Microsoft), Apache License 2.0 dla opakowanych bibliotek AndroidX (Copyright © The Android Open Source Project). Kod źródłowy: <a href="https://github.com/dotnet/android-libraries">github.com/dotnet/android-libraries</a></li>
+    <li><b>Czcionka Doto</b> — SIL Open Font License 1.1. Copyright © 2024 The Doto Project Authors. Litery w matrycy punktowej stylu Vintage; dołączona jako jeden stały krój, ograniczony do znaków łacińskich. Źródło: <a href="https://github.com/oliverlalan/Doto">github.com/oliverlalan/Doto</a></li>
+  </ul>
+  <p class="tip">Wszystkie biblioteki open source są używane bez zmian, w postaci dystrybuowanej, i łączone dynamicznie. Ich kod źródłowy nie był zmieniany. Jedynym wyjątkiem jest czcionka Doto: dołączona jako okrojona kopia (jeden krój, tylko znaki łacińskie), na co pozwala jej licencja.</p>
+  <h3>Znaki towarowe i atrybucja</h3>
+  <p class="tip">VLC, LibVLC i VideoLAN są znakami towarowymi organizacji VideoLAN. ExoPlayer, Media3 i Android są znakami towarowymi Google LLC. RadioAndroid jest niezależną aplikacją i nie jest powiązana z VideoLAN ani Google, ani przez nie sponsorowana czy popierana. Podane wyżej nazwy silników to informacyjna atrybucja wymagana przez licencje LGPL-2.1 i Apache-2.0 tych bibliotek – w postaci zwykłych linków tekstowych do oficjalnych stron projektów, gdzie można pobrać oprogramowanie i jego kod źródłowy. Nie są reklamą ani oznaką poparcia i nie używa się żadnych logo osób trzecich.</p>
   <a class="top" href="#spis">⤴ Spis treści</a>
 </section>
 </main>
