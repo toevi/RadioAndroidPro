@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Korisnički priručnik (hrvatski)</title>
+<meta name="description" content="Korisnički priručnik za RadioAndroid na Androidu na hrvatskom: dodavanje postaja, ekvilizator, PLS popisi za reprodukciju, Android Auto, Bluetooth i ponovno povezivanje."/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=3"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Jezik">
+    <a href="../es/index.html">ES</a><a href="../de/index.html">DE</a><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><a href="../pl/index.html">PL</a><a href="../nl/index.html">NL</a><a href="../tr/index.html">TR</a><a href="../cs/index.html">CS</a><span class="on">HR</span>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Korisnički priručnik</h1>
+  <p>Sve što aplikacija za internetski radio na Androidu, Windowsu i Linuxu može, korak po korak.</p>
+  <div class="note">Prevedeno s engleskog. Aplikacija je na engleskom, zato su nazivi gumba ovdje navedeni onako kako ih vidite na zaslonu (na primjer <b>Find Stations</b> ili <b>Save Station</b>). Priručnik vrijedi za Android, Windows i Linux. Ono što ima oznaku <span class="ao">Android only</span> radi samo na Androidu. Na računalu su datoteke u mapi <code>Documents/RadioA</code>, zatvaranje prozora sprema radio u područje obavijesti i on svira dalje, a tipkovni prečaci opisani su u pomoći u aplikaciji (F1).</div>
+</header>
+
+<main>
+<div class="toc" id="sadrzaj">
+  <h2>Sadržaj</h2>
+  <h3>POSTAJE</h3>
+  <a href="#dobrodosli">• Dobro došli</a>
+  <a href="#dodavanje">• Dodavanje postaja</a>
+  <a href="#adresa">• Adresa streama: što radi</a>
+  <a href="#upravljanje">• Upravljanje postajama (uređivač)</a>
+  <a href="#popis">• Gumbi popisa postaja</a>
+  <a href="#reproduktor">• Upravljanje reproduktorom</a>
+  <a href="#mjerac">• Mjerač vremena za spavanje</a>
+  <h3>ZVUK I POPISI ZA REPRODUKCIJU</h3>
+  <a href="#ekvilizator">• Ekvilizator s 10 pojaseva</a>
+  <a href="#pls">• PLS: spremanje, učitavanje i dijeljenje</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>IZGLED</h3>
+  <a href="#izgled">• Pozadine, tema i stil reproduktora</a>
+  <a href="#vu">• VU mjerač</a>
+  <a href="#omoti">• Omoti (logo i album)</a>
+  <a href="#logo">• Vlastiti logotip postaje</a>
+  <h3>GDJE RADIO SVIRA</h3>
+  <a href="#pozadina">• Reprodukcija u pozadini</a>
+  <a href="#bluetooth">• Bluetooth <span class="ao">Android only</span></a>
+  <a href="#android-auto">• Android Auto i način rada u automobilu <span class="ao">Android only</span></a>
+  <a href="#glas">• Traženje postaja glasom <span class="ao">Android only</span></a>
+  <a href="#tv">• Televizor (Chromecast) <span class="ao">Android only</span></a>
+  <h3>VIŠE</h3>
+  <a href="#veza">• Zaštita streama i ponovno povezivanje</a>
+  <a href="#pravno">• Pravne informacije</a>
+  <a href="#o-aplikaciji">• O aplikaciji</a>
+  <a href="#podrska">• Podržite RadioAndroid</a>
+  <a href="#tehnika">• Tehnika i kompatibilnost</a>
+  <a href="#licence">• Licence</a>
+</div>
+
+<section id="dobrodosli">
+  <h2>Dobro došli!</h2>
+  <p>S RadioAndroid slušate internetske radijske postaje, slažete vlastite popise za reprodukciju i uživate u dobrom zvuku zahvaljujući ekvilizatoru s 10 pojaseva.</p>
+  <p class="lead">Pri prvom pokretanju Android pita smije li aplikacija slati obavijesti. Radio radi uz bilo koji odgovor: reprodukcija u pozadini, Android Auto i kartica reproduktora na ploči obavijesti ne ovise o tome.</p>
+  <p class="lead">Na Androidu 8–9 aplikacija traži i pristup pohrani – potreban je za spremanje i učitavanje popisa za reprodukciju i postavki ekvilizatora. Kad se prozor pojavi, dodirnite <b>Allow</b>.</p>
+  <p>Aplikacija počinje s nekoliko oglednih postaja (već označenih kao omiljene <span class="mi">star</span>) da je odmah možete isprobati – i u Android Auto: nekoliko kanala SomaFM (nakladnik bez oglasa koji podržavaju slušatelji i koji dopušta aplikacije trećih strana) i France Musique javnog nakladnika Radio France. To su samo primjeri – izbrišite ih ili zamijenite vlastitim postajama kad god želite.</p>
+  <p class="tip">Ogledne postaje koriste se zakonito: to su javne adrese streamova čiji operateri dopuštaju pristup iz aplikacija trećih strana. Aplikacija ne pohranjuje zvuk niti ga ponovno emitira; samo se spaja na vlastite streamove postaja. Za postaje koje sami dodate odgovorni ste vi – provjerite imate li pravo slušati ih.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="dodavanje">
+  <h2>Kako dodati postaju</h2>
+  <p>Postoje dva načina: <b>Find Stations</b> – pretraga u aplikaciji, najbrža – i <b>Find in Web</b>, odnosno stranica fmstream.org, kad postaje nema u pretrazi.</p>
+  <h3>Najbrže: Find Stations</h3>
+  <p class="lead">Ne morate znati naziv nijedne postaje. Dovoljno je odabrati zemlju ili žanr.</p>
+  <ol>
+    <li>Kartica <b>Stations</b> → narančasti ➕. Otvara se uređivač postaje: ništa ne upisujte u njega, dodirnite <span class="mi">search</span> <b>Find Stations</b>.</li>
+    <li>Ispunite <b>jedno</b> polje, ono koje vam odgovara. Pretraga počinje sama:
+      <ul>
+        <li><b>Country</b>: dodirnite polje i ispod njega otvara se popis zemalja, prvo one s najviše postaja. Dodirnite zemlju ili prvo upišite nekoliko slova, na primjer „cro” za Croatia. Prazno polje znači sve zemlje.</li>
+        <li><b>Genre</b>: radi na isti način: dodirnite polje i odaberite s popisa (pop, rock, news…) ili upišite nekoliko slova, na primjer „ja” za jazz. Možete upisati i bilo koju vlastitu riječ.</li>
+        <li><b>Station name</b>: samo ako tražite određenu postaju. Dovoljan je dio naziva.</li>
+      </ul>
+      <b>Polja se mogu kombinirati</b>, na primjer Croatia + pop, France + dance ili naziv Virgin + rock: što ih više ispunite, popis je kraći. Previše filtara i nema rezultata? Ispraznite jedno polje.</li>
+    <li>Dodirnite ▶ ispred ＋: postaja kratko svira pa je prvo čujete. Postaja koja sada ne svira neće svirati ni nakon dodavanja – čuli biste samo glazbu čekanja i „Connection failed”. Kad izađete iz pretrage, vraća se ono što je prije sviralo.</li>
+    <li>＋ ispunjava naziv i adresu – provjerite naziv i dodirnite <b>Save Station</b>.</li>
+  </ol>
+  <div class="shots">
+    <figure><a href="../../img/add-1-plus.jpg"><img src="../../img/add-1-plus.jpg" alt="① Dodirnite Stations, ② dodirnite narančasti ➕" loading="lazy"/></a><figcaption><b class="step">1. korak</b><br/><span class="n">1</span> Dodirnite <b>Stations</b>, <span class="n">2</span> dodirnite narančasti <span class="mi">add_circle</span></figcaption></figure>
+    <figure><a href="../../img/add-2-find.jpg"><img src="../../img/add-2-find.jpg" alt="① Dodirnite Find Stations. Na ovom zaslonu ništa ne upisujte" loading="lazy"/></a><figcaption><b class="step">2. korak</b><br/><span class="n">1</span> Dodirnite <b>Find Stations</b>. Na ovom zaslonu ništa ne upisujte</figcaption></figure>
+    <figure><a href="../../img/add-3-country.jpg"><img src="../../img/add-3-country.jpg" alt="① Dodirnite Country, ② dodirnite svoju zemlju na popisu" loading="lazy"/></a><figcaption><b class="step">3. korak</b><br/><span class="n">1</span> Dodirnite <b>Country</b>, <span class="n">2</span> dodirnite svoju zemlju na popisu</figcaption></figure>
+    <figure><a href="../../img/add-4-country-typed.jpg"><img src="../../img/add-4-country-typed.jpg" alt="Dugačak popis? ① Upišite nekoliko slova, ② dodirnite zemlju" loading="lazy"/></a><figcaption><b class="step">3. korak</b><br/>Dugačak popis? <span class="n">1</span> Upišite nekoliko slova, <span class="n">2</span> dodirnite zemlju</figcaption></figure>
+    <figure><a href="../../img/add-5-genre.jpg"><img src="../../img/add-5-genre.jpg" alt="Ili prema glazbi: ① dodirnite Genre, ② dodirnite žanr na popisu" loading="lazy"/></a><figcaption><b class="step">3. korak</b><br/>Ili prema glazbi: <span class="n">1</span> dodirnite <b>Genre</b>, <span class="n">2</span> dodirnite žanr na popisu</figcaption></figure>
+    <figure><a href="../../img/add-6-genre-typed.jpg"><img src="../../img/add-6-genre-typed.jpg" alt="① Upišite dio žanra, ② dodirnite ga" loading="lazy"/></a><figcaption><b class="step">3. korak</b><br/><span class="n">1</span> Upišite dio žanra, <span class="n">2</span> dodirnite ga</figcaption></figure>
+    <figure><a href="../../img/add-7-listen.jpg"><img src="../../img/add-7-listen.jpg" alt="① ▶ prvo poslušajte, ② ＋ odaberite ovu postaju" loading="lazy"/></a><figcaption><b class="step">4. korak</b><br/><span class="n">1</span> ▶ prvo poslušajte, <span class="n">2</span> ＋ odaberite ovu postaju</figcaption></figure>
+    <figure><a href="../../img/add-8-save.jpg"><img src="../../img/add-8-save.jpg" alt="① Dodirnite Save Station. Gotovo, postaja je na vašem popisu" loading="lazy"/></a><figcaption><b class="step">5. korak</b><br/><span class="n">1</span> Dodirnite <b>Save Station</b>. Gotovo, postaja je na vašem popisu</figcaption></figure>
+  </div>
+  <p>Pretraga pamti zadnji naziv, zemlju i žanr. Nakon spremanja postaje ponovno otvorite Find Stations – isti popis čeka sljedeću. Ispraznite polje da uklonite taj filtar.</p>
+  <p>Popis prikazuje 50 postaja odjednom, najslušanije prve. Ako ih ima više, gumbi ispod popisa idu naprijed (<b>Next 50</b>) ili natrag (<b>Prev 50</b>).</p>
+  <p class="tip">Pretraga koristi Radio Browser (radio-browser.info), besplatni katalog koji održavaju slušatelji. To je neovisan projekt zajednice: aplikacija nije s njim povezana i ne odgovara za njegove zapise, a postaje i njihov sadržaj pripadaju nakladnicima. Ono što upišete odlazi u taj katalog. Ako ne odgovori, pretraga sama pokušava ponovno. Neke lokalne postaje u njemu nedostaju, a postaja ili njezina adresa mogu biti zastarjele. Ako rezultat ne svira, čut ćete glazbu čekanja s glasom „Please wait, connecting”, a zatim „Connection failed”: to nije greška aplikacije, ta postaja jednostavno više ne postoji – odaberite drugi rezultat ili pronađite postaju na webu.</p>
+
+  <h3>Find in Web korak po korak</h3>
+  <ol>
+    <li>Otvorite karticu <b>Stations</b>.</li>
+    <li><b>Dodirnite narančasti ➕</b> – otvara se uređivač postaje.</li>
+    <li>Dodirnite <span class="mi">public</span> <b>Find in Web</b> da otvorite fmstream.org.</li>
+    <li>Pronađite omiljenu postaju.</li>
+    <li><b>Na stranici provjerite radi li stream!</b></li>
+    <li>Kopirajte adresu (URL) streama.</li>
+    <li>Vratite se u aplikaciju – kopirana adresa sama se pojavljuje u polju <b>Stream URL</b> (Android može nakratko pokazati da je aplikacija pročitala međuspremnik).</li>
+    <li>Upišite naziv postaje.</li>
+    <li>Dodirnite <span class="mi">save</span> <b>Save Station</b> da dodate postaju.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="fmstream.org: dodirnite bitrate, provjerite svira li, kopirajte adresu" loading="lazy"/></figure>
+  <h3>Lakše: poveznica DIRECT</h3>
+  <p>Nakon odabira brzine prijenosa dodirnite <b>↗DIRECT</b> ispod reproduktora na dnu stranice. Stream se sam otvara u novoj kartici preglednika, pa adresna traka sadrži točnu adresu streama spremnu za kopiranje, a gumbom ▶ u toj kartici provjeravate svira li. Obično brže od označavanja adrese ispod reproduktora.</p>
+  <p class="tip">Savjet: možete koristiti i vlastite streamove – radio svira svaku ispravnu, javno dostupnu adresu.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="adresa">
+  <h2>Adresa streama: što radi</h2>
+  <p>Postaji treba ispravna adresa streama (http://, https://, rtsp://, rtsps://, mms://, mmsh:// ili mmst://). Aplikacija provjerava format prije spremanja. Ako je adresa pogrešna ili nedostupna, aplikacija samo prestaje svirati – ne smrzava se.</p>
+  <p>Poveznica na popis za reprodukciju (.pls ili .m3u) pri spremanju se zamjenjuje streamom na koji pokazuje – postaja čuva adresu streama, ne popisa.</p>
+  <ul>
+    <li>Adresa može doći s bilo koje stranice koja postaju reproducira u pregledniku.</li>
+    <li>Bolje je odabrati stabilnu, javno dostupnu adresu.</li>
+  </ul>
+  <p class="lead">Preporučena brzina prijenosa: u automobilu / preko Bluetootha 32–96 kbps; na kućnom Wi-Fiju 128–320 kbps. Najbolja veza: Wi-Fi, 5G ili 4G.</p>
+  <p class="tip">Zbog goleme raznolikosti formata potpuna automatska provjera nije moguća – kratak ručni test uvijek je najsigurniji put.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="upravljanje">
+  <h2>Upravljanje postajama</h2>
+  <p>Gumbi uređivača postaje (kartica Stations → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b> – dodaje novu postaju ili ažurira postojeću (s istim nazivom).</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b> – briše odabranu postaju.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b> – otvara fmstream.org (vidi „Kako dodati postaju”).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b> – traženje postaje po zemlji, žanru ili nazivu, slušanje, dodavanje (vidi „Kako dodati postaju”).</li>
+  </ul>
+  <p class="tip">Spremanje, učitavanje i dijeljenje cijelih popisa za reprodukciju radi se na kartici PLS (vidi odjeljak PLS).</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="popis">
+  <h2>Gumbi popisa postaja</h2>
+  <p class="lead">Okrugli gumbi na vrhu kartice Stations:</p>
+  <h3>➕ Dodaj postaju</h3>
+  <p>Narančasti krug ➕ otvara uređivač postaje (vidi „Upravljanje postajama”).</p>
+  <h3>⊞ / ☰ Prikaz</h3>
+  <ul>
+    <li>⊞ <b>Popis</b> – postaje kao pomični popis s gumbom za uređivanje <span class="mi">edit</span>.</li>
+    <li>☰ <b>Pločice</b> – postaje kao mreža kvadratnih pločica: dva stupca na telefonu, više na tabletu ili širokom zaslonu. Nova instalacija počinje u prikazu pločica.</li>
+  </ul>
+  <h3>Promjena redoslijeda povlačenjem</h3>
+  <p>Zadržite postaju i povucite je na novo mjesto. Redoslijed se sprema sam.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Što radi dodir</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Idi na radio</b> – dodir postaje pokreće reprodukciju i prebacuje na karticu Radio.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Ostani ovdje</b> – dodir postaje pokreće reprodukciju, a vi ostajete na kartici Stations.</li>
+  </ul>
+  <p>Dodirnite pločicu postaje koja svira da je zaustavite; ponovni dodir je opet pokreće. U automobilu je pločica najveći gumb Play / Stop na zaslonu.</p>
+  <p class="lead">Mini reproduktor – u načinu „Ostani ovdje” ispod popisa pojavljuje se narančasta traka: logo postaje, ▶/⏹ lijevo i naziv postaje sa strelicom ⌃ desno – dodirnite bilo koji dio da otvorite cijeli reproduktor.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Popis postaja s narančastim mini reproduktorom" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Omiljene</h3>
+  <ul>
+    <li>Dodirnite zvjezdicu uz postaju da je označite kao omiljenu. Zvjezdica postaje zlatna.</li>
+    <li>Gumb <span class="mi">star</span> na traci uključuje filtar omiljenih. Kad je uključen, popis postaja, Prev/Next, prelazak prstom, red čekanja Android Auto i Bluetooth gumbi rade samo s omiljenima.</li>
+  </ul>
+  <p class="tip">⚠ S uključenim filtrom omiljenih povlačenje je isključeno – premještanje dijela popisa poremetilo bi redoslijed cijelog popisa za reprodukciju.</p>
+  <p class="tip">Ako uključite filtar dok još nemate omiljenih, aplikacija sama pokazuje cijeli popis – nijedna postaja ne nestaje.</p>
+  <p class="tip">Prikaz, ponašanje dodira i omiljene spremaju se sami i vraćaju se pri sljedećem pokretanju.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="reproduktor">
+  <h2>Upravljanje reproduktorom</h2>
+  <ul>
+    <li>▶ <b>Play</b> pokreće reprodukciju, ■ <b>Stop</b> je zaustavlja.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> mijenjaju postaju – isto radi prelazak prstom ulijevo / udesno po kartici postaje ili omotu.</li>
+    <li>Dvostruki dodir omota ili kartice postaje pokreće ili zaustavlja reprodukciju – cijela slika je gumb, pa u vožnji ne morate ciljati mali ▶. Gumb ▶ / ■ trepne kao potvrda. Namjerno su potrebna dva brza dodira: jedan dodir ili rupa na cesti ne rade ništa.</li>
+    <li>Redak ispod naziva postaje prikazuje Izvođač - Naslov, a kad se album pronađe, i album. Predugačak redak polako klizi u stranu. Naslov koji postaja pošalje dvaput zaredom prikazuje se jednom. Kad radio stoji, piše <i>♪ RadioAndroid welcome</i>.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Geste reproduktora: prelazak prstom i dvostruki dodir" loading="lazy"/></figure>
+  <ul>
+    <li>Klizač ispod Play / Stop je glasnoća medija telefona – ista koju mijenjaju bočne tipke. Pritisnete li tipku, klizač se pomakne; pomaknete li klizač, telefon ga prati. Mijenja i glasnoću svake druge medijske aplikacije.</li>
+    <li><span class="mi">volume_up</span> na lijevom kraju klizača utišava zvuk bez zaustavljanja radija: postaja tiho svira dalje, pa se zvuk vraća odmah, bez ponovnog povezivanja. Ikona postaje narančasta i prikazuje <span class="mi">volume_off</span>. Za uklanjanje utišavanja dodirnite je ponovno, pomaknite klizač ili pojačajte. Na nekim telefonima prvi pritisak „pojačaj” samo prikazuje ploču glasnoće – pritisnite još jednom.</li>
+    <li>Zlatna <span class="mi">star</span> pojavljuje se uz naziv kad je postaja koja svira omiljena.</li>
+    <li>Klizač glasnoće i Prev / Next postoje samo na ovom zaslonu. Na kartici Stations Play / Stop je pločica postaje koja svira ili mini reproduktor.</li>
+  </ul>
+  <h3>Ikone na gornjoj traci (stranica Radio)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span> – označava trenutačnu postaju kao omiljenu; sprema se odmah.</li>
+    <li><span class="mi">tune</span> – otvara ekvilizator s 10 pojaseva.</li>
+    <li><span class="mi">settings</span> – otvara postavke: <b>Sound</b> (smiju li obavijesti drugih aplikacija utišati radio, <b>Play on start</b>) i <b>Appearance</b> (VU mjerač, tema, stil reproduktora, prozirnost omota, omoti pjesama, pozadine).</li>
+    <li><span class="mi">menu_book</span> – otvara priručnik.</li>
+    <li><span class="mi">bedtime</span> – mjerač vremena za spavanje, lijevo od <span class="mi">star</span>. Postavite ga dodirom mjeseca.</li>
+    <li>Oznaka uz lijevi rub (mp3, AAC, m3u8…) format je onoga što svira. Dodirnite je za ostalo – vidi niže.</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, zadano isključeno): otvaranje aplikacije ikonom svira zadnju postaju. Bez mreže čeka do 30 s. Ne pokreće se ako radio već svira, na primjer iz Android Auto.</p>
+  <h3>Što stream govori o sebi</h3>
+  <p>Oznaka prikazuje format streama koji svira, na primjer mp3, AAC ili m3u8. Dodirnite je i razvija sve što stream javlja: postaju i njezinu adresu, brzinu prijenosa, frekvenciju uzorkovanja, broj kanala i žanr ako ga poslužitelj navodi. Ponovni dodir je skuplja.</p>
+  <p>Retke koje ne vidite stream nije naveo. Ništa ne prisiljava postaju da javi brzinu prijenosa i mnoge to ne čine – umjesto nule ili „nepoznato” ploča izostavlja taj redak. Nedostatak brzine znači šutljivu postaju, ne grešku aplikacije. Kad je vrijednost izmjerena, a ne pročitana, ispred nje stoji ~.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="mjerac">
+  <h2>Mjerač vremena za spavanje</h2>
+  <p class="lead">Neka se radio sam ugasi. Mjesec na gornjoj traci je gumb, a kad mjerač radi, i odbrojavanje.</p>
+  <p>Dodirnite mjesec <span class="mi">bedtime</span> lijevo od <span class="mi">star</span> i odaberite jedno od dvoje:</p>
+  <ul>
+    <li><b>Stop playback after</b> – 15, 30 ili 45 minuta, 1 h, 1,5 h ili 2 h. Ploča ostaje otvorena pa još možete prilagoditi.</li>
+    <li>…ili <b>Stop at a set time</b> – otvara dva kotačića, sate i minute. Prate postavku sata na telefonu: 00–23 u 24-satnom načinu, inače 1–12 s AM/PM. Namjestite, dodirnite OK i mjerač odmah kreće; Cancel ništa ne mijenja. Vrijeme koje je danas već prošlo vrijedi za sutra – kao kod budilice. Ova opcija zatvara ploču.</li>
+  </ul>
+  <p>Kad je nešto postavljeno, pojavljuje se <b>+5 min</b>. Dodaje onome što već postoji: 15 min i jedan dodir daju 20 – bilo koji zbroj, ne samo šest zadanih vrijednosti. Dodir druge vrijednosti zamjenjuje mjerač umjesto da dodaje. Zatvorite ploču s ✕ ili dodirom izvan nje.</p>
+  <h3>Tijekom odbrojavanja</h3>
+  <p>Mjesec postaje narančasta oznaka s odbrojavanjem, a obavijest o reprodukciji pokazuje koliko je ostalo – vidljivo bez otvaranja aplikacije. Za +5 min ili <b>Cancel timer</b> ponovno otvorite ploču – otkazivanje uklanja samo mjerač, glazba svira dalje.</p>
+  <p>Kad vrijeme istekne, reprodukcija se zaustavlja i obavijest nestaje. Ništa više: aplikacija ostaje otvorena, postaja ostaje odabrana, pa je jedan dodir Play opet uključuje.</p>
+  <p class="tip">Savjet: kad sami zaustavite reprodukciju, mjerač se također briše – iz aplikacije, obavijesti, automobila ili tipkom slušalica. To je namjerno: inače bi kasnije pokrenuta postaja prestala u davno zaboravljeno vrijeme. Prekid koji niste tražili tretira se drukčije – telefonski poziv ili iskopčavanje slušalica pauzira glazbu, ali mjerač nastavlja brojati. Mjerač ne preživljava ni ponovno pokretanje aplikacije.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="ekvilizator">
+  <h2>Ekvilizator s 10 pojaseva</h2>
+  <p>Ugrađeni ekvilizator radi u stvarnom vremenu i primjetno poboljšava zvuk, čak i kod streamova niske brzine prijenosa. Otvara se gumbom <span class="mi">tune</span> na kartici Radio ili Stations.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b> – sprema trenutačnu postavku kao datoteku .json u <code>Downloads/RadioAndroid/EQ/</code>.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b> – učitava bilo koju datoteku .json s postavkom putem birača datoteka.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b> – vraća početnu krivulju aplikacije. Nije ravna: da čujete postaju točno onako kako emitira, isključite ekvilizator.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b> – pomiče cijelu krivulju 2 dB tiše ili glasnije i čuva joj oblik.</li>
+    <li><span class="mi">link</span> <b>Link</b> – sa pojasom koji povlačite pomiču se i susjedni pojasevi.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b> – okrugli gumb desno isključuje i uključuje cijeli ekvilizator. Vaše postavke ostaju sačuvane dok je isključen.</li>
+  </ul>
+  <p>Postavku dijelite gumbom <span class="mi">share</span> <b>Share PLS</b> na kartici PLS i u biraču otvorite mapu EQ. Primatelj sprema datoteku u istu mapu i učitava je s Load EQ.</p>
+  <h3>Razina cijele krivulje (▼ ▲)</h3>
+  <p>Svaki dodir pomiče sve pojaseve odjednom za 2 dB, pa oblik krivulje ostaje potpuno isti. Korisno kad postavka zvuči dobro, ali je preglasna ili pretiha čak i s tipkama glasnoće. Korak staje čim prvi pojas dosegne kraj raspona, a gumb posivi. Ništa se ne izravnava – dodirnite suprotnu strelicu i krivulja se vraća.</p>
+  <p class="tip">Savjet: ako postaja izobličuje u glasnim dijelovima, spustite krivulju nekoliko koraka.</p>
+  <h3>Povezani pojasevi (<span class="mi">link</span>)</h3>
+  <p>S uključenim Link povlačenje jednog klizača vuče susjedne u istom smjeru – što je pojas bliži, to jače. Nastaje glatka krivulja (više basa, svjetliji visoki tonovi) umjesto uskog ureza. S isključenim Link svaki se pojas miče zasebno – za male ispravke jedne frekvencije. Gumb mijenja samo način povlačenja; sam ništa ne pomiče, a Load i Reset uvijek daju točnu postavku.</p>
+  <p class="tip">Savjet: uključite Link da brzo pronađete zvuk, zatim ga isključite i dotjerajte pojedine pojaseve.</p>
+  <h3>Postavke ekvilizatora u automobilu (Android Auto) <span class="ao">Android only</span></h3>
+  <p>Android Auto uz postaje ima karticu <b>Presets EQU</b>. Prikazuje postavke spremljene s Save EQ – ništa drugo. Dodirnite jednu i primjenjuje se na ono što slušate; glazba se ne zaustavlja, pa ih možete isprobavati jednu za drugom. Odabir postavke također uključuje ekvilizator. Budući da ekvilizator radi nekoliko decibela ispod neobrađenog signala, prijelaz s EQ Off na postavku zvuči i malo tiše – pojačajte za jedan korak ili podignite krivulju s ▲.</p>
+  <p>Što promijenite ovdje, vidite u automobilu, a što odaberete u automobilu, vidite na ovim klizačima – to je jedna postavka, ne dvije.</p>
+  <p>Kartica pokazuje postavke koje je spremila ova instalacija aplikacije. Ažuriranje ništa ne mijenja. Postavka koju vam je netko poslao ili koju je u mapi ostavila prethodna instalacija (nova instalacija, ne ažuriranje) tamo se ne pojavljuje: Android ne dopušta aplikaciji čitanje datoteka u zajedničkoj mapi koje sama nije spremila. Nisu izgubljene: otvorite datoteku s Load EQ i ponovno je spremite s Save EQ – od tada se pojavljuje u automobilu.</p>
+  <p class="tip">Savjet: spremite zasebnu postavku za svaki problematičan izvor (slab AAC stream ili zvučnici u automobilu) i mijenjajte ih na kartici.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="pls">
+  <h2>Kartica PLS: spremanje, učitavanje i dijeljenje popisa</h2>
+  <p>Spremite popis postaja kao popis za reprodukciju, učitajte ga natrag, pošaljite datoteke drugima ili ispraznite popis i počnite iznova.</p>
+  <p class="lead">Gdje su datoteke:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code> – popisi za reprodukciju (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code> – postavke ekvilizatora (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code> – pozadine (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: za spremanje popisa i postavki u Downloads/RadioAndroid/ potrebno je dopuštenje za pohranu. Kad se pojavi prozor sustava, dodirnite Allow; bez tog dopuštenja spremanje i učitavanje ne rade.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Sprema trenutačni popis postaja u <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li>Ako datoteka s tim nazivom već postoji, nazivu se dodaje broj.</li>
+    <li>Nakon naziva birate jedan format i sprema se jedna datoteka:
+      <ul>
+        <li><b>JSON</b> – samo za RadioAndroid i RadioA (Android, Windows, Linux). Prenosi i omiljene i vlastite logotipe, između sva tri sustava i u svim smjerovima. Koristite ga kao sigurnosnu kopiju ili za prijenos popisa na drugi telefon ili računalo. Potrebne su najnovije verzije: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14 ili novije; starije ne učitavaju logotipe.</li>
+        <li><b>PLS</b> – za druge aplikacije i reproduktore. Bez dodataka: samo nazivi i adrese postaja.</li>
+      </ul>
+    </li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Otvara birač datoteka sustava – odaberite datoteku .json ili .pls.</li>
+    <li>Nakon uvoza aplikacija sama prelazi na karticu Stations.</li>
+    <li>Duplikati (ista adresa ili isti naziv) automatski se uklanjaju.</li>
+    <li>Ako u datoteci nedostaje omiljena postaja ili postaja s vašim logotipom, aplikacija najprije pita. Omiljene i logotipi dolaze iz JSON datoteke; uz PLS datoteku postaje koje već imate zadržavaju svoje.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Otvara birač u <code>Downloads/RadioAndroid/PLS/</code> – odaberite jednu ili više datoteka i pošaljite ih bilo kojom aplikacijom (Gmail, WhatsApp, Drive…).</li>
+    <li>Isti birač za svaku vrstu datoteke – za slanje postavke ekvilizatora idite u mapu EQ, za slanje pozadine u Skins. Primatelj sprema datoteku u odgovarajuću mapu i učitava je u aplikaciji.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b> – briše SVE postaje s popisa (oprezno!).</p>
+  <h3>Podržani formati uvoza</h3>
+  <ul>
+    <li><b>JSON</b> – samo format RadioAndroid koji izvozi ova aplikacija na Androidu, Windowsu ili Linuxu.</li>
+    <li><b>PLS</b> – standardni format. Uvoze se sve adrese http:// i https://. Lokalne datoteke i putanje u lokalnoj mreži preskaču se.</li>
+  </ul>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: novi popis iz spremljenih popisa</h2>
+  <p>Nalazi se na kartici PLS. Slaže novi popis za reprodukciju od postaja u već spremljenim popisima – ne stvara postaje od nule.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Otvara birač (počinje u <code>Downloads/RadioAndroid/PLS/</code>). Odaberite jedan ili više popisa .json ili .pls.</li>
+    <li>Svi streamovi spajaju se u jedan popis. Stavke s ponovljenim nazivom automatski se uklanjaju.</li>
+  </ul>
+  <h3>☑ Odabir streamova</h3>
+  <ul>
+    <li>Označite kvadratić uz svaki stream koji treba ući u novi popis.</li>
+    <li><b>Select all</b> označava ili odznačava sve odjednom. Brojač iznad popisa pokazuje koliko ih je označeno.</li>
+  </ul>
+  <h3>↕ Promjena redoslijeda</h3>
+  <ul>
+    <li>Zadržite stream i povucite ga za ručku ≡ desno.</li>
+    <li>Popis se nikad ne razvrstava sam – redoslijed određujete vi, a novi se popis sprema točno tako.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Traži naziv datoteke i format (PLS ili JSON), a zatim sprema novi popis u <code>Downloads/RadioAndroid/PLS/</code>, vašim redoslijedom. JSON čuva omiljene i vlastite logotipe.</li>
+    <li><b>Novi popis samo se sprema, NE učitava se u aplikaciju.</b> Za uvoz koristite karticu PLS → Load PLS.</li>
+  </ul>
+  <p class="tip">💡 Recept: dobili ste popise od prijatelja preko Gmaila, WhatsAppa ili Drivea? Spremite datoteke .json / .pls na telefon, dodirnite Load i odaberite ih sve odjednom, označite postaje koje vam se sviđaju, poredajte ih i dodirnite Create – vaš vlastiti spojeni popis je gotov.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="izgled">
+  <h2><span class="mi">palette</span> Izgled</h2>
+  <p>Izgled mijenjate na nekoliko neovisnih načina – kombinirajte ih kako želite.</p>
+  <h3>Tema aplikacije: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Određuje boju kartica i gornje trake, neovisno o temi sustava:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b> – bijele trake, taman tekst.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b> – crne trake, narančasti tekst.</li>
+    <li><span class="mi">palette</span> <b>Auto</b> – trake preuzimaju prosječnu boju trenutačne pozadine, a sve na njima postaje bijelo ili crno, ovisno o tome što je čitljivije.</li>
+  </ul>
+  <h3>Stil reproduktora: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b> – omot ispunjava zaslon; kartice preuzimaju boju traka, a svaka tipka osim glavne narančaste radnje je škriljevo siva, usklađena s pozadinom.</li>
+    <li><b>Vintage</b> – hi-fi linija: omot u kvadratnom prozoru, naziv postaje u točkastoj matrici, mjerači s kazaljkama i metalne tipke; ostatak aplikacije prati isti stil.</li>
+  </ul>
+  <p class="lead">Tipke uz omot (Vintage):</p>
+  <ul>
+    <li><b>EQ</b> – uključivanje/isključivanje ekvilizatora, lampica pokazuje stanje.</li>
+    <li><b>EDIT</b> – otvara stranicu ekvilizatora.</li>
+    <li><b>SILVER / BLACK</b> – završna obrada; Modern vraća vašu pozadinu i temu.</li>
+    <li><span class="ao">Android only</span> <b>DUCK</b> – lampica svijetli: radio se utišava tijekom navigacijskih uputa i obavijesti; lampica ugašena: svira punom razinom. Telefonski poziv uvijek pauzira, a zatim se nastavlja. I u Settings → Sound.</li>
+  </ul>
+  <p>Lampice iznad naziva pokazuju što postaja javlja: format, brzinu prijenosa, STEREO, DIGITAL EQ i zvjezdicu za omiljenu. Ugašena lampica znači samo da postaja to nije javila. Prijeđite prstom ustranu po mjeraču da kazaljke zamijenite stupcima svjetlećih točaka i natrag. Oboje je izgled – ne mjere zvuk. Na popisu postaja postaja koja svira svijetli tirkizno.</p>
+  <p class="tip">Na malom zaslonu prozor omota se smanjuje ili skriva. Aplikacija počinje u stilu Modern.</p>
+  <h3>Pozadina (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 gotovih pozadina i jedna potpuno vlastita. Dodirnite uzorak boje za trenutačnu promjenu: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b> – osmislite vlastitu pozadinu RGB klizačima. Nakon dodira uzorka pojavljuju se tri skupine klizača:</p>
+  <ul>
+    <li><b>Start colour</b> – gornji lijevi kut prijelaza.</li>
+    <li><b>End colour</b> – donji desni kut prijelaza.</li>
+    <li><b>Dots colour</b> – boja i prozirnost uzorka točkica.</li>
+  </ul>
+  <p class="tip">Svaki pomak djeluje odmah – bez gumba Primijeni – i sprema se sam. Traku pregleda ispod klizača možete dodirom povećati.</p>
+  <h3><span class="mi">save</span> Kompleti pozadina: spremanje, učitavanje, dijeljenje</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b> – dajte naziv svojoj kombinaciji boja; sprema se u mapu Skins.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b> – otvara birač u mapi Skins; odaberite datoteku i odmah se primjenjuje.</li>
+  </ul>
+  <p>Prije spremanja označite <b>„Also save VU meter, cover art &amp; theme”</b> da uključite način i boju VU mjerača, prozirnost omota, prekidač Track covers i temu Dark/Light. Učitavanje kompleta tada vraća sve. Bez oznake komplet mijenja samo boje pozadine.</p>
+  <p class="tip">⚠️ Učitavanje pogrešne datoteke (postavke ekvilizatora, popisa ili drugog JSON-a) je sigurno – aplikacija je provjerava i pokazuje grešku bez ikakve promjene.</p>
+  <p class="lead">7 pozadina × 5 VU načina × 9 VU boja = 315 kombinacija, plus koliko god želite vlastitih prijelaza. Sve se sprema samo.</p>
+  <p class="tip">💡 Savjet: na tamnim pozadinama (Black, Purple, Ocean) najbolji kontrast daje VU boja White; pozadina Brown dobro ide uz shemu Rainbow.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> VU mjerač</h2>
+  <h3>Način prikaza (prijeđite po mjeraču ulijevo / udesno)</h3>
+  <ul>
+    <li>▬▬ Vodoravne trake – pet pojaseva.</li>
+    <li>▮▮ Okomite trake – stupci kao u spektralnom analizatoru.</li>
+    <li>〜 Osciloskop – tekuće krivulje.</li>
+    <li>░░ LED ljestvica – mjerač razine u točkastoj matrici.</li>
+    <li>▀▀ LED transparent – traka koja klizi preko cijele širine.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="Stilovi VU mjerača u reproduktoru Modern" loading="lazy"/></figure>
+  <p>Ovih 5 stilova pripada reproduktoru Modern. Vintage iza stakla ima vlastita dva mjerača – kazaljke koje skaču ili deset stupaca svjetlećih točaka – a prelazak prstom po mjeraču prebacuje između njih. Svaki stil pamti svoj izbor.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="VU mjerač reproduktora Vintage" loading="lazy"/></figure>
+  <p class="tip">U Vintageu dodir mjerača ništa ne mijenja – boja je vlastiti sjaj zaslona.</p>
+  <p class="tip">Mjerač je animacija koja prati reprodukciju – pokazuje da postaja svira, ne mjeri zvuk.</p>
+  <p>VU mjerač možete u postavkama potpuno sakriti (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). To je jedino na zaslonu što se neprestano miče dok postaja svira. Kad je isključen, aplikacija troši otprilike trećinu manje procesorskog vremena, u oba stila – korisno na starijem ili slabijem telefonu ili na dugom putu na bateriji. Zvuk se ne mijenja.</p>
+  <h3>Boje mjerača (dodirnite mjerač za promjenu)</h3>
+  <p>9 paleta: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="omoti">
+  <h2>🖼 Omoti: logo postaje i omot albuma</h2>
+  <p>RadioAndroid sam traži i prikazuje omote – bez ikakvih postavki.</p>
+  <ul>
+    <li><b>Logo postaje</b> – kad postaja počne svirati, aplikacija traži njezin logo na webu (Radio Browser i katalog RadioTunes) i prikazuje onaj koji odgovara nazivu postaje. Naziv ne mora biti točan, ali mora biti prepoznatljiv.</li>
+    <li><b>Omot albuma</b> – kad stream javlja „Izvođač - Naslov”, aplikacija traži omot pjesme u katalozima iTunes i Deezer i mijenja ga sa svakom novom pjesmom. Radi sa svakom postajom koja šalje te podatke. Omot dolazi s albuma na kojem je pjesma prvi put izašla – prvo izvorni album, kompilacije i reizdanja na kraju.</li>
+  </ul>
+  <p><b>Omoti koji ne odgovaraju glazbi</b> – omot se traži po izvođaču i naslovu, pa postaja koja u naslov upisuje naziv emisije ili oglas može dobiti nepovezanu sliku. Isključite <b>Track covers</b> u postavkama (⚙): tada na zaslonu ostaje logo postaje, a bez loga slika radija.</p>
+  <p><b>Radije bez loga?</b> Isključite <b>Station logos</b> u postavkama: aplikacija prestaje tražiti logotipe postaja i umjesto njih prikazuje sliku RadioAndroid. S uključenim Track covers omot pjesme i dalje se pojavljuje kad se pronađe.</p>
+  <p>Logotip nedostaje ili je mutan? Učitajte <a href="#logo">vlastiti logotip postaje</a>.</p>
+  <p><b>Slika presvijetla?</b> Settings (⚙) → <b>Cover Art Opacity</b> je zatamnjuje. Modern i Vintage svaki pamte svoju razinu.</p>
+  <p class="tip">Omote vidite na stranici Radio, u obavijesti, na Bluetooth uređajima i u Android Auto – prekidači Track covers i Station logos djeluju posvuda.</p>
+  <p class="tip">Za postaje RadioTunes najlakše je s RadioTunesa preuzeti popis omiljenih kao datoteku .pls i učitati ga s Load PLS – nazivi tada stižu već u ispravnom formatu. Ručno: „RadioTunes - ” i točan naziv kanala (npr. „RadioTunes - Smooth Jazz”).</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="logo">
+  <h2><span class="mi">image</span> Vlastiti logotip postaje</h2>
+  <p class="lead">Ovo je neobavezno: aplikacija sama traži logotipe postaja. Vlastiti dobro dođe kad logotip nedostaje ili je mutan.</p>
+  <p>Svaka postaja može imati vašu sliku. Od verzije: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14.</p>
+  <div class="shots two">
+    <figure><a href="../img/help_logo_1_icon.jpg"><img src="../img/help_logo_1_icon.jpg" width="884" height="680" alt="Na kartici Stations kliknite ikonu slike između zvjezdice i olovke" loading="lazy"/></a><figcaption><b class="step">Korak 1</b><br/><span class="n">1</span> Na kartici <b>Stations</b> kliknite ikonu slike <span class="mi">image</span> između zvjezdice <span class="mi">star</span> i olovke <span class="mi">edit</span></figcaption></figure>
+    <figure><a href="../img/help_logo_2_save.jpg"><img src="../img/help_logo_2_save.jpg" width="884" height="680" alt="Kliknite Load image i odaberite sliku. Dva pregleda pokazuju kako će izgledati u reproduktoru i na pločici. Kliknite Save logo" loading="lazy"/></a><figcaption><b class="step">Korak 2</b><br/><span class="n">2</span> Kliknite <b>Load image</b> i odaberite sliku. Dva pregleda pokazuju kako će izgledati u reproduktoru i na pločici.<br/><span class="n">3</span> Kliknite <b>Save logo</b></figcaption></figure>
+  </div>
+  <ul>
+    <li>Slika ispunjava cijelu pločicu, pa je najbolja kvadratna: širokoj se odrežu bokovi, a okomite fotografije se ne prihvaćaju. Mogu se koristiti datoteke JPG, PNG, WebP, BMP i GIF.</li>
+    <li>Logotip se vidi na popisu postaja, u reproduktoru i u mini reproduktoru. Ako u postavkama isključite <b>Station logos</b>, vlastiti logotipi nestaju i iz reproduktora; na popisu ostaju.</li>
+    <li><span class="ao">Android only</span> Vlastiti logotip vidi se i u obavijesti, u automobilu i na televizoru.</li>
+    <li><b>Default logo</b>, a zatim <b>Save logo</b> vraća logotip koji aplikacija sama pronalazi.</li>
+    <li>Aplikacija čuva vlastitu kopiju, pa izvornu sliku možete izbrisati. Ako izbrišete postaju, njezin se logotip vraća kad u roku od 30 dana učitate popis s tom postajom.</li>
+    <li>Za prijenos logotipa na drugi telefon ili računalo spremite popis kao <b>JSON</b> (<a href="#pls">Save PLS</a>). RadioAndroid i RadioA za Windows i Linux otvaraju datoteku s vašim logotipima i omiljenima. Format PLS ne prenosi logotipe.</li>
+  </ul>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="pozadina">
+  <h2>Reprodukcija u pozadini</h2>
+  <p>Radio nastavlja svirati u pozadini. Možete:</p>
+  <ul>
+    <li>tijekom slušanja prijeći u druge aplikacije,</li>
+    <li>isključiti zaslon i slušati dalje,</li>
+    <li>upravljati reprodukcijom s ploče obavijesti,</li>
+    <li>dodirnuti obavijest ili medijsku karticu u brzim postavkama da se vratite ravno na radio – otvara RadioAndroid čak i kad je aplikacija bila zatvorena, a na zaslonu je drugi reproduktor.</li>
+  </ul>
+  <h3>Zatvaranje prozora ne zaustavlja radio</h3>
+  <p>To je namjerno: izlazak sa zaslona ili gumb Natrag samo odlažu aplikaciju – glazba svira dalje, kao u glazbenom reproduktoru. Upravo to održava radio živim u džepu, u automobilu i s ugašenim zaslonom.</p>
+  <p>Kako završiti reprodukciju:</p>
+  <ul>
+    <li>U aplikaciji pritisnite <b>Stop</b> – crveni kvadrat. To je jedini gumb koji završava sesiju i pušta aplikaciju da se zatvori.</li>
+    <li>U automobilu: naredba Stop s autoradija ili Android Auta radi isto.</li>
+    <li>Sa zaključanog zaslona, iz obavijesti ili tipkom slušalica možete pauzirati: zvuk utihne, jedan pritisak ga vraća.</li>
+  </ul>
+  <p>Uklanjanje aplikacije s popisa nedavnih aplikacija ne završava reprodukciju – radio namjerno svira dalje. Koristite Stop.</p>
+  <h3>Ako radio sam utihne <span class="ao">Android only</span></h3>
+  <p>Neki telefoni, tableti i autoradiji imaju vlastitu uštedu baterije ili čistač memorije koji uspavljuje aplikacije u pozadini – radio tada može nakon nekog vremena s ugašenim zaslonom utihnuti, iako niste pritisnuli Stop.</p>
+  <ul>
+    <li>U postavkama telefona otvorite Aplikacije → RadioAndroid → Baterija i odaberite „Neograničeno” (naziv se razlikuje ovisno o proizvođaču).</li>
+    <li>Ako uređaj ima popis zaštićenih aplikacija ili automatskog pokretanja, dodajte RadioAndroid na njega.</li>
+    <li>Ako telefon dopušta, zaključajte karticu RadioAndroid na popisu nedavnih aplikacija (obično lokot ili dugi pritisak).</li>
+  </ul>
+  <p class="tip">Savjet: zasebnog gumba Izlaz nema. Na Androidu bi radio točno isto što i Stop.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Bluetooth uređaji <span class="ao">Android only</span></h2>
+  <p class="lead">Potpuna podrška za Bluetooth – slušalice, zvučnici, autoradiji te hi-fi linije i prijemnici s ugrađenim Bluetoothom.</p>
+  <ul>
+    <li>Zvuk na bilo koji Bluetooth uređaj.</li>
+    <li>Upravljački gumbi (Play / Next / Prev / Stop / glasnoća).</li>
+    <li>Naziv postaje i omot na zaslonu uređaja.</li>
+    <li>Radi i daljinski upravljač hi-fi linije ili prijemnika: gumbi reprodukcije i preskakanja pokreću, zaustavljaju i mijenjaju postaje.</li>
+    <li>Kad se uređaj odspoji, radio se pauzira umjesto da glasno nastavi svirati iz zvučnika telefona – za nastavak pritisnite Play.</li>
+  </ul>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto i način rada u automobilu <span class="ao">Android only</span></h2>
+  <p class="lead">Potpuna integracija s Android Autom – radio u automobilu, bez držanja telefona i bez ometanja.</p>
+  <p>Da bi Android Auto radio, u aplikaciji mora biti barem jedna postaja. Dodavanje, brisanje ili učitavanje postaje samo osvježava Android Auto, bez ponovnog pokretanja.</p>
+  <p class="lead">Na zaslonu automobila i na upravljaču možete:</p>
+  <ul>
+    <li>pregledavati cijeli popis postaja i dodirnuti bilo koju da zasvira,</li>
+    <li>koristiti Play / Pause / Stop i sljedeću / prethodnu postaju,</li>
+    <li>vidjeti naziv postaje i omot,</li>
+    <li>vidjeti pjesmu i izvođača kad ih stream javlja,</li>
+    <li>uz gumbe reprodukcije (Android 13 i noviji) koristiti dva gumba: klizači uključuju ili isključuju ekvilizator, kao On/Off na stranici ekvilizatora (sivo = isključeno). Isključeno daje čist zvuk koji aplikacija ne obrađuje – pravi izbor ako automobil ima vlastiti ekvilizator. Zvjezdica dodaje postaju koja svira u omiljene ili je uklanja; uklanjanje ne zaustavlja glazbu. Telefon se odmah usklađuje. Oba gumba pojavljuju se samo kad je Android Auto spojen,</li>
+    <li>tražiti glasom – dodirnite ikonu pretrage i izgovorite naziv ili njegov dio (vidi niže).</li>
+  </ul>
+  <p>Omiljene u automobilu – s uključenim filtrom <span class="mi">star</span> i automobil prikazuje i mijenja samo omiljene.</p>
+  <h3>Postavke ekvilizatora u automobilu</h3>
+  <p>Postaje zvuče različito, pa krivulja dobra za jednu možda ne odgovara sljedećoj. Android Auto uz postaje ima karticu <b>Presets EQU</b>: odaberite postavku spremljenu s Save EQ i primjenjuje se bez posezanja za telefonom. Glazba svira dalje, pa ih možete isprobavati jednu za drugom. Vidite samo postavke koje ste sami spremili – aplikacija nema vlastitih; bez spremljenih postavki kartica pokazuje jedan redak s tom informacijom.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="glas">
+  <h2>Traženje postaja glasom <span class="ao">Android only</span></h2>
+  <p class="lead">Dva načina da dođete do postaje bez tipkanja: polje pretrage u aplikaciji i asistent. U vožnji je pravi izbor polje pretrage.</p>
+  <h3>U automobilu – polje pretrage</h3>
+  <p>Otvorite RadioAndroid na zaslonu automobila i dodirnite ikonu pretrage. Tijekom vožnje autoradio ne dopušta tipkanje pa nudi mikrofon – to je način unosa, ne ograničenje.</p>
+  <p>Izgovorite samo naziv ili njegov dio. Bez naziva aplikacije, bez „pusti” – već ste u RadioAndroidu.</p>
+  <p class="say">„Caroline”   „Top Hits”   „Blue”</p>
+  <ul>
+    <li>Sve što odgovara vraća se kao pločice postaja, najbolje podudaranje prvo – dodirnite jednu i svira.</li>
+    <li>Nekoliko rezultata ovdje je normalno i pomaže; za sužavanje izgovorite više od naziva.</li>
+    <li>Prazna pretraga prikazuje cijeli popis postaja.</li>
+  </ul>
+  <h3>Asistent (Google Asistent / Gemini)</h3>
+  <p>Korisno kad aplikacija već svira, a ne želite uopće gledati zaslon. Ima jedan uvjet i jedan stalni oblik.</p>
+  <p>Glas neće umjesto vas pokrenuti RadioAndroid. Sami otvorite aplikaciju – na zaslonu automobila ili na telefonu – i tek tada zatražite postaju. Sa zatvorenom aplikacijom asistent odgovara sam, a zahtjev nikad ne stiže do vašeg popisa postaja.</p>
+  <p class="lead">Recite ovako:</p>
+  <p class="say">„Pusti Groove Salad u RadioAndroidu”</p>
+  <p>Ovdje je važan naziv aplikacije – on asistentu govori da zahtjev proslijedi RadioAndroidu umjesto da odgovori sam. To je suprotno od polja pretrage, gdje naziv aplikacije samo smeta.</p>
+  <p class="tip">Izbjegavajte riječ „postaja” – na mnogim zaslonima automobila asistent tada otvara Karte i traži benzinsku postaju. Govorite kao glazbenom reproduktoru: „pusti”, „uključi”, „pusti pjesmu”.</p>
+  <h3>Što oboje razumiju</h3>
+  <ul>
+    <li>Riječi punila se zanemaruju – „radio”, „pjesma”, „stvar”, „pusti” itd.</li>
+    <li>Naglasak i sitne pogreške se opraštaju – „groov salat” ipak pronalazi Groove Salad.</li>
+    <li>Dovoljan je dio naziva – obično jedna riječ od tri.</li>
+    <li>„Pusti glazbu” bez naziva nastavlja zadnju slušanu postaju.</li>
+    <li>Play, Pauza, Sljedeća i Prethodna rade sami za sebe i ne trebaju naziv aplikacije.</li>
+  </ul>
+  <h3>Po čemu se razlikuju</h3>
+  <p>Polje pretrage smije biti neodređeno: prikazuje sve odgovarajuće postaje i pušta vas da birate. Asistent ne – mora odabrati jednu i pokrenuti je, pa ako dvije vaše postaje odgovaraju jednako dobro, namjerno ne pokreće nijednu. Pogrešna postaja u vožnji gora je od nikakve. Izgovorite više od naziva ili koristite polje pretrage. U svakom slučaju naredba koja ničemu ne odgovara nikad ne prekida ono što svira.</p>
+  <p class="tip">Napomena: oba načina rade u automobilu (Android Auto) s otvorenim RadioAndroidom. Naredbe koje bi trebale pokrenuti aplikaciju – „otvori Groove Salad u RadioAndroidu” sa zatvorenom aplikacijom – ne rade ništa. Na telefonu Gemini u najboljem slučaju otvara RadioAndroid bez prosljeđivanja naziva postaje; tamo koristite ikonu pretrage na zaslonu Stations. Oba ograničenja su na strani Googlea i aplikacija ih ne može popraviti.</p>
+  <p class="tip">Savjet: nazovite postaje onako kako ih izgovarate. Naziv pun simbola teže je pogoditi glasom.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="tv">
+  <h2>Televizor preko Chromecasta <span class="ao">Android only</span></h2>
+  <p>Televizor radi kao zvučni izlaz, baš kao Bluetooth zvučnik. Na telefonu odaberite Chromecast kao izlaz zvuka – gumbom izlaza na kartici reproduktora na ploči obavijesti. Televizor tada svira radio i prikazuje logo postaje, naziv postaje, pjesmu i omot albuma.</p>
+  <p>Aplikaciju ne instalirate na televizor – reproduktor ostaje telefon, pa postaje mijenjate i radio zaustavljate na telefonu.</p>
+  <p class="tip">Savjet: držite telefon i Chromecast na istoj Wi-Fi mreži.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="veza">
+  <h2>Zaštita streama i ponovno povezivanje</h2>
+  <p class="lead">Prekide uzrokuje veza, ne aplikacija – i ne biste trebali svaki put pritiskati Play. Zato ni ne morate.</p>
+  <p>Stream može pasti iz razloga na koje nijedna aplikacija ne može utjecati: signal oslabi u vožnji, Wi-Fi se prebacuje, poslužitelj postaje zapne. Tada se RadioAndroid sam ponovno povezuje i reprodukcija se vraća gotovo odmah – bez poruke za zatvaranje i bez gumba za pritiskanje.</p>
+  <p class="lead">Dva slučaja koja je dobro znati:</p>
+  <ul>
+    <li><span class="ao">Android only</span> Kad je Wi-Fi spojen, ali ništa ne prenosi – hotspot iz čijeg ste dometa izašli – aplikacija prebacuje reprodukciju na mobilne podatke i prikazuje „Playing via mobile data”. To troši vaš podatkovni paket, a čim Wi-Fi opet radi, aplikacija se sama vraća na njega. Ako Wi-Fi potpuno nestane, poruka nestaje i reprodukcija jednostavno ostaje na mobilnim podacima.</li>
+    <li>Kratak prekid – prebacivanje Wi-Fija, trenutačni gubitak signala – obično se ne čuje: radio svira dalje iz onoga što je već preuzeo. Ako se veza ne vrati, reprodukcija se pauzira i čeka. Pokreće se sama čim ste opet na mreži, ako se to dogodi unutar 3 minute. Tijekom čekanja tipka Play pokazuje Stop: dodirnite je da prestanete čekati. Promijenite li u međuvremenu postaju, kad se mreža vrati svira nova.</li>
+  </ul>
+  <p>Beskonačni pokušaji samo bi praznili bateriju, pa aplikacija na kraju odustaje i kaže o kojem se slučaju radilo. Postaja i dalje nedostupna: „Lost connection to this station — pick another from the list, or press &lt; or &gt;.” Nema mreže 3 minute: „No internet connection — playback stopped.” – kad ste opet na mreži, pritisnite Play.</p>
+  <p class="lead">Što aplikacija radi prepoznajete po zvuku, bez gledanja zaslona – u slušalicama, u automobilu ili iz zvučnika telefona, na glasnoći radija:</p>
+  <ul>
+    <li>Mirna glazba s kratkom najavom „please wait, connecting”: aplikacija još pokušava vratiti postaju ili čeka mrežu. Prekid koji prođe za nekoliko sekundi je tih.</li>
+    <li>Radio: vratio se. Glazba prestaje čim postaja opet svira.</li>
+    <li>Glas koji govori „connection failed”: aplikacija je odustala i čeka Play.</li>
+  </ul>
+  <p>Glazba nikad ne svira tijekom telefonskog poziva i odmah utihne nakon Stop ili Pause ili iskopčavanja slušalica.</p>
+  <p class="tip">Savjet: ako jedna postaja stalno ne uspijeva dok druge sviraju dobro, problem je u poslužitelju te postaje, ne u vašoj vezi. Razliku najbrže vidite uključivanjem druge postaje.</p>
+  <p class="tip">Savjet: koristite VPN (na primjer Tailscale)? Na mobilnim podacima VPN može prestati pronalaziti adrese postaja, i tada sve odjednom ne uspijevaju iako mreža radi. Isključite VPN ili njegovu vlastitu DNS opciju i radio se odmah povezuje.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="pravno">
+  <h2>Pravne informacije</h2>
+  <p class="lead">RadioAndroid je reproduktor streamova internetskog radija. Ne pohranjuje, ne dijeli i ne emitira ponovno nikakav zvučni sadržaj.</p>
+  <p>Postaje dodajete sami upisom javne adrese streama. Time potvrđujete da imate pravo slušati ih i da poštujete uvjete svakog operatera. Prava na svaki stream pripadaju njegovom operateru ili davateljima licence.</p>
+  <p>Aplikacija sadrži samo ogledne postaje SomaFM i Radio France. Možete ih izbrisati u bilo kojem trenutku.</p>
+  <p>Aplikacija se pruža „kakva jest”. Ne odgovaramo za streamove trećih strana.</p>
+  <h3>Dragi korisniče</h3>
+  <p>RadioAndroid je alat. Kako ćete ga koristiti, ovisi samo o vama. Nije aplikacija koja ima sve gotovo bez vašeg doprinosa – traži malo truda, ali možete dodati svaku postaju koju smijete slušati. Aplikacija ne postavlja nikakva druga ograničenja osim toga emitira li postaja u tom trenutku. Činim što mogu da aplikacija radi pouzdano. Ugodno slušanje. Sretno.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="o-aplikaciji">
+  <h2>O aplikaciji</h2>
+  <p class="lead">RadioAndroid</p>
+  <p>Autor: Tomasz Masłowski (tmfgroup), 2026.</p>
+  <p><i>Posebna zahvala 12 testera koji su pomogli dovesti ovaj privatni projekt do javnog izdanja, osobito Ianu Davidsonu, Rudolfu K. i Nikosu Skiadasu.</i></p>
+  <p>Podrška: <a href="../../index.html">stranica projekta</a> – a vidi i „Podržite RadioAndroid” odmah niže. Instaliranu verziju pokazuje sama aplikacija u odjeljku About pomoći.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="podrska">
+  <h2>Podržite RadioAndroid</h2>
+  <p class="lead">Ovo je privatni projekt jedne osobe. Nema tvrtke, nema sponzora, nema oglasa.</p>
+  <p>RadioAndroid nastaje u mom slobodnom vremenu i mojim novcem – razvojni račun, testni uređaji, sati rada. Sve funkcije aplikacije dostupne su svima: svaka postaja, ekvilizator, popisi za reprodukciju, pozadine, Android Auto. Nema plaćene verzije i ništa nije zaključano.</p>
+  <p class="lead">Ako želite pomoći</p>
+  <ul>
+    <li>Dodirnite šalicu <span class="mi">local_cafe</span> na gornjoj traci. Na toj stranici su dvije poveznice za prilog; obje se otvaraju u običnom pregledniku.</li>
+  </ul>
+  <p class="tip">Prilog je potpuno dobrovoljan i ništa ne mijenja u aplikaciji. Ne otključava funkcije niti daje prednost – podupiratelji i svi ostali koriste potpuno isti RadioAndroid.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+
+<section id="tehnika">
+  <h2>Tehnika i kompatibilnost</h2>
+  <p>Aplikacija je napisana u C# s .NET MAUI, na .NET 10.</p>
+  <h3>Hibridni način – dva zvučna pogona <span class="ao">Android only</span></h3>
+  <p>Aplikacija svira s dva pogona i za svaku postaju sama bira pravi:</p>
+  <ul>
+    <li><b>VLC</b> – LibVLC (licenca LGPL). Svira većinu postaja.</li>
+    <li><b>EXO</b> – ExoPlayer / AndroidX Media3 (licenca Apache 2.0). Svira HLS postaje (.m3u8).</li>
+  </ul>
+  <p>Ekvilizator i vaše postavke rade u oba potpuno jednako – ništa ne morate namještati.</p>
+  <p>Podržava Android 8 i novije (API 26+), testirano do Androida 17.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – isti radio za računala s Windowsom, u Microsoft Storeu.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – isti radio za računala s Linuxom, kao paket .deb (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>Više o oba na <a href="../../index.html">stranici RadioAndroid</a>. Licence komponenti otvorenog koda: vidi <a href="#licence">Licence</a>.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+<section id="licence">
+  <h2>Licence</h2>
+  <p class="tip">Informativni prijevod. U slučaju dvojbe vrijedi engleski tekst u aplikaciji (pomoć → Licenses).</p>
+  <h3>RadioAndroid (ova aplikacija)</h3>
+  <p class="lead">Copyright © 2026 Tomasz Masłowski. Sva prava pridržana.</p>
+  <p>RadioAndroid se može besplatno preuzeti i koristiti u osobne, nekomercijalne svrhe. Aplikaciju ne smijete prodavati, iznajmljivati, distribuirati ni ponovno objavljivati, niti je dekompilirati, obrnuto inženjerirati ili mijenjati – osim u mjeri u kojoj to izričito dopuštaju licence priloženih komponenti otvorenog koda (osobito LGPL-2.1 dopušta obrnuti inženjering i izmjene potrebne za otklanjanje grešaka i zamjenu biblioteke LibVLC). Aplikacija se pruža „kakva jest”, bez ikakvog jamstva. Ova licenca odnosi se na samu aplikaciju; komponente otvorenog koda koje koristi zadržavaju vlastite licence navedene niže.</p>
+  <h3>Komponente otvorenog koda</h3>
+  <ul>
+    <li><b>LibVLC 3.7.0-beta i LibVLCSharp 3.10.2</b> — GNU Lesser General Public License v2.1 ili novija (LGPL-2.1-or-later). Copyright © VideoLAN. Službene, nepromijenjene inačice VideoLAN-a. Izvorni kod: <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a></li>
+    <li><b>AndroidX Media3 / ExoPlayer 1.11.1</b> — Apache License 2.0. Copyright © The Android Open Source Project. Izvorni kod: <a href="https://github.com/androidx/media">github.com/androidx/media</a></li>
+    <li><b>Material Icons</b> — Apache License 2.0. Copyright © Google LLC. Ikone na trakama i na popisu postaja. Izvor: <a href="https://github.com/google/material-design-icons">github.com/google/material-design-icons</a></li>
+    <li><b>.NET MAUI 10.0.130 i Microsoft.Extensions.*</b> — MIT License. Copyright © Microsoft Corporation i .NET Foundation. Izvorni kod: <a href="https://github.com/dotnet/maui">github.com/dotnet/maui</a></li>
+    <li><b>CommunityToolkit.Maui 16.0.0</b> — MIT License. Copyright © .NET Foundation and Contributors. Izvorni kod: <a href="https://github.com/CommunityToolkit/Maui">github.com/CommunityToolkit/Maui</a></li>
+    <li><b>Povezujuće biblioteke Xamarin.AndroidX.*</b> (uključujući Media3 i Media) — MIT License za povezivanja (Copyright © Microsoft), Apache License 2.0 za zapakirane biblioteke AndroidX (Copyright © The Android Open Source Project). Izvorni kod: <a href="https://github.com/dotnet/android-libraries">github.com/dotnet/android-libraries</a></li>
+    <li><b>Pismo Doto</b> — SIL Open Font License 1.1. Copyright © 2024 The Doto Project Authors. Točkasta slova stila Vintage; priloženo kao jedan stalni rez ograničen na latinicu. Izvor: <a href="https://github.com/oliverlalan/Doto">github.com/oliverlalan/Doto</a></li>
+  </ul>
+  <p class="tip">Sve biblioteke otvorenog koda koriste se nepromijenjene, u distribuiranom obliku, i povezuju se dinamički. Njihov izvorni kod nije mijenjan. Jedina iznimka je pismo Doto: priloženo kao skraćena kopija (jedan rez, samo latinica), što licenca dopušta.</p>
+  <h3>Zaštitni znakovi i navođenje izvora</h3>
+  <p class="tip">VLC, LibVLC i VideoLAN zaštitni su znakovi organizacije VideoLAN. ExoPlayer, Media3 i Android zaštitni su znakovi tvrtke Google LLC. RadioAndroid je neovisna aplikacija i nije povezan s VideoLAN-om ni Googleom, niti ga oni sponzoriraju ili odobravaju. Gore navedeni nazivi pogona informativno su navođenje izvora koje zahtijevaju licence LGPL-2.1 i Apache-2.0 tih biblioteka – kao obične tekstne poveznice na službene stranice projekata, gdje se mogu preuzeti softver i izvorni kod. Nisu oglas ni znak odobrenja i ne koriste se logotipi trećih strana.</p>
+  <a class="top" href="#sadrzaj">⤴ Sadržaj</a>
+</section>
+</main>
+
+<footer>
+  Hvala što koristite RadioAndroid · <a href="../../index.html">RadioAndroid</a> · Autor: Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>

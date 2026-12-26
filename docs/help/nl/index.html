@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Gebruikershandleiding (Nederlands)</title>
+<meta name="description" content="Gebruikershandleiding van RadioAndroid voor Android in het Nederlands: zenders toevoegen, equalizer, PLS-afspeellijsten, Android Auto, Bluetooth en opnieuw verbinden."/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=3"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Taal">
+    <a href="../es/index.html">ES</a><a href="../de/index.html">DE</a><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><a href="../pl/index.html">PL</a><span class="on">NL</span><a href="../tr/index.html">TR</a><a href="../cs/index.html">CS</a><a href="../hr/index.html">HR</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Gebruikershandleiding</h1>
+  <p>Alles wat de internetradio-app voor Android, Windows en Linux kan, stap voor stap.</p>
+  <div class="note">Vertaald uit het Engels. De app is in het Engels, daarom staan knoppen hier zoals je ze op het scherm ziet (bijvoorbeeld <b>Find Stations</b> of <b>Save Station</b>). Deze handleiding geldt voor Android, Windows en Linux. Wat het label <span class="ao">Android only</span> heeft, werkt alleen op Android. Op de computer staan de bestanden in <code>Documents/RadioA</code>, na het sluiten van het venster speelt de radio door in het systeemvak en de sneltoetsen staan in de hulp van de app (F1).</div>
+</header>
+
+<main>
+<div class="toc" id="inhoud">
+  <h2>Inhoud</h2>
+  <h3>ZENDERS</h3>
+  <a href="#welkom">• Welkom</a>
+  <a href="#toevoegen">• Zenders toevoegen</a>
+  <a href="#adres">• Streamadres: wat werkt</a>
+  <a href="#beheren">• Zenders beheren (editor)</a>
+  <a href="#lijst">• Knoppen van de zenderlijst</a>
+  <a href="#speler">• Bediening van de speler</a>
+  <a href="#slaaptimer">• Slaaptimer</a>
+  <h3>GELUID EN AFSPEELLIJSTEN</h3>
+  <a href="#equalizer">• 10-bands equalizer</a>
+  <a href="#pls">• PLS: opslaan, laden en delen</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>UITERLIJK</h3>
+  <a href="#uiterlijk">• Achtergronden, thema en spelerstijl</a>
+  <a href="#vu">• VU-meter</a>
+  <a href="#hoezen">• Hoezen (logo en album)</a>
+  <a href="#logo">• Je eigen zenderlogo</a>
+  <h3>WAAR DE RADIO SPEELT</h3>
+  <a href="#achtergrond">• Afspelen op de achtergrond</a>
+  <a href="#bluetooth">• Bluetooth <span class="ao">Android only</span></a>
+  <a href="#android-auto">• Android Auto en automodus <span class="ao">Android only</span></a>
+  <a href="#stem">• Zenders zoeken met je stem <span class="ao">Android only</span></a>
+  <a href="#tv">• Televisie (Chromecast) <span class="ao">Android only</span></a>
+  <h3>MEER</h3>
+  <a href="#verbinding">• Streambescherming en opnieuw verbinden</a>
+  <a href="#juridisch">• Juridische informatie</a>
+  <a href="#over">• Over de app</a>
+  <a href="#steunen">• RadioAndroid steunen</a>
+  <a href="#techniek">• Techniek en compatibiliteit</a>
+  <a href="#licenties">• Licenties</a>
+</div>
+
+<section id="welkom">
+  <h2>Welkom!</h2>
+  <p>Met RadioAndroid luister je naar internetradiozenders, stel je je eigen afspeellijsten samen en geniet je van goed geluid dankzij de 10-bands equalizer.</p>
+  <p class="lead">Bij de eerste start vraagt Android of de app meldingen mag sturen. De radio werkt bij elk antwoord: afspelen op de achtergrond, Android Auto en de spelerkaart in het meldingenpaneel hangen er niet van af.</p>
+  <p class="lead">Op Android 8–9 vraagt de app ook toegang tot de opslag – nodig om afspeellijsten en equalizerinstellingen op te slaan en te laden. Tik op <b>Allow</b> als het venster verschijnt.</p>
+  <p>De app start met een paar voorbeeldzenders (al gemarkeerd als favoriet <span class="mi">star</span>), zodat je hem meteen kunt uitproberen – ook in Android Auto: een paar kanalen van SomaFM (een reclamevrije, door luisteraars gesteunde omroep die apps van derden toestaat) en France Musique van de publieke omroep Radio France. Het zijn alleen voorbeelden – verwijder ze of vervang ze door je eigen zenders wanneer je wilt.</p>
+  <p class="tip">De voorbeeldzenders worden rechtmatig gebruikt: het zijn openbare streamadressen waarvan de exploitanten toegang via apps van derden toestaan. De app slaat geen geluid op en zendt niets door; hij maakt alleen verbinding met de streams van de zenders zelf. Voor zenders die je zelf toevoegt ben je zelf verantwoordelijk – zorg dat je het recht hebt ernaar te luisteren.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="toevoegen">
+  <h2>Zo voeg je zenders toe</h2>
+  <p>Er zijn twee manieren: <b>Find Stations</b> – zoeken in de app, het snelst – en <b>Find in Web</b>, de site fmstream.org, voor als de zender niet in de zoekresultaten staat.</p>
+  <h3>Het snelst: Find Stations</h3>
+  <p class="lead">Je hoeft geen zendernaam te kennen. Een land of een genre kiezen is genoeg.</p>
+  <ol>
+    <li>Tabblad <b>Stations</b> → oranje ➕. De zendereditor gaat open: typ daar niets, tik op <span class="mi">search</span> <b>Find Stations</b>.</li>
+    <li>Vul <b>één</b> veld in, wat jou het beste uitkomt. Het zoeken begint vanzelf:
+      <ul>
+        <li><b>Country</b>: tik op het veld en eronder opent de lijst met landen, die met de meeste zenders eerst. Tik op een land of typ eerst een paar letters, bijvoorbeeld „neth” voor Netherlands. Leeg betekent alle landen.</li>
+        <li><b>Genre</b>: werkt net zo: tik op het veld en kies uit de lijst (pop, rock, news…) of typ een paar letters, bijvoorbeeld „ja” voor jazz. Je kunt ook elk eigen woord typen.</li>
+        <li><b>Station name</b>: alleen als je een bepaalde zender zoekt. Een deel van de naam is genoeg.</li>
+      </ul>
+      <b>Je kunt de velden combineren</b>, bijvoorbeeld Netherlands + pop, France + dance of de naam Virgin + rock: hoe meer je invult, hoe korter de lijst. Te veel filters en geen resultaten? Maak een veld leeg.</li>
+    <li>Tik op ▶ vóór ＋: de zender speelt even, zodat je hem eerst hoort. Een zender die nu niet speelt, speelt ook na het toevoegen niet – je zou alleen de wachtmuziek en „Connection failed” horen. Als je het zoeken verlaat, komt terug wat er eerder speelde.</li>
+    <li>＋ vult naam en adres in – controleer de naam en tik op <b>Save Station</b>.</li>
+  </ol>
+  <div class="shots">
+    <figure><a href="../../img/add-1-plus.jpg"><img src="../../img/add-1-plus.jpg" alt="① Tik op Stations, ② tik op de oranje ➕" loading="lazy"/></a><figcaption><b class="step">Stap 1</b><br/><span class="n">1</span> Tik op <b>Stations</b>, <span class="n">2</span> tik op de oranje <span class="mi">add_circle</span></figcaption></figure>
+    <figure><a href="../../img/add-2-find.jpg"><img src="../../img/add-2-find.jpg" alt="① Tik op Find Stations. Typ niets op dit scherm" loading="lazy"/></a><figcaption><b class="step">Stap 2</b><br/><span class="n">1</span> Tik op <b>Find Stations</b>. Typ niets op dit scherm</figcaption></figure>
+    <figure><a href="../../img/add-3-country.jpg"><img src="../../img/add-3-country.jpg" alt="① Tik op Country, ② tik op je land in de lijst" loading="lazy"/></a><figcaption><b class="step">Stap 3</b><br/><span class="n">1</span> Tik op <b>Country</b>, <span class="n">2</span> tik op je land in de lijst</figcaption></figure>
+    <figure><a href="../../img/add-4-country-typed.jpg"><img src="../../img/add-4-country-typed.jpg" alt="Lange lijst? ① Typ een paar letters, ② tik op het land" loading="lazy"/></a><figcaption><b class="step">Stap 3</b><br/>Lange lijst? <span class="n">1</span> Typ een paar letters, <span class="n">2</span> tik op het land</figcaption></figure>
+    <figure><a href="../../img/add-5-genre.jpg"><img src="../../img/add-5-genre.jpg" alt="Of op muziek: ① tik op Genre, ② tik op een genre in de lijst" loading="lazy"/></a><figcaption><b class="step">Stap 3</b><br/>Of op muziek: <span class="n">1</span> tik op <b>Genre</b>, <span class="n">2</span> tik op een genre in de lijst</figcaption></figure>
+    <figure><a href="../../img/add-6-genre-typed.jpg"><img src="../../img/add-6-genre-typed.jpg" alt="① Typ een deel van het genre, ② tik erop" loading="lazy"/></a><figcaption><b class="step">Stap 3</b><br/><span class="n">1</span> Typ een deel van het genre, <span class="n">2</span> tik erop</figcaption></figure>
+    <figure><a href="../../img/add-7-listen.jpg"><img src="../../img/add-7-listen.jpg" alt="① ▶ eerst luisteren, ② ＋ deze zender kiezen" loading="lazy"/></a><figcaption><b class="step">Stap 4</b><br/><span class="n">1</span> ▶ eerst luisteren, <span class="n">2</span> ＋ deze zender kiezen</figcaption></figure>
+    <figure><a href="../../img/add-8-save.jpg"><img src="../../img/add-8-save.jpg" alt="① Tik op Save Station. Klaar, de zender staat in je lijst" loading="lazy"/></a><figcaption><b class="step">Stap 5</b><br/><span class="n">1</span> Tik op <b>Save Station</b>. Klaar, de zender staat in je lijst</figcaption></figure>
+  </div>
+  <p>Het zoeken onthoudt de laatste naam, het land en het genre. Open na het opslaan van een zender Find Stations opnieuw – dezelfde lijst staat klaar voor de volgende. Maak een veld leeg om dat filter te verwijderen.</p>
+  <p>De lijst toont 50 zenders tegelijk, de meest beluisterde eerst. Zijn er meer, dan gaan de knoppen onderaan de lijst verder (<b>Next 50</b>) of terug (<b>Prev 50</b>).</p>
+  <p class="tip">Het zoeken gebruikt Radio Browser (radio-browser.info), een gratis catalogus die door luisteraars wordt bijgehouden. Het is een onafhankelijk gemeenschapsproject: de app is er niet mee verbonden en is niet verantwoordelijk voor de vermeldingen, en de zenders en hun inhoud zijn van de omroepen. Wat je typt, gaat naar die catalogus. Als hij niet antwoordt, probeert het zoeken het zelf opnieuw. Sommige lokale zenders ontbreken er, en een zender of zijn adres kan verouderd zijn. Als een resultaat niet speelt, hoor je de wachtmuziek met de stem „Please wait, connecting” en daarna „Connection failed”: dat is geen fout van de app, die zender bestaat gewoon niet meer – kies een ander resultaat of zoek de zender op het web.</p>
+
+  <h3>Find in Web, stap voor stap</h3>
+  <ol>
+    <li>Open het tabblad <b>Stations</b>.</li>
+    <li><b>Tik op de oranje ➕</b> – de zendereditor opent.</li>
+    <li>Tik op <span class="mi">public</span> <b>Find in Web</b> om fmstream.org te openen.</li>
+    <li>Zoek je favoriete zender.</li>
+    <li><b>Controleer op de website of de stream werkt!</b></li>
+    <li>Kopieer het adres (URL) van de stream.</li>
+    <li>Ga terug naar de app – het gekopieerde adres verschijnt vanzelf in het veld <b>Stream URL</b> (Android kan even laten zien dat de app het klembord heeft gelezen).</li>
+    <li>Typ de naam van de zender.</li>
+    <li>Tik op <span class="mi">save</span> <b>Save Station</b> om de zender toe te voegen.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="fmstream.org: tik op de bitrate, controleer of het speelt, kopieer het adres" loading="lazy"/></figure>
+  <h3>Makkelijker: de DIRECT-link</h3>
+  <p>Kies een bitrate en tik op <b>↗DIRECT</b> onder de speler onderaan de pagina. De stream opent vanzelf in een nieuw browsertabblad, dus de adresbalk bevat het precieze streamadres, klaar om te kopiëren, en met ▶ in dat tabblad controleer je of hij speelt. Meestal sneller dan het adres onder de speler selecteren.</p>
+  <p class="tip">Tip: je kunt ook eigen streams gebruiken – de radio speelt elk werkend, openbaar toegankelijk adres.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="adres">
+  <h2>Streamadres: wat werkt</h2>
+  <p>Een zender heeft een werkend streamadres nodig (http://, https://, rtsp://, rtsps://, mms://, mmsh:// of mmst://). De app controleert het formaat vóór het opslaan. Als het adres fout of onbereikbaar is, stopt de app gewoon met afspelen – hij loopt niet vast.</p>
+  <p>Een link naar een afspeellijst (.pls of .m3u) wordt bij het opslaan vervangen door de stream waarnaar hij verwijst – de zender bewaart het streamadres, niet de afspeellijst.</p>
+  <ul>
+    <li>Het adres kan komen van elke website die de zender in de browser afspeelt.</li>
+    <li>Kies liever een stabiel, openbaar toegankelijk adres.</li>
+  </ul>
+  <p class="lead">Aanbevolen bitrate: in de auto / via Bluetooth 32–96 kbps; op wifi thuis 128–320 kbps. Beste verbinding: wifi, 5G of 4G.</p>
+  <p class="tip">Door de enorme verscheidenheid aan formaten is een volledige automatische controle niet mogelijk – een korte handmatige test is altijd de zekerste weg.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="beheren">
+  <h2>Zenders beheren</h2>
+  <p>Knoppen van de zendereditor (tabblad Stations → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b> – voegt een nieuwe zender toe of werkt een bestaande bij (met dezelfde naam).</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b> – verwijdert de gekozen zender.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b> – opent fmstream.org (zie „Zo voeg je zenders toe”).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b> – zenders zoeken op land, genre of naam, beluisteren, toevoegen (zie „Zo voeg je zenders toe”).</li>
+  </ul>
+  <p class="tip">Hele afspeellijsten opslaan, laden en delen doe je in het tabblad PLS (zie de sectie PLS).</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="lijst">
+  <h2>Knoppen van de zenderlijst</h2>
+  <p class="lead">De ronde knoppen bovenaan het tabblad Stations:</p>
+  <h3>➕ Zender toevoegen</h3>
+  <p>Het oranje rondje ➕ opent de zendereditor (zie „Zenders beheren”).</p>
+  <h3>⊞ / ☰ Weergave</h3>
+  <ul>
+    <li>⊞ <b>Lijst</b> – zenders als scrollende lijst met een bewerkknop <span class="mi">edit</span>.</li>
+    <li>☰ <b>Tegels</b> – zenders als raster van vierkante tegels: twee kolommen op een telefoon, meer op een tablet of breed scherm. Een nieuwe installatie start in de tegelweergave.</li>
+  </ul>
+  <h3>Volgorde wijzigen door te slepen</h3>
+  <p>Houd een zender vast en sleep hem naar een nieuwe plek. De volgorde wordt vanzelf opgeslagen.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Wat een tik doet</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Naar de radio</b> – een tik op een zender start het afspelen en schakelt naar het tabblad Radio.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Hier blijven</b> – een tik op een zender start het afspelen en je blijft in het tabblad Stations.</li>
+  </ul>
+  <p>Tik op de tegel van de spelende zender om hem te stoppen; tik nog eens om hem te laten spelen. In de auto is de tegel de grootste Play / Stop-knop op het scherm.</p>
+  <p class="lead">Minispeler – in de modus „Hier blijven” verschijnt onderaan de lijst een oranje balk: het zenderlogo, ▶/⏹ links en de zendernaam met een pijl ⌃ rechts – tik op een van beide om de volledige speler te openen.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Zenderlijst met de oranje minispeler" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Favorieten</h3>
+  <ul>
+    <li>Tik op de ster bij een zender om hem als favoriet te markeren. De ster wordt goud.</li>
+    <li>De knop <span class="mi">star</span> op de balk zet het favorietenfilter aan. Als het aan staat, werken de zenderlijst, Prev/Next, vegen, de wachtrij van Android Auto en de Bluetooth-knoppen alleen met favorieten.</li>
+  </ul>
+  <p class="tip">⚠ Met het favorietenfilter aan is slepen uitgeschakeld – een deel van de lijst verplaatsen zou de volgorde van de hele afspeellijst door elkaar halen.</p>
+  <p class="tip">Zet je het filter aan zonder favorieten, dan toont de app vanzelf de volledige lijst – er raakt geen zender kwijt.</p>
+  <p class="tip">Weergave, tikgedrag en favorieten worden vanzelf opgeslagen en komen bij de volgende start terug.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="speler">
+  <h2>Bediening van de speler</h2>
+  <ul>
+    <li>▶ <b>Play</b> start het afspelen, ■ <b>Stop</b> stopt het.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> wisselen van zender – naar links / rechts vegen over de zenderkaart of de hoes doet hetzelfde.</li>
+    <li>Dubbeltikken op de hoes of de zenderkaart start of stopt – het hele beeld is een knop, dus in een rijdende auto hoef je niet op de kleine ▶ te mikken. De knop ▶ / ■ pulseert ter bevestiging. Er zijn bewust twee snelle tikken nodig: één aanraking of een gat in de weg doet niets.</li>
+    <li>De regel onder de zendernaam toont Artiest - Titel, en als het album gevonden is ook het album. Een te lange regel schuift langzaam opzij. Een titel die de zender twee keer achter elkaar stuurt, verschijnt één keer. Als de radio stilstaat, staat er <i>♪ RadioAndroid welcome</i>.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Gebaren van de speler: vegen en dubbeltikken" loading="lazy"/></figure>
+  <ul>
+    <li>De schuifregelaar onder Play / Stop is het mediavolume van de telefoon – hetzelfde dat de knoppen aan de zijkant regelen. Druk je op een knop, dan beweegt de regelaar mee; schuif je de regelaar, dan volgt de telefoon. Hij verandert ook het volume van elke andere media-app.</li>
+    <li><span class="mi">volume_up</span> aan het linkeruiteinde van de regelaar dempt het geluid zonder de radio te stoppen: de zender speelt stil door, dus het geluid komt meteen terug, zonder opnieuw te verbinden. Het pictogram wordt oranje en toont <span class="mi">volume_off</span>. Tik er nog eens op, schuif de regelaar of zet het volume hoger om het dempen op te heffen. Op sommige telefoons toont de eerste druk op „harder” alleen het volumepaneel – druk nog een keer.</li>
+    <li>Een gouden <span class="mi">star</span> verschijnt naast de naam als de spelende zender een favoriet is.</li>
+    <li>De volumeregelaar en Prev / Next staan alleen op dit scherm. In het tabblad Stations is Play / Stop de tegel van de spelende zender of de minispeler.</li>
+  </ul>
+  <h3>Pictogrammen in de bovenste balk (pagina Radio)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span> – markeert de huidige zender als favoriet; meteen opgeslagen.</li>
+    <li><span class="mi">tune</span> – opent de 10-bands equalizer.</li>
+    <li><span class="mi">settings</span> – opent de instellingen: <b>Sound</b> (of meldingen van andere apps de radio zachter zetten, <b>Play on start</b>) en <b>Appearance</b> (VU-meter, thema, spelerstijl, dekking van de hoes, hoezen van nummers, achtergronden).</li>
+    <li><span class="mi">menu_book</span> – opent de handleiding.</li>
+    <li><span class="mi">bedtime</span> – slaaptimer, links van <span class="mi">star</span>. Tik op de maan om hem in te stellen.</li>
+    <li>Het label aan de linkerrand (mp3, AAC, m3u8…) is het formaat van wat er speelt. Tik erop voor de rest – zie hieronder.</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, standaard uit): de app openen via het pictogram speelt de laatste zender. Zonder netwerk wacht hij tot 30 s. Hij start niet als de radio al speelt, bijvoorbeeld vanuit Android Auto.</p>
+  <h3>Wat de stream over zichzelf vertelt</h3>
+  <p>Het label toont het formaat van de spelende stream, bijvoorbeeld mp3, AAC of m3u8. Tik erop en het klapt alles uit wat de stream opgeeft: de zender en zijn adres, bitrate, samplefrequentie, aantal kanalen en het genre als de server het meldt. Tik nog eens om in te klappen.</p>
+  <p>Regels die je niet ziet, heeft de stream niet opgegeven. Niets dwingt een zender een bitrate te melden en veel doen het niet – in plaats van nul of „onbekend” laat het paneel die regel weg. Geen bitrate betekent een zwijgzame zender, geen fout van de app. Als een waarde gemeten is in plaats van gelezen, staat er ~ voor.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="slaaptimer">
+  <h2>Slaaptimer</h2>
+  <p class="lead">Laat de radio vanzelf uitgaan. De maan in de bovenste balk is de knop, en als de timer loopt, het aftellen.</p>
+  <p>Tik op de maan <span class="mi">bedtime</span> links van <span class="mi">star</span> en kies een van de twee:</p>
+  <ul>
+    <li><b>Stop playback after</b> – 15, 30 of 45 minuten, 1 u, 1,5 u of 2 u. Het paneel blijft open, zodat je nog kunt bijstellen.</li>
+    <li>…of <b>Stop at a set time</b> – opent twee draaiknoppen, uren en minuten. Ze volgen de klokinstelling van de telefoon: 00–23 in 24-uursmodus, anders 1–12 met AM/PM. Stel in, tik op OK en de timer start meteen; Cancel laat alles ongewijzigd. Een tijd die vandaag al voorbij is, geldt voor morgen – net als bij een wekker. Deze optie sluit het paneel.</li>
+  </ul>
+  <p>Als er iets is ingesteld, verschijnt <b>+5 min</b>. Het telt op bij wat er al is: 15 min en één tik geven 20 – elke som, niet alleen de zes vaste waarden. Een tik op een andere waarde vervangt de timer in plaats van op te tellen. Sluit het paneel met ✕ of door ernaast te tikken.</p>
+  <h3>Tijdens het aftellen</h3>
+  <p>De maan wordt een oranje label met het aftellen, en de afspeelmelding toont hoeveel tijd er over is – te zien zonder de app te openen. Open het paneel opnieuw voor +5 min of <b>Cancel timer</b> – annuleren verwijdert alleen de timer, de muziek speelt door.</p>
+  <p>Als de tijd om is, stopt het afspelen en verdwijnt de melding. Niets meer: de app blijft open, de zender blijft gekozen, dus één tik op Play zet hem weer aan.</p>
+  <p class="tip">Tip: zelf het afspelen stoppen wist de timer ook – vanuit de app, de melding, de auto of met de knop van de koptelefoon. Dat is bewust: anders zou een later gestarte zender afbreken op een allang vergeten tijd. Een onderbreking waar je niet om vroeg, wordt anders behandeld – een telefoongesprek of het loskoppelen van de koptelefoon pauzeert de muziek, maar de timer telt door. De timer overleeft ook geen herstart van de app.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="equalizer">
+  <h2>10-bands equalizer</h2>
+  <p>De ingebouwde equalizer werkt in realtime en verbetert het geluid duidelijk, ook bij streams met lage bitrate. Je opent hem met de knop <span class="mi">tune</span> in het tabblad Radio of Stations.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b> – slaat de huidige instelling op als .json-bestand in <code>Downloads/RadioAndroid/EQ/</code>.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b> – laadt elk .json-bestand met een instelling via de bestandskiezer.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b> – herstelt de startcurve van de app. Die is niet vlak: om een zender precies zo te horen als hij uitzendt, zet je de equalizer uit.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b> – schuift de hele curve 2 dB zachter of harder en behoudt de vorm.</li>
+    <li><span class="mi">link</span> <b>Link</b> – beweegt naburige banden mee met de band die je versleept.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b> – de ronde knop rechts zet de hele equalizer uit en aan. Je instellingen blijven bewaard als hij uit staat.</li>
+  </ul>
+  <p>Om een instelling te delen, gebruik je <span class="mi">share</span> <b>Share PLS</b> in het tabblad PLS en open je in de kiezer de map EQ. De ontvanger slaat het bestand op in dezelfde map en laadt het met Load EQ.</p>
+  <h3>Niveau van de hele curve (▼ ▲)</h3>
+  <p>Elke tik schuift alle banden tegelijk 2 dB op, dus de vorm van de curve blijft precies gelijk. Handig als een instelling goed klinkt, maar zelfs met de volumeknoppen te hard of te zacht is. De stap stopt zodra de eerste band het einde van het bereik bereikt, en de knop wordt grijs. Er wordt niets afgevlakt – tik op de tegenovergestelde pijl en de curve komt terug.</p>
+  <p class="tip">Tip: als een zender vervormt in luide passages, zet de curve een paar stappen lager.</p>
+  <h3>Gekoppelde banden (<span class="mi">link</span>)</h3>
+  <p>Met Link aan trekt het verslepen van een schuifregelaar de naburige mee in dezelfde richting – hoe dichterbij de band, hoe sterker. Zo ontstaat een vloeiende curve (meer bas, helderder hoog) in plaats van een smalle inkeping. Met Link uit beweegt elke band apart – voor kleine correcties van één frequentie. De knop verandert alleen de manier van slepen; hij verschuift zelf niets, en Load en Reset geven altijd de precieze instelling.</p>
+  <p class="tip">Tip: zet Link aan om snel een klank te vinden, zet hem dan uit en werk losse banden bij.</p>
+  <h3>Equalizerinstellingen in de auto (Android Auto) <span class="ao">Android only</span></h3>
+  <p>Android Auto heeft naast de zenders een tabblad <b>Presets EQU</b>. Het toont de instellingen die met Save EQ zijn opgeslagen – meer niet. Tik op een ervan en die wordt toegepast op wat je hoort; de muziek stopt niet, dus je kunt ze een voor een proberen. Een instelling kiezen zet ook de equalizer aan. Omdat de equalizer een paar decibel onder het onbewerkte signaal werkt, klinkt de overgang van EQ Off naar een instelling ook iets zachter – zet het volume één stap hoger of til de curve op met ▲.</p>
+  <p>Wat je hier verandert, zie je in de auto, en wat je in de auto kiest, zie je op deze schuifregelaars – het is één instelling, geen twee.</p>
+  <p>Het tabblad toont de instellingen die door deze installatie van de app zijn opgeslagen. Een update verandert niets. Een instelling die iemand je stuurde, of een die een vorige installatie in de map achterliet (een nieuwe installatie, geen update), verschijnt er niet: Android laat een app geen bestanden in een gedeelde map lezen die hij niet zelf heeft opgeslagen. Ze zijn niet weg: open het bestand met Load EQ en sla het opnieuw op met Save EQ – vanaf dan verschijnt het in de auto.</p>
+  <p class="tip">Tip: sla een aparte instelling op voor elke lastige bron (een zwakke AAC-stream of de speakers in de auto) en wissel ze in het tabblad.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="pls">
+  <h2>Tabblad PLS: afspeellijsten opslaan, laden en delen</h2>
+  <p>Sla je zenderlijst op als afspeellijst, laad hem terug, stuur de bestanden naar anderen of wis de lijst en begin opnieuw.</p>
+  <p class="lead">Waar de bestanden staan:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code> – afspeellijsten (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code> – equalizerinstellingen (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code> – achtergronden (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: om afspeellijsten en instellingen in Downloads/RadioAndroid/ op te slaan is toestemming voor de opslag nodig. Tik op Allow als het systeemvenster verschijnt; zonder die toestemming werken opslaan en laden niet.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Slaat de huidige zenderlijst op in <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li>Bestaat er al een bestand met die naam, dan krijgt de naam een nummer erbij.</li>
+    <li>Na de naam kies je één formaat en wordt er één bestand opgeslagen:
+      <ul>
+        <li><b>JSON</b> – alleen voor RadioAndroid en RadioA (Android, Windows, Linux). Neemt ook favorieten en eigen logo's mee, tussen alle drie de systemen en in elke richting. Gebruik het als back-up of om de lijst naar een andere telefoon of computer over te zetten. Daarvoor zijn de nieuwste versies nodig: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14 of nieuwer; oudere laden de logo's niet.</li>
+        <li><b>PLS</b> – voor andere apps en spelers. Zonder extra's: alleen namen en adressen van de zenders.</li>
+      </ul>
+    </li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Opent de bestandskiezer van het systeem – kies een .json- of .pls-bestand.</li>
+    <li>Na het importeren schakelt de app vanzelf naar het tabblad Stations.</li>
+    <li>Dubbele items (hetzelfde adres of dezelfde naam) worden automatisch verwijderd.</li>
+    <li>Ontbreekt er in het bestand een favoriet of een zender met je eigen logo, dan vraagt de app het eerst. Favorieten en logo's komen uit een JSON-bestand; bij een PLS-bestand houden de zenders die je al hebt die van henzelf.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Opent de kiezer in <code>Downloads/RadioAndroid/PLS/</code> – kies een of meer bestanden en verstuur ze met elke app (Gmail, WhatsApp, Drive…).</li>
+    <li>Dezelfde kiezer voor elk bestandstype – ga naar de map EQ om een equalizerinstelling te sturen, of naar Skins om een achtergrond te sturen. De ontvanger slaat het bestand op in de juiste map en laadt het in de app.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b> – verwijdert ALLE zenders uit de lijst (voorzichtig!).</p>
+  <h3>Ondersteunde importformaten</h3>
+  <ul>
+    <li><b>JSON</b> – alleen het formaat van RadioAndroid, geëxporteerd door deze app op Android, Windows of Linux.</li>
+    <li><b>PLS</b> – standaardformaat. Alle http://- en https://-adressen worden geïmporteerd. Lokale bestanden en paden in het lokale netwerk worden overgeslagen.</li>
+  </ul>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: een nieuwe afspeellijst uit opgeslagen lijsten</h2>
+  <p>Je vindt hem in het tabblad PLS. Hij stelt een nieuwe afspeellijst samen uit zenders in al opgeslagen afspeellijsten – hij maakt geen zenders vanaf nul.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Opent de kiezer (begint in <code>Downloads/RadioAndroid/PLS/</code>). Kies een of meer afspeellijsten .json of .pls.</li>
+    <li>Alle streams worden samengevoegd in één lijst. Items met een dubbele naam worden automatisch verwijderd.</li>
+  </ul>
+  <h3>☑ Streams kiezen</h3>
+  <ul>
+    <li>Vink het vakje aan bij elke stream die in de nieuwe afspeellijst moet komen.</li>
+    <li><b>Select all</b> vinkt alles tegelijk aan of uit. De teller boven de lijst toont hoeveel er zijn aangevinkt.</li>
+  </ul>
+  <h3>↕ Volgorde wijzigen</h3>
+  <ul>
+    <li>Houd een stream vast en sleep hem aan de greep ≡ rechts.</li>
+    <li>De lijst sorteert nooit vanzelf – jij bepaalt de volgorde, en de nieuwe afspeellijst wordt precies zo opgeslagen.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Vraagt om een bestandsnaam en formaat (PLS of JSON) en slaat de nieuwe afspeellijst op in <code>Downloads/RadioAndroid/PLS/</code>, in jouw volgorde. JSON bewaart favorieten en je eigen logo's.</li>
+    <li><b>De nieuwe afspeellijst wordt alleen opgeslagen, NIET in de app geladen.</b> Gebruik tabblad PLS → Load PLS om hem te importeren.</li>
+  </ul>
+  <p class="tip">💡 Recept: afspeellijsten van vrienden gekregen via Gmail, WhatsApp of Drive? Sla de .json- / .pls-bestanden op de telefoon op, tik op Load en kies ze allemaal tegelijk, vink de zenders aan die je bevallen, zet ze in volgorde en tik op Create – je eigen, samengevoegde afspeellijst is klaar.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="uiterlijk">
+  <h2><span class="mi">palette</span> Uiterlijk</h2>
+  <p>Het uiterlijk verander je op een paar onafhankelijke manieren – combineer ze zoals je wilt.</p>
+  <h3>App-thema: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Bepaalt de kleur van de tabbladen en de bovenste balk, los van het systeemthema:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b> – witte balken, donkere tekst.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b> – zwarte balken, oranje tekst.</li>
+    <li><span class="mi">palette</span> <b>Auto</b> – de balken nemen de gemiddelde kleur van de huidige achtergrond aan, en alles erop wordt wit of zwart, afhankelijk van wat beter leesbaar is.</li>
+  </ul>
+  <h3>Spelerstijl: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b> – de hoes vult het scherm; de kaarten nemen de kleur van de balken aan, en elke toets behalve de oranje hoofdactie is leigrijs, afgestemd op de achtergrond.</li>
+    <li><b>Vintage</b> – een hifi-set: de hoes in een vierkant venster, de zendernaam in dot-matrix, naaldmeters en metalen toetsen; de rest van de app volgt dezelfde stijl.</li>
+  </ul>
+  <p class="lead">Toetsen naast de hoes (Vintage):</p>
+  <ul>
+    <li><b>EQ</b> – equalizer aan/uit, het lampje toont de stand.</li>
+    <li><b>EDIT</b> – opent de equalizerpagina.</li>
+    <li><b>SILVER / BLACK</b> – afwerking; Modern brengt je achtergrond en thema terug.</li>
+    <li><span class="ao">Android only</span> <b>DUCK</b> – lampje aan: de radio wordt zachter bij navigatieaanwijzingen en meldingen; lampje uit: hij speelt op vol niveau. Een telefoongesprek pauzeert altijd, en daarna gaat het verder. Ook in Settings → Sound.</li>
+  </ul>
+  <p>De lampjes boven de naam tonen wat de zender meldt: formaat, bitrate, STEREO, DIGITAL EQ en een ster voor een favoriet. Een donker lampje betekent alleen dat de zender het niet heeft gemeld. Veeg opzij over de meter om de naalden te wisselen voor kolommen van oplichtende punten en terug. Allebei zijn ze uiterlijk – ze meten het geluid niet. In de zenderlijst licht de spelende zender turquoise op.</p>
+  <p class="tip">Op een klein scherm wordt het hoesvenster kleiner of verdwijnt het. De app start in de stijl Modern.</p>
+  <h3>Achtergrond (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 kant-en-klare achtergronden en één volledig eigen. Tik op een kleurstaal om meteen te wisselen: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b> – ontwerp je eigen achtergrond met RGB-schuifregelaars. Na een tik op het staal verschijnen drie sets regelaars:</p>
+  <ul>
+    <li><b>Start colour</b> – de linkerbovenhoek van het verloop.</li>
+    <li><b>End colour</b> – de rechteronderhoek van het verloop.</li>
+    <li><b>Dots colour</b> – kleur en dekking van het puntjespatroon.</li>
+  </ul>
+  <p class="tip">Elke beweging werkt meteen – zonder knop Toepassen – en wordt vanzelf opgeslagen. Op de voorbeeldbalk onder de regelaars kun je tikken om hem te vergroten.</p>
+  <h3><span class="mi">save</span> Achtergrondsets: opslaan, laden, delen</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b> – geef je kleurcombinatie een naam; ze wordt opgeslagen in de map Skins.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b> – opent de kiezer in de map Skins; kies een bestand om het meteen toe te passen.</li>
+  </ul>
+  <p>Vink vóór het opslaan <b>„Also save VU meter, cover art &amp; theme”</b> aan om de modus en kleur van de VU-meter, de dekking van de hoes, de schakelaar Track covers en het thema Dark/Light mee te nemen. Een set laden herstelt dan alles. Zonder vinkje verandert een set alleen de achtergrondkleuren.</p>
+  <p class="tip">⚠️ Een verkeerd bestand laden (een equalizerinstelling, een afspeellijst of andere JSON) is veilig – de app controleert het en toont een fout zonder iets te veranderen.</p>
+  <p class="lead">7 achtergronden × 5 VU-modi × 9 VU-kleuren = 315 combinaties, plus zoveel eigen verlopen als je wilt. Alles wordt vanzelf opgeslagen.</p>
+  <p class="tip">💡 Tip: bij donkere achtergronden (Black, Purple, Ocean) geeft de VU-kleur White het beste contrast; de achtergrond Brown past goed bij het schema Rainbow.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> VU-meter</h2>
+  <h3>Weergavemodus (veeg de meter naar links / rechts)</h3>
+  <ul>
+    <li>▬▬ Horizontale balken – vijf banden.</li>
+    <li>▮▮ Verticale balken – kolommen zoals in een spectrumanalyzer.</li>
+    <li>〜 Oscilloscoop – vloeiende curven.</li>
+    <li>░░ Ledbalk – niveaumeter in dot-matrix.</li>
+    <li>▀▀ Ledbanner – een balk die over de hele breedte schuift.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="Stijlen van de VU-meter in de speler Modern" loading="lazy"/></figure>
+  <p>Deze 5 stijlen horen bij de speler Modern. Vintage heeft achter glas zijn eigen twee meters – uitslaande naalden of tien kolommen van oplichtende punten – en vegen over de meter wisselt ertussen. Elke stijl onthoudt zijn keuze.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="VU-meter van de speler Vintage" loading="lazy"/></figure>
+  <p class="tip">In Vintage verandert een tik op de meter niets – de kleur is de eigen gloed van het display.</p>
+  <p class="tip">De meter is een animatie die het afspelen begeleidt – hij laat zien dat de zender speelt, hij meet het geluid niet.</p>
+  <p>Je kunt de VU-meter in de instellingen helemaal verbergen (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). Het is het enige op het scherm dat voortdurend beweegt als de zender speelt. Uitgeschakeld gebruikt de app ongeveer een derde minder processortijd, in beide stijlen – handig op een oudere of zwakkere telefoon of op een lange rit op de accu. Het geluid verandert niet.</p>
+  <h3>Kleuren van de meter (tik op de meter om te wisselen)</h3>
+  <p>9 paletten: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="hoezen">
+  <h2>🖼 Hoezen: zenderlogo en albumhoes</h2>
+  <p>RadioAndroid zoekt en toont hoezen zelf – zonder enige instelling.</p>
+  <ul>
+    <li><b>Zenderlogo</b> – als een zender start, zoekt de app het logo op het web (Radio Browser en de catalogus van RadioTunes) en toont het logo dat bij de zendernaam past. De naam hoeft niet exact te zijn, maar moet herkenbaar zijn.</li>
+    <li><b>Albumhoes</b> – als de stream „Artiest - Titel” meldt, zoekt de app de hoes van het nummer in de catalogi van iTunes en Deezer en wisselt die bij elk nieuw nummer. Werkt met elke zender die deze gegevens stuurt. De hoes komt van het album waarop het nummer het eerst verscheen – eerst het originele album, verzamelalbums en heruitgaven als laatste.</li>
+  </ul>
+  <p><b>Hoezen die niet bij de muziek passen</b> – de hoes wordt gezocht op artiest en titel, dus een zender die de naam van een programma of reclame in de titel zet, kan een plaatje zonder verband krijgen. Zet <b>Track covers</b> uit in de instellingen (⚙): dan blijft het zenderlogo op het scherm, en zonder logo het radioplaatje.</p>
+  <p><b>Liever zonder logo?</b> Zet <b>Station logos</b> uit in de instellingen: de app zoekt dan geen zenderlogo's meer en toont in plaats daarvan het plaatje van RadioAndroid. Met Track covers aan verschijnt de hoes van het nummer nog steeds als die gevonden wordt.</p>
+  <p>Ontbreekt er een logo of is het onscherp? Laad <a href="#logo">je eigen zenderlogo</a>.</p>
+  <p><b>Beeld te fel?</b> Settings (⚙) → <b>Cover Art Opacity</b> dimt het. Modern en Vintage onthouden elk hun eigen niveau.</p>
+  <p class="tip">Hoezen zie je op de pagina Radio, in de melding, op Bluetooth-apparaten en in Android Auto – de schakelaars Track covers en Station logos werken overal.</p>
+  <p class="tip">Voor zenders van RadioTunes is het het makkelijkst om bij RadioTunes je favorietenlijst als .pls-bestand te downloaden en die met Load PLS te laden – de namen komen dan al in het goede formaat. Handmatig: „RadioTunes - ” en de precieze kanaalnaam (bijv. „RadioTunes - Smooth Jazz”).</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="logo">
+  <h2><span class="mi">image</span> Je eigen zenderlogo</h2>
+  <p class="lead">Dit is optioneel: de app zoekt zelf naar zenderlogo's. Een eigen logo is handig als het logo ontbreekt of onscherp is.</p>
+  <p>Elke zender kan je eigen afbeelding krijgen. Vanaf versie: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14.</p>
+  <div class="shots two">
+    <figure><a href="../img/help_logo_1_icon.jpg"><img src="../img/help_logo_1_icon.jpg" width="884" height="680" alt="Klik op het tabblad Stations op het afbeeldingspictogram tussen de ster en het potlood" loading="lazy"/></a><figcaption><b class="step">Stap 1</b><br/><span class="n">1</span> Klik op het tabblad <b>Stations</b> op het afbeeldingspictogram <span class="mi">image</span> tussen de ster <span class="mi">star</span> en het potlood <span class="mi">edit</span></figcaption></figure>
+    <figure><a href="../img/help_logo_2_save.jpg"><img src="../img/help_logo_2_save.jpg" width="884" height="680" alt="Klik op Load image en kies een afbeelding. Twee voorbeelden laten zien hoe die eruitziet in de speler en op de tegel. Klik op Save logo" loading="lazy"/></a><figcaption><b class="step">Stap 2</b><br/><span class="n">2</span> Klik op <b>Load image</b> en kies een afbeelding. Twee voorbeelden laten zien hoe die eruitziet in de speler en op de tegel.<br/><span class="n">3</span> Klik op <b>Save logo</b></figcaption></figure>
+  </div>
+  <ul>
+    <li>De afbeelding vult de hele tegel, dus een vierkante werkt het best: van een brede vallen de zijkanten weg, en staande foto's worden niet geaccepteerd. JPG, PNG, WebP, BMP en GIF zijn mogelijk.</li>
+    <li>Het logo verschijnt in de zenderlijst, in de speler en in de minispeler. Staat <b>Station logos</b> uit in de instellingen, dan verdwijnen ook je eigen logo's uit de speler; in de lijst blijven ze staan.</li>
+    <li><span class="ao">Android only</span> Je eigen logo is ook te zien in de melding, in de auto en op de tv.</li>
+    <li><b>Default logo</b> en daarna <b>Save logo</b> zet het logo terug dat de app zelf vindt.</li>
+    <li>De app bewaart een eigen kopie, dus de originele afbeelding mag je verwijderen. Verwijder je een zender, dan komt het logo terug als je binnen 30 dagen een lijst met die zender laadt.</li>
+    <li>Je logo's meenemen naar een andere telefoon of computer: sla de lijst op als <b>JSON</b> (<a href="#pls">Save PLS</a>). RadioAndroid en RadioA voor Windows en Linux openen het bestand met je logo's en favorieten. Het PLS-formaat neemt geen logo's mee.</li>
+  </ul>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="achtergrond">
+  <h2>Afspelen op de achtergrond</h2>
+  <p>De radio speelt door op de achtergrond. Je kunt:</p>
+  <ul>
+    <li>tijdens het luisteren naar andere apps gaan,</li>
+    <li>het scherm uitzetten en blijven luisteren,</li>
+    <li>het afspelen bedienen vanuit het meldingenpaneel,</li>
+    <li>op de melding of de mediakaart in de snelle instellingen tikken om direct terug te gaan naar de radio – dat opent RadioAndroid zelfs als de app gesloten was en er een andere speler op het scherm staat.</li>
+  </ul>
+  <h3>Het venster sluiten stopt de radio niet</h3>
+  <p>Dat is bewust: het scherm verlaten of de knop Terug zet de app alleen weg – de muziek speelt door, zoals in een muziekspeler. Juist dat houdt de radio in leven in je zak, in de auto en met het scherm uit.</p>
+  <p>Zo stop je het afspelen:</p>
+  <ul>
+    <li>Druk in de app op <b>Stop</b> – het rode vierkant. Dat is de enige knop die de sessie beëindigt en de app laat afsluiten.</li>
+    <li>In de auto: het commando Stop van de autoradio of van Android Auto doet hetzelfde.</li>
+    <li>Vanaf het vergrendelscherm, de melding of met de knop van de koptelefoon kun je pauzeren: het geluid stopt, één druk brengt het terug.</li>
+  </ul>
+  <p>De app uit de lijst met recente apps vegen stopt het afspelen niet – de radio speelt bewust door. Gebruik Stop.</p>
+  <h3>Als de radio vanzelf stil wordt <span class="ao">Android only</span></h3>
+  <p>Sommige telefoons, tablets en autoradio's hebben een eigen accubesparing of geheugenopruimer die apps op de achtergrond in slaap brengt – de radio kan dan na een tijdje stil worden met het scherm uit, ook al heb je niet op Stop gedrukt.</p>
+  <ul>
+    <li>Open in de instellingen van de telefoon Apps → RadioAndroid → Batterij en kies „Onbeperkt” (de naam verschilt per fabrikant).</li>
+    <li>Heeft het apparaat een lijst met beschermde apps of autostart-apps, voeg RadioAndroid daaraan toe.</li>
+    <li>Vergrendel de kaart van RadioAndroid in de lijst met recente apps als de telefoon dat toestaat (meestal een slotje of lang ingedrukt houden).</li>
+  </ul>
+  <p class="tip">Tip: er is geen aparte knop Afsluiten. Op Android zou die precies hetzelfde doen als Stop.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Bluetooth-apparaten <span class="ao">Android only</span></h2>
+  <p class="lead">Volledige ondersteuning van Bluetooth – koptelefoons, speakers, autoradio's en hifi-sets en receivers met ingebouwde Bluetooth.</p>
+  <ul>
+    <li>Geluid naar elk Bluetooth-apparaat.</li>
+    <li>Bedieningsknoppen (Play / Next / Prev / Stop / volume).</li>
+    <li>Zendernaam en hoes op het display van het apparaat.</li>
+    <li>Ook de afstandsbediening van een hifi-set of receiver werkt: de afspeel- en overslaanknoppen starten, stoppen en wisselen zenders.</li>
+    <li>Als het apparaat wordt losgekoppeld, pauzeert de radio in plaats van op vol volume door te spelen uit de luidspreker van de telefoon – druk op Play om verder te gaan.</li>
+  </ul>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto en automodus <span class="ao">Android only</span></h2>
+  <p class="lead">Volledige integratie met Android Auto – radio in de auto, handsfree en zonder afleiding.</p>
+  <p>Om Android Auto te laten werken, moet er minstens één zender in de app staan. Een zender toevoegen, verwijderen of laden ververst Android Auto vanzelf, zonder herstart.</p>
+  <p class="lead">Op het autoscherm en aan het stuur kun je:</p>
+  <ul>
+    <li>de volledige zenderlijst doorbladeren en op een zender tikken om hem af te spelen,</li>
+    <li>Play / Pause / Stop en volgende / vorige zender gebruiken,</li>
+    <li>de zendernaam en de hoes zien,</li>
+    <li>het nummer en de artiest zien als de stream die meldt,</li>
+    <li>naast de afspeelknoppen (Android 13 en nieuwer) twee knoppen gebruiken: de schuifregelaars zetten de equalizer aan of uit, net als On/Off op de equalizerpagina (grijs = uit). Uit geeft schoon geluid, onbewerkt door de app – de juiste keuze als de auto een eigen equalizer heeft. De ster voegt de spelende zender toe aan de favorieten of haalt hem eruit; eruit halen stopt de muziek niet. De telefoon volgt meteen. Beide knoppen verschijnen alleen als Android Auto verbonden is,</li>
+    <li>met je stem zoeken – tik op het zoekpictogram en zeg de naam of een deel ervan (zie hieronder).</li>
+  </ul>
+  <p>Favorieten in de auto – met het filter <span class="mi">star</span> aan toont en wisselt ook de auto alleen favorieten.</p>
+  <h3>Equalizerinstellingen in de auto</h3>
+  <p>Zenders klinken verschillend, dus een curve die goed is voor de ene past misschien niet bij de volgende. Android Auto heeft naast de zenders een tabblad <b>Presets EQU</b>: kies een instelling die met Save EQ is opgeslagen en die wordt toegepast zonder dat je de telefoon pakt. De muziek speelt door, dus je kunt ze een voor een proberen. Je ziet alleen instellingen die je zelf hebt opgeslagen – de app heeft er geen eigen; zonder opgeslagen instellingen toont het tabblad één regel met die informatie.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="stem">
+  <h2>Zenders zoeken met je stem <span class="ao">Android only</span></h2>
+  <p class="lead">Twee manieren om bij een zender te komen zonder te typen: het zoekveld in de app en de assistent. In een rijdende auto is het zoekveld de juiste keuze.</p>
+  <h3>In de auto – het zoekveld</h3>
+  <p>Open RadioAndroid op het autoscherm en tik op het zoekpictogram. Tijdens het rijden laat de autoradio niet typen, dus hij biedt de microfoon aan – dat is de invoer, geen beperking.</p>
+  <p>Zeg alleen de naam of een stukje ervan. Zonder de naam van de app, zonder „speel” – je bent al in RadioAndroid.</p>
+  <p class="say">„Caroline”   „Top Hits”   „Blue”</p>
+  <ul>
+    <li>Alles wat past, komt terug als zendertegels, de beste overeenkomst eerst – tik op een en hij speelt.</li>
+    <li>Een paar resultaten is hier normaal en een hulp; zeg meer van de naam om te verfijnen.</li>
+    <li>Een lege zoekopdracht toont de hele zenderlijst.</li>
+  </ul>
+  <h3>De assistent (Google Assistent / Gemini)</h3>
+  <p>Handig als de app al speelt en je helemaal niet naar het scherm wilt kijken. Er is één voorwaarde en één vaste vorm.</p>
+  <p>Je stem start RadioAndroid niet voor je. Open de app zelf – op het autoscherm of op de telefoon – en vraag pas dan om een zender. Met de app gesloten antwoordt de assistent zelf, en het verzoek komt nooit bij je zenderlijst aan.</p>
+  <p class="lead">Zeg het zo:</p>
+  <p class="say">„Speel Groove Salad af in RadioAndroid”</p>
+  <p>Belangrijk is hier de naam van de app aan het eind – die vertelt de assistent dat hij het verzoek aan RadioAndroid moet doorgeven in plaats van zelf te antwoorden. Dat is het omgekeerde van het zoekveld, waar de naam van de app alleen in de weg zit.</p>
+  <p class="tip">Vermijd het woord „zender” of „station” – op veel autoschermen opent de assistent dan Maps en zoekt hij een tankstation. Praat zoals tegen een muziekspeler: „speel”, „zet op”, „speel het nummer”.</p>
+  <h3>Wat beide begrijpen</h3>
+  <ul>
+    <li>Opvulwoorden worden genegeerd – „radio”, „nummer”, „liedje”, „speel” enz.</li>
+    <li>Accenten en kleine fouten worden vergeven – „groov salat” vindt toch Groove Salad.</li>
+    <li>Een deel van de naam is genoeg – meestal één woord van de drie.</li>
+    <li>„Speel muziek” zonder naam hervat de zender waar je het laatst naar luisterde.</li>
+    <li>Play, Pauze, Volgende en Vorige werken op zichzelf en hebben de naam van de app niet nodig.</li>
+  </ul>
+  <h3>Waarin ze verschillen</h3>
+  <p>Het zoekveld mag vaag zijn: het toont alle passende zenders en laat je kiezen. De assistent niet – die moet er één kiezen en starten, dus als twee van je zenders even goed passen, start hij bewust geen van beide. Een verkeerde zender tijdens het rijden is erger dan geen. Zeg meer van de naam of gebruik het zoekveld. Hoe dan ook onderbreekt een commando dat nergens bij past nooit wat er speelt.</p>
+  <p class="tip">Let op: beide werken in de auto (Android Auto) met RadioAndroid geopend. Commando's die de app zouden moeten starten – „open Groove Salad in RadioAndroid” met de app gesloten – doen niets. Op de telefoon opent Gemini in het beste geval RadioAndroid zonder de zendernaam door te geven; gebruik daar het zoekpictogram op het scherm Stations. Beide beperkingen liggen bij Google en de app kan ze niet oplossen.</p>
+  <p class="tip">Tip: geef zenders namen zoals je ze uitspreekt. Een naam vol symbolen is moeilijker met je stem te raken.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="tv">
+  <h2>Televisie via Chromecast <span class="ao">Android only</span></h2>
+  <p>De televisie werkt als geluidsuitgang, net als een Bluetooth-speaker. Kies Chromecast als audio-uitgang op de telefoon – met de uitvoerknop op de spelerkaart in het meldingenpaneel. De televisie speelt dan de radio en toont het zenderlogo, de zendernaam, het nummer en de albumhoes.</p>
+  <p>Je installeert de app niet op de televisie – de telefoon blijft de speler, dus je wisselt zenders en stopt de radio op de telefoon.</p>
+  <p class="tip">Tip: houd de telefoon en de Chromecast op hetzelfde wifinetwerk.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="verbinding">
+  <h2>Streambescherming en opnieuw verbinden</h2>
+  <p class="lead">Onderbrekingen komen door de verbinding, niet door de app – en je hoort niet elke keer op Play te moeten drukken. Dat hoeft dus ook niet.</p>
+  <p>Een stream kan wegvallen om redenen waar geen enkele app invloed op heeft: het bereik zakt tijdens het rijden, de wifi schakelt over, de server van de zender hapert. Dan maakt RadioAndroid zelf opnieuw verbinding en komt het afspelen vrijwel meteen terug – zonder melding om weg te klikken en zonder knop om op te drukken.</p>
+  <p class="lead">Twee gevallen die goed zijn om te weten:</p>
+  <ul>
+    <li><span class="ao">Android only</span> Als de wifi verbonden is maar niets doorgeeft – een hotspot waarvan je buiten bereik bent gereden – zet de app het afspelen over op mobiele data en toont „Playing via mobile data”. Dat gebruikt je databundel, en zodra de wifi weer werkt, gaat de app er zelf naar terug. Als de wifi helemaal verdwijnt, verdwijnt de melding en blijft het afspelen gewoon op mobiele data.</li>
+    <li>Een korte onderbreking – wifi die overschakelt, even geen bereik – is meestal niet te horen: de radio speelt door uit wat hij al binnen heeft. Komt de verbinding niet terug, dan pauzeert het afspelen en wacht het. Het start vanzelf zodra je weer online bent, als dat binnen 3 minuten gebeurt. Tijdens het wachten toont de Play-toets Stop: tik erop om te stoppen met wachten. Wissel je in de tussentijd van zender, dan speelt de nieuwe als het netwerk terugkomt.</li>
+  </ul>
+  <p>Eindeloos proberen zou alleen de accu leegmaken, dus uiteindelijk geeft de app het op en zegt welk geval het was. Zender nog steeds onbereikbaar: „Lost connection to this station — pick another from the list, or press &lt; or &gt;.” Geen netwerk gedurende 3 minuten: „No internet connection — playback stopped.” – druk op Play als je weer online bent.</p>
+  <p class="lead">Aan het geluid hoor je wat de app doet zonder naar het scherm te kijken – in de koptelefoon, in de auto of uit de luidspreker van de telefoon, op het volume van de radio:</p>
+  <ul>
+    <li>Rustige muziek met een korte melding „please wait, connecting”: de app probeert de zender nog terug te krijgen of wacht op het netwerk. Een onderbreking die binnen een paar seconden voorbij is, blijft stil.</li>
+    <li>De radio: hij is terug. De muziek stopt zodra de zender weer speelt.</li>
+    <li>Een stem die „connection failed” zegt: de app heeft het opgegeven en wacht op Play.</li>
+  </ul>
+  <p>De muziek speelt nooit tijdens een telefoongesprek en zwijgt meteen na Stop of Pause of het loskoppelen van de koptelefoon.</p>
+  <p class="tip">Tip: als één zender steeds faalt terwijl andere goed spelen, ligt het probleem bij de server van die zender, niet bij je verbinding. Het snelst zie je het verschil door een andere zender aan te zetten.</p>
+  <p class="tip">Tip: gebruik je een VPN (bijvoorbeeld Tailscale)? Op mobiele data kan de VPN ophouden de adressen van zenders te vinden, en dan falen ze allemaal tegelijk terwijl het netwerk werkt. Zet de VPN of zijn eigen DNS-optie uit, en de radio maakt meteen verbinding.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="juridisch">
+  <h2>Juridische informatie</h2>
+  <p class="lead">RadioAndroid is een speler voor internetradiostreams. Hij slaat geen audio-inhoud op, deelt die niet en zendt die niet door.</p>
+  <p>Je voegt zelf zenders toe door een openbaar streamadres in te voeren. Daarmee bevestig je dat je het recht hebt ernaar te luisteren en dat je je houdt aan de voorwaarden van elke exploitant. De rechten op elke stream liggen bij de exploitant of zijn licentiegevers.</p>
+  <p>De app bevat alleen voorbeeldzenders van SomaFM en Radio France. Je kunt ze op elk moment verwijderen.</p>
+  <p>De app wordt geleverd „zoals hij is”. Wij zijn niet verantwoordelijk voor streams van derden.</p>
+  <h3>Beste gebruiker</h3>
+  <p>RadioAndroid is een gereedschap. Hoe je het gebruikt, hangt alleen van jou af. Het is geen app die alles kant-en-klaar heeft zonder jouw inbreng – het vraagt een beetje moeite, maar je kunt elke zender toevoegen waar je naar mag luisteren. De app legt geen andere beperkingen op dan of de zender op dat moment uitzendt. Ik doe wat ik kan om de app betrouwbaar te laten werken. Veel plezier. Succes.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="over">
+  <h2>Over de app</h2>
+  <p class="lead">RadioAndroid</p>
+  <p>Auteur: Tomasz Masłowski (tmfgroup), 2026.</p>
+  <p><i>Speciale dank aan de 12 testers die hielpen dit privéproject naar een openbare uitgave te brengen, vooral Ian Davidson, Rudolf K. en Nikos Skiadas.</i></p>
+  <p>Ondersteuning: <a href="../../index.html">website van het project</a> – en zie ook „RadioAndroid steunen” hieronder. De geïnstalleerde versie toont de app zelf, in de sectie About van de hulp.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="steunen">
+  <h2>RadioAndroid steunen</h2>
+  <p class="lead">Dit is een privéproject van één persoon. Geen bedrijf, geen sponsors, geen reclame.</p>
+  <p>RadioAndroid ontstaat in mijn vrije tijd en met mijn eigen geld – het ontwikkelaarsaccount, testapparaten, werkuren. Alle functies van de app zijn voor iedereen beschikbaar: elke zender, de equalizer, afspeellijsten, achtergronden, Android Auto. Er is geen betaalde versie en niets is vergrendeld.</p>
+  <p class="lead">Als je wilt helpen</p>
+  <ul>
+    <li>Tik op het kopje <span class="mi">local_cafe</span> in de bovenste balk. Op die pagina staan twee links voor een bijdrage; beide openen in de gewone browser.</li>
+  </ul>
+  <p class="tip">Een bijdrage is volledig vrijwillig en verandert niets in de app. Ze ontgrendelt geen functies en geeft geen voordeel – wie steunt en iedereen anders gebruiken precies dezelfde RadioAndroid.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+
+<section id="techniek">
+  <h2>Techniek en compatibiliteit</h2>
+  <p>De app is geschreven in C# met .NET MAUI, op .NET 10.</p>
+  <h3>Hybride modus – twee geluidsengines <span class="ao">Android only</span></h3>
+  <p>De app speelt met twee engines en kiest voor elke zender zelf de juiste:</p>
+  <ul>
+    <li><b>VLC</b> – LibVLC (LGPL-licentie). Speelt de meeste zenders.</li>
+    <li><b>EXO</b> – ExoPlayer / AndroidX Media3 (Apache 2.0-licentie). Speelt HLS-zenders (.m3u8).</li>
+  </ul>
+  <p>De equalizer en je instellingen werken op beide precies hetzelfde – je hoeft niets in te stellen.</p>
+  <p>Ondersteunt Android 8 en nieuwer (API 26+), getest tot Android 17.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – dezelfde radio voor Windows-computers, in de Microsoft Store.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – dezelfde radio voor Linux-computers, als .deb-pakket (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>Meer over beide op de <a href="../../index.html">website van RadioAndroid</a>. Licenties van opensourcecomponenten: zie <a href="#licenties">Licenties</a>.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+<section id="licenties">
+  <h2>Licenties</h2>
+  <p class="tip">Informatieve vertaling. Bij twijfel geldt de Engelse tekst in de app (hulp → Licenses).</p>
+  <h3>RadioAndroid (deze app)</h3>
+  <p class="lead">Copyright © 2026 Tomasz Masłowski. Alle rechten voorbehouden.</p>
+  <p>RadioAndroid mag gratis worden gedownload en gebruikt voor persoonlijke, niet-commerciële doeleinden. Je mag de app niet verkopen, verhuren, verspreiden of opnieuw publiceren, en ook niet decompileren, reverse-engineeren of wijzigen – behalve voor zover de licenties van de meegeleverde opensourcecomponenten dat uitdrukkelijk toestaan (met name staat LGPL-2.1 reverse engineering en wijzigingen toe die nodig zijn om de LibVLC-bibliotheek te debuggen en te vervangen). De app wordt geleverd „zoals hij is”, zonder enige garantie. Deze licentie geldt voor de app zelf; de opensourcecomponenten die hij gebruikt, behouden hun eigen licenties, hieronder vermeld.</p>
+  <h3>Opensourcecomponenten</h3>
+  <ul>
+    <li><b>LibVLC 3.7.0-beta en LibVLCSharp 3.10.2</b> — GNU Lesser General Public License v2.1 of later (LGPL-2.1-or-later). Copyright © VideoLAN. Officiële, ongewijzigde builds van VideoLAN. Broncode: <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a></li>
+    <li><b>AndroidX Media3 / ExoPlayer 1.11.1</b> — Apache License 2.0. Copyright © The Android Open Source Project. Broncode: <a href="https://github.com/androidx/media">github.com/androidx/media</a></li>
+    <li><b>Material Icons</b> — Apache License 2.0. Copyright © Google LLC. Pictogrammen op de balken en in de zenderlijst. Bron: <a href="https://github.com/google/material-design-icons">github.com/google/material-design-icons</a></li>
+    <li><b>.NET MAUI 10.0.130 en Microsoft.Extensions.*</b> — MIT License. Copyright © Microsoft Corporation en .NET Foundation. Broncode: <a href="https://github.com/dotnet/maui">github.com/dotnet/maui</a></li>
+    <li><b>CommunityToolkit.Maui 16.0.0</b> — MIT License. Copyright © .NET Foundation and Contributors. Broncode: <a href="https://github.com/CommunityToolkit/Maui">github.com/CommunityToolkit/Maui</a></li>
+    <li><b>Bindingbibliotheken Xamarin.AndroidX.*</b> (waaronder Media3 en Media) — MIT License voor de bindings (Copyright © Microsoft), Apache License 2.0 voor de verpakte AndroidX-bibliotheken (Copyright © The Android Open Source Project). Broncode: <a href="https://github.com/dotnet/android-libraries">github.com/dotnet/android-libraries</a></li>
+    <li><b>Lettertype Doto</b> — SIL Open Font License 1.1. Copyright © 2024 The Doto Project Authors. De dot-matrixletters van de stijl Vintage; meegeleverd als één vaste snit, beperkt tot Latijnse tekens. Bron: <a href="https://github.com/oliverlalan/Doto">github.com/oliverlalan/Doto</a></li>
+  </ul>
+  <p class="tip">Alle opensourcebibliotheken worden ongewijzigd gebruikt, in hun verspreide vorm, en dynamisch gekoppeld. Hun broncode is niet gewijzigd. De enige uitzondering is het lettertype Doto: meegeleverd als ingekorte kopie (één snit, alleen Latijnse tekens), wat de licentie toestaat.</p>
+  <h3>Handelsmerken en naamsvermelding</h3>
+  <p class="tip">VLC, LibVLC en VideoLAN zijn handelsmerken van de organisatie VideoLAN. ExoPlayer, Media3 en Android zijn handelsmerken van Google LLC. RadioAndroid is een onafhankelijke app en is niet verbonden met, gesponsord of onderschreven door VideoLAN of Google. De hierboven genoemde namen van de engines zijn informatieve naamsvermelding die de LGPL-2.1- en Apache-2.0-licenties van die bibliotheken vereisen – als gewone tekstlinks naar de officiële projectsites, waar de software en de broncode te downloaden zijn. Ze zijn geen reclame of teken van onderschrijving, en er worden geen logo's van derden gebruikt.</p>
+  <a class="top" href="#inhoud">⤴ Inhoud</a>
+</section>
+</main>
+
+<footer>
+  Bedankt voor het gebruik van RadioAndroid · <a href="../../index.html">RadioAndroid</a> · Auteur: Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>

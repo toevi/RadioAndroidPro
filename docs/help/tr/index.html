@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Kullanım kılavuzu (Türkçe)</title>
+<meta name="description" content="Android için RadioAndroid kullanım kılavuzu Türkçe: istasyon ekleme, ekolayzer, PLS çalma listeleri, Android Auto, Bluetooth ve yeniden bağlanma."/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=3"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Dil">
+    <a href="../es/index.html">ES</a><a href="../de/index.html">DE</a><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><a href="../pl/index.html">PL</a><a href="../nl/index.html">NL</a><span class="on">TR</span><a href="../cs/index.html">CS</a><a href="../hr/index.html">HR</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Kullanım kılavuzu</h1>
+  <p>Android, Windows ve Linux için internet radyosu uygulamasının yapabildiği her şey, adım adım.</p>
+  <div class="note">İngilizceden çevrilmiştir. Uygulama İngilizcedir, bu yüzden düğme adları burada ekranda göründüğü gibi yazılmıştır (örneğin <b>Find Stations</b> veya <b>Save Station</b>). Bu kılavuz Android, Windows ve Linux için geçerlidir. <span class="ao">Android only</span> etiketi taşıyanlar yalnızca Android'de çalışır. Bilgisayarda dosyalar <code>Documents/RadioA</code> klasöründedir, pencereyi kapatınca radyo sistem tepsisinde çalmaya devam eder ve klavye kısayolları uygulamadaki yardımda (F1) anlatılır.</div>
+</header>
+
+<main>
+<div class="toc" id="icindekiler">
+  <h2>İçindekiler</h2>
+  <h3>İSTASYONLAR</h3>
+  <a href="#hosgeldiniz">• Hoş geldiniz</a>
+  <a href="#ekleme">• İstasyon ekleme</a>
+  <a href="#adres">• Yayın adresi: neler çalışır</a>
+  <a href="#yonetim">• İstasyonları yönetme (düzenleyici)</a>
+  <a href="#liste">• İstasyon listesi düğmeleri</a>
+  <a href="#oynatici">• Oynatıcı kontrolleri</a>
+  <a href="#zamanlayici">• Uyku zamanlayıcısı</a>
+  <h3>SES VE ÇALMA LİSTELERİ</h3>
+  <a href="#ekolayzer">• 10 bantlı ekolayzer</a>
+  <a href="#pls">• PLS: kaydetme, yükleme ve paylaşma</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>GÖRÜNÜM</h3>
+  <a href="#gorunum">• Arka planlar, tema ve oynatıcı stili</a>
+  <a href="#vu">• VU göstergesi</a>
+  <a href="#kapaklar">• Kapaklar (logo ve albüm)</a>
+  <a href="#logo">• Kendi istasyon logonuz</a>
+  <h3>RADYO NEREDE ÇALAR</h3>
+  <a href="#arka-plan">• Arka planda çalma</a>
+  <a href="#bluetooth">• Bluetooth <span class="ao">Android only</span></a>
+  <a href="#android-auto">• Android Auto ve araç modu <span class="ao">Android only</span></a>
+  <a href="#ses">• Sesle istasyon arama <span class="ao">Android only</span></a>
+  <a href="#tv">• Televizyon (Chromecast) <span class="ao">Android only</span></a>
+  <h3>DAHA FAZLA</h3>
+  <a href="#baglanti">• Yayın koruması ve yeniden bağlanma</a>
+  <a href="#yasal">• Yasal bilgi</a>
+  <a href="#hakkinda">• Uygulama hakkında</a>
+  <a href="#destek">• RadioAndroid'i destekleyin</a>
+  <a href="#teknik">• Teknik ve uyumluluk</a>
+  <a href="#lisanslar">• Lisanslar</a>
+</div>
+
+<section id="hosgeldiniz">
+  <h2>Hoş geldiniz!</h2>
+  <p>RadioAndroid ile internet radyosu istasyonlarını dinleyebilir, kendi çalma listelerinizi oluşturabilir ve 10 bantlı ekolayzer sayesinde iyi sesin tadını çıkarabilirsiniz.</p>
+  <p class="lead">İlk açılışta Android, uygulamanın bildirim gönderip gönderemeyeceğini sorar. Radyo her yanıtta çalışır: arka planda çalma, Android Auto ve bildirim panelindeki oynatıcı kartı buna bağlı değildir.</p>
+  <p class="lead">Android 8–9'da uygulama depolama erişimi de ister – çalma listelerini ve ekolayzer ayarlarını kaydetmek ve yüklemek için gereklidir. Pencere çıktığında <b>Allow</b> düğmesine dokunun.</p>
+  <p>Uygulama, hemen deneyebilmeniz için birkaç örnek istasyonla başlar (zaten favori olarak işaretli <span class="mi">star</span>) – Android Auto'da da: birkaç SomaFM kanalı (dinleyiciler tarafından desteklenen, reklamsız ve üçüncü taraf uygulamalara izin veren bir yayıncı) ve kamu yayıncısı Radio France'ın France Musique kanalı. Bunlar yalnızca örnektir – istediğiniz zaman silin veya kendi istasyonlarınızla değiştirin.</p>
+  <p class="tip">Örnek istasyonlar yasal olarak kullanılır: bunlar, işletmecilerinin üçüncü taraf uygulamalardan erişime izin verdiği herkese açık yayın adresleridir. Uygulama ses depolamaz ve yeniden yayınlamaz; yalnızca istasyonların kendi yayınlarına bağlanır. Kendi eklediğiniz istasyonlardan siz sorumlusunuz – onları dinleme hakkınız olduğundan emin olun.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="ekleme">
+  <h2>İstasyon nasıl eklenir</h2>
+  <p>İki yöntem vardır: <b>Find Stations</b> – uygulama içi arama, en hızlısı – ve istasyon aramada çıkmazsa <b>Find in Web</b>, yani fmstream.org sitesi.</p>
+  <h3>En hızlısı: Find Stations</h3>
+  <p class="lead">Hiçbir istasyonun adını bilmeniz gerekmez. Bir ülke veya bir tür seçmek yeterlidir.</p>
+  <ol>
+    <li><b>Stations</b> sekmesi → turuncu ➕. İstasyon düzenleyicisi açılır: oraya hiçbir şey yazmayın, <span class="mi">search</span> <b>Find Stations</b> düğmesine dokunun.</li>
+    <li>Size uygun olan <b>tek bir</b> alanı doldurun. Arama kendiliğinden başlar:
+      <ul>
+        <li><b>Country</b>: alana dokunun, altında ülke listesi açılır; en çok istasyonu olanlar baştadır. Bir ülkeye dokunun veya önce birkaç harf yazın, örneğin Turkey için „tur”. Boş alan tüm ülkeler anlamına gelir.</li>
+        <li><b>Genre</b>: aynı şekilde çalışır: alana dokunup listeden seçin (pop, rock, news…) veya birkaç harf yazın, örneğin jazz için „ja”. Kendi kelimenizi de yazabilirsiniz.</li>
+        <li><b>Station name</b>: yalnızca belirli bir istasyon arıyorsanız. Adın bir kısmı yeterlidir.</li>
+      </ul>
+      <b>Alanlar birlikte kullanılabilir</b>, örneğin Turkey + pop, France + dance veya ad olarak Virgin + rock: ne kadar çok alan doldurursanız liste o kadar kısalır. Çok fazla filtre var ve sonuç yok mu? Bir alanı temizleyin.</li>
+    <li>＋ işaretinden önce ▶ düğmesine dokunun: istasyon kısa bir süre çalar, böylece önce dinlemiş olursunuz. Şu anda çalmayan bir istasyon eklendikten sonra da çalmaz – yalnızca bekleme müziğini ve „Connection failed” sesini duyarsınız. Aramadan çıktığınızda önceden çalan geri gelir.</li>
+    <li>＋ adı ve adresi doldurur – adı kontrol edin ve <b>Save Station</b> düğmesine dokunun.</li>
+  </ol>
+  <div class="shots">
+    <figure><a href="../../img/add-1-plus.jpg"><img src="../../img/add-1-plus.jpg" alt="① Stations sekmesine dokunun, ② turuncu ➕ düğmesine dokunun" loading="lazy"/></a><figcaption><b class="step">1. adım</b><br/><span class="n">1</span> <b>Stations</b> sekmesine dokunun, <span class="n">2</span> turuncu <span class="mi">add_circle</span> düğmesine dokunun</figcaption></figure>
+    <figure><a href="../../img/add-2-find.jpg"><img src="../../img/add-2-find.jpg" alt="① Find Stations düğmesine dokunun. Bu ekranda hiçbir şey yazmayın" loading="lazy"/></a><figcaption><b class="step">2. adım</b><br/><span class="n">1</span> <b>Find Stations</b> düğmesine dokunun. Bu ekranda hiçbir şey yazmayın</figcaption></figure>
+    <figure><a href="../../img/add-3-country.jpg"><img src="../../img/add-3-country.jpg" alt="① Country alanına dokunun, ② listede ülkenize dokunun" loading="lazy"/></a><figcaption><b class="step">3. adım</b><br/><span class="n">1</span> <b>Country</b> alanına dokunun, <span class="n">2</span> listede ülkenize dokunun</figcaption></figure>
+    <figure><a href="../../img/add-4-country-typed.jpg"><img src="../../img/add-4-country-typed.jpg" alt="Liste uzun mu? ① Birkaç harf yazın, ② ülkeye dokunun" loading="lazy"/></a><figcaption><b class="step">3. adım</b><br/>Liste uzun mu? <span class="n">1</span> Birkaç harf yazın, <span class="n">2</span> ülkeye dokunun</figcaption></figure>
+    <figure><a href="../../img/add-5-genre.jpg"><img src="../../img/add-5-genre.jpg" alt="Veya müziğe göre: ① Genre alanına dokunun, ② listede bir türe dokunun" loading="lazy"/></a><figcaption><b class="step">3. adım</b><br/>Veya müziğe göre: <span class="n">1</span> <b>Genre</b> alanına dokunun, <span class="n">2</span> listede bir türe dokunun</figcaption></figure>
+    <figure><a href="../../img/add-6-genre-typed.jpg"><img src="../../img/add-6-genre-typed.jpg" alt="① Türün bir kısmını yazın, ② türe dokunun" loading="lazy"/></a><figcaption><b class="step">3. adım</b><br/><span class="n">1</span> Türün bir kısmını yazın, <span class="n">2</span> türe dokunun</figcaption></figure>
+    <figure><a href="../../img/add-7-listen.jpg"><img src="../../img/add-7-listen.jpg" alt="① ▶ önce dinleyin, ② ＋ bu istasyonu seçin" loading="lazy"/></a><figcaption><b class="step">4. adım</b><br/><span class="n">1</span> ▶ önce dinleyin, <span class="n">2</span> ＋ bu istasyonu seçin</figcaption></figure>
+    <figure><a href="../../img/add-8-save.jpg"><img src="../../img/add-8-save.jpg" alt="① Save Station düğmesine dokunun. Tamam, istasyon listenizde" loading="lazy"/></a><figcaption><b class="step">5. adım</b><br/><span class="n">1</span> <b>Save Station</b> düğmesine dokunun. Tamam, istasyon listenizde</figcaption></figure>
+  </div>
+  <p>Arama son adı, ülkeyi ve türü hatırlar. Bir istasyonu kaydettikten sonra Find Stations'ı yeniden açın – aynı liste bir sonraki için hazır bekler. O filtreyi kaldırmak için alanı temizleyin.</p>
+  <p>Liste bir seferde 50 istasyon gösterir, en çok dinlenenler başta. Daha fazlası varsa listenin altındaki düğmeler ileri (<b>Next 50</b>) veya geri (<b>Prev 50</b>) gider.</p>
+  <p class="tip">Arama, dinleyiciler tarafından tutulan ücretsiz bir katalog olan Radio Browser'ı (radio-browser.info) kullanır. Bağımsız bir topluluk projesidir: uygulama onunla bağlantılı değildir ve kayıtlarından sorumlu değildir; istasyonlar ve içerikleri yayıncılarına aittir. Yazdığınız şey bu kataloğa gider. Yanıt vermezse arama kendiliğinden yeniden dener. Bazı yerel istasyonlar orada yoktur ve bir istasyon ya da adresi güncel olmayabilir. Bir sonuç çalmazsa „Please wait, connecting” sesli bekleme müziğini ve ardından „Connection failed” sesini duyarsınız: bu uygulama hatası değildir, o istasyon artık yoktur – başka bir sonuç seçin veya istasyonu web'de bulun.</p>
+
+  <h3>Find in Web, adım adım</h3>
+  <ol>
+    <li><b>Stations</b> sekmesini açın.</li>
+    <li><b>Turuncu ➕ düğmesine dokunun</b> – istasyon düzenleyicisi açılır.</li>
+    <li>fmstream.org'u açmak için <span class="mi">public</span> <b>Find in Web</b> düğmesine dokunun.</li>
+    <li>Sevdiğiniz istasyonu bulun.</li>
+    <li><b>Sitede yayının çalıştığını kontrol edin!</b></li>
+    <li>Yayının adresini (URL) kopyalayın.</li>
+    <li>Uygulamaya dönün – kopyalanan adres kendiliğinden <b>Stream URL</b> alanında görünür (Android kısa bir süre uygulamanın panoyu okuduğunu gösterebilir).</li>
+    <li>İstasyonun adını yazın.</li>
+    <li>İstasyonu eklemek için <span class="mi">save</span> <b>Save Station</b> düğmesine dokunun.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="fmstream.org: bit hızına dokunun, çaldığını kontrol edin, adresi kopyalayın" loading="lazy"/></figure>
+  <h3>Daha kolayı: DIRECT bağlantısı</h3>
+  <p>Bir bit hızı seçtikten sonra sayfanın altındaki oynatıcının altında <b>↗DIRECT</b> düğmesine dokunun. Yayın kendiliğinden yeni bir tarayıcı sekmesinde açılır; adres çubuğunda kopyalanmaya hazır tam yayın adresi bulunur ve o sekmedeki ▶ ile çalıp çalmadığını kontrol edebilirsiniz. Genellikle oynatıcının altındaki adresi seçmekten daha hızlıdır.</p>
+  <p class="tip">İpucu: kendi yayınlarınızı da kullanabilirsiniz – radyo çalışan ve herkese açık her adresi çalar.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="adres">
+  <h2>Yayın adresi: neler çalışır</h2>
+  <p>Bir istasyonun çalışan bir yayın adresine ihtiyacı vardır (http://, https://, rtsp://, rtsps://, mms://, mmsh:// veya mmst://). Uygulama kaydetmeden önce biçimi kontrol eder. Adres hatalıysa veya ulaşılamıyorsa uygulama yalnızca çalmayı durdurur – donmaz.</p>
+  <p>Bir çalma listesi bağlantısı (.pls veya .m3u) kaydedilirken işaret ettiği yayınla değiştirilir – istasyon çalma listesinin değil, yayının adresini saklar.</p>
+  <ul>
+    <li>Adres, istasyonu tarayıcıda çalan herhangi bir siteden gelebilir.</li>
+    <li>Kararlı ve herkese açık bir adres seçmek daha iyidir.</li>
+  </ul>
+  <p class="lead">Önerilen bit hızı: araçta / Bluetooth üzerinden 32–96 kbps; evdeki Wi-Fi'de 128–320 kbps. En iyi bağlantı: Wi-Fi, 5G veya 4G.</p>
+  <p class="tip">Biçimlerin muazzam çeşitliliği nedeniyle tam otomatik kontrol mümkün değildir – kısa bir elle test her zaman en sağlam yoldur.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="yonetim">
+  <h2>İstasyonları yönetme</h2>
+  <p>İstasyon düzenleyicisinin düğmeleri (Stations sekmesi → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b> – yeni bir istasyon ekler veya mevcut olanı (aynı adla) günceller.</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b> – seçilen istasyonu siler.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b> – fmstream.org'u açar (bkz. „İstasyon nasıl eklenir”).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b> – istasyonu ülke, tür veya ada göre arama, dinleme, ekleme (bkz. „İstasyon nasıl eklenir”).</li>
+  </ul>
+  <p class="tip">Çalma listelerinin tamamını kaydetme, yükleme ve paylaşma PLS sekmesinde yapılır (bkz. PLS bölümü).</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="liste">
+  <h2>İstasyon listesi düğmeleri</h2>
+  <p class="lead">Stations sekmesinin üstündeki yuvarlak düğmeler:</p>
+  <h3>➕ İstasyon ekle</h3>
+  <p>Turuncu daire ➕ istasyon düzenleyicisini açar (bkz. „İstasyonları yönetme”).</p>
+  <h3>⊞ / ☰ Görünüm</h3>
+  <ul>
+    <li>⊞ <b>Liste</b> – istasyonlar, düzenleme düğmesi <span class="mi">edit</span> olan kaydırılabilir bir liste olarak.</li>
+    <li>☰ <b>Kutucuklar</b> – istasyonlar kare kutucuklardan oluşan bir ızgara olarak: telefonda iki sütun, tablette veya geniş ekranda daha fazla. Yeni bir kurulum kutucuk görünümüyle başlar.</li>
+  </ul>
+  <h3>Sürükleyerek sıralama</h3>
+  <p>Bir istasyonu basılı tutun ve yeni yerine sürükleyin. Sıra kendiliğinden kaydedilir.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Dokunmanın yaptığı</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Radyoya git</b> – bir istasyona dokunmak çalmayı başlatır ve Radio sekmesine geçer.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Burada kal</b> – bir istasyona dokunmak çalmayı başlatır ve siz Stations sekmesinde kalırsınız.</li>
+  </ul>
+  <p>Durdurmak için çalan istasyonun kutucuğuna dokunun; yeniden çalması için tekrar dokunun. Araçta kutucuk, ekrandaki en büyük Play / Stop düğmesidir.</p>
+  <p class="lead">Mini oynatıcı – „Burada kal” modunda listenin altında turuncu bir çubuk görünür: istasyon logosu, solda ▶/⏹ ve sağda ⌃ oklu istasyon adı – tam oynatıcıyı açmak için herhangi birine dokunun.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Turuncu mini oynatıcılı istasyon listesi" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Favoriler</h3>
+  <ul>
+    <li>Bir istasyonu favori olarak işaretlemek için yanındaki yıldıza dokunun. Yıldız altın rengine döner.</li>
+    <li>Çubuktaki <span class="mi">star</span> düğmesi favori filtresini açar. Açıkken istasyon listesi, Prev/Next, kaydırma, Android Auto kuyruğu ve Bluetooth düğmeleri yalnızca favorilerle çalışır.</li>
+  </ul>
+  <p class="tip">⚠ Favori filtresi açıkken sürükleme kapalıdır – listenin bir kısmını yeniden sıralamak tüm çalma listesinin sırasını bozardı.</p>
+  <p class="tip">Henüz favori yokken filtreyi açarsanız uygulama kendiliğinden tam listeyi gösterir – hiçbir istasyon kaybolmaz.</p>
+  <p class="tip">Görünüm, dokunma davranışı ve favoriler kendiliğinden kaydedilir ve bir sonraki açılışta geri gelir.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="oynatici">
+  <h2>Oynatıcı kontrolleri</h2>
+  <ul>
+    <li>▶ <b>Play</b> çalmayı başlatır, ■ <b>Stop</b> durdurur.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> istasyon değiştirir – istasyon kartı veya kapak üzerinde sola / sağa kaydırmak da aynısını yapar.</li>
+    <li>Kapağa veya istasyon kartına çift dokunmak çalmayı başlatır ya da durdurur – resmin tamamı bir düğmedir, bu yüzden hareket halindeki araçta küçük ▶ düğmesini hedeflemeniz gerekmez. ▶ / ■ düğmesi onay olarak yanıp söner. Bilerek iki hızlı dokunuş gerekir: tek dokunuş veya yoldaki bir çukur hiçbir şey yapmaz.</li>
+    <li>İstasyon adının altındaki satır Sanatçı - Başlık bilgisini, albüm bulunduğunda albümü de gösterir. Çok uzun bir satır yavaşça yana kayar. İstasyonun art arda iki kez gönderdiği başlık bir kez görünür. Radyo dururken satırda <i>♪ RadioAndroid welcome</i> yazar.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Oynatıcı hareketleri: kaydırma ve çift dokunma" loading="lazy"/></figure>
+  <ul>
+    <li>Play / Stop altındaki kaydırıcı, telefonun medya ses düzeyidir – yandaki düğmelerin değiştirdiğiyle aynı. Bir düğmeye basarsanız kaydırıcı hareket eder; kaydırıcıyı oynatırsanız telefon onu izler. Diğer tüm medya uygulamalarının ses düzeyini de değiştirir.</li>
+    <li>Kaydırıcının sol ucundaki <span class="mi">volume_up</span> radyoyu durdurmadan sesi kapatır: istasyon sessizce çalmaya devam eder, böylece ses yeniden bağlanmadan hemen geri gelir. Simge turuncuya döner ve <span class="mi">volume_off</span> gösterir. Sessizi kaldırmak için ona yeniden dokunun, kaydırıcıyı oynatın veya sesi açın. Bazı telefonlarda „sesi aç” düğmesine ilk basış yalnızca ses panelini gösterir – bir kez daha basın.</li>
+    <li>Çalan istasyon favoriyse adın yanında altın renkli <span class="mi">star</span> görünür.</li>
+    <li>Ses kaydırıcısı ve Prev / Next yalnızca bu ekrandadır. Stations sekmesinde Play / Stop, çalan istasyonun kutucuğu veya mini oynatıcıdır.</li>
+  </ul>
+  <h3>Üst çubuk simgeleri (Radio sayfası)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span> – geçerli istasyonu favori olarak işaretler; anında kaydedilir.</li>
+    <li><span class="mi">tune</span> – 10 bantlı ekolayzeri açar.</li>
+    <li><span class="mi">settings</span> – ayarları açar: <b>Sound</b> (diğer uygulamaların bildirimlerinin radyonun sesini kısıp kısmayacağı, <b>Play on start</b>) ve <b>Appearance</b> (VU göstergesi, tema, oynatıcı stili, kapak opaklığı, şarkı kapakları, arka planlar).</li>
+    <li><span class="mi">menu_book</span> – kılavuzu açar.</li>
+    <li><span class="mi">bedtime</span> – uyku zamanlayıcısı, <span class="mi">star</span> simgesinin solunda. Ayarlamak için aya dokunun.</li>
+    <li>Sol kenardaki etiket (mp3, AAC, m3u8…) çalan şeyin biçimidir. Gerisi için ona dokunun – aşağıya bakın.</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, varsayılan olarak kapalı): uygulamayı simgesinden açmak son istasyonu çalar. Ağ yoksa 30 saniyeye kadar bekler. Radyo zaten çalıyorsa, örneğin Android Auto'dan, başlamaz.</p>
+  <h3>Yayının kendisi hakkında söyledikleri</h3>
+  <p>Etiket, çalan yayının biçimini gösterir, örneğin mp3, AAC veya m3u8. Ona dokunun, yayının bildirdiği her şeyi açar: istasyonu ve adresini, bit hızını, örnekleme hızını, kanal sayısını ve sunucu bildiriyorsa türü. Kapatmak için yeniden dokunun.</p>
+  <p>Görmediğiniz satırları yayın bildirmemiştir. Hiçbir şey istasyonu bit hızı bildirmeye zorlamaz ve birçoğu bildirmez – panel sıfır veya „bilinmiyor” yerine o satırı atlar. Bit hızının olmaması sessiz bir istasyon demektir, uygulama hatası değil. Bir değer okunmak yerine ölçülmüşse önünde ~ vardır.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="zamanlayici">
+  <h2>Uyku zamanlayıcısı</h2>
+  <p class="lead">Radyo kendiliğinden kapansın. Üst çubuktaki ay düğmedir; zamanlayıcı çalışırken de geri sayımdır.</p>
+  <p><span class="mi">star</span> simgesinin solundaki aya <span class="mi">bedtime</span> dokunun ve ikisinden birini seçin:</p>
+  <ul>
+    <li><b>Stop playback after</b> – 15, 30 veya 45 dakika, 1 sa, 1,5 sa veya 2 sa. Panel açık kalır, böylece hâlâ düzeltebilirsiniz.</li>
+    <li>…veya <b>Stop at a set time</b> – saat ve dakika için iki çark açar. Telefonun saat ayarını izlerler: 24 saat modunda 00–23, aksi halde AM/PM ile 1–12. Ayarlayın, OK düğmesine dokunun ve zamanlayıcı hemen başlar; Cancel her şeyi değiştirmeden bırakır. Bugün geçmiş bir saat, çalar saatte olduğu gibi yarın için geçerlidir. Bu seçenek paneli kapatır.</li>
+  </ul>
+  <p>Bir şey ayarlandığında <b>+5 min</b> görünür. Var olana ekler: 15 dk ve bir dokunuş 20 eder – yalnızca altı hazır değer değil, herhangi bir toplam. Başka bir değere dokunmak eklemek yerine zamanlayıcıyı değiştirir. Paneli ✕ ile veya dışına dokunarak kapatın.</p>
+  <h3>Geri sayım sırasında</h3>
+  <p>Ay, geri sayımlı turuncu bir etikete dönüşür ve çalma bildirimi ne kadar kaldığını gösterir – uygulamayı açmadan görebilirsiniz. +5 min veya <b>Cancel timer</b> için paneli yeniden açın – iptal yalnızca zamanlayıcıyı kaldırır, müzik çalmaya devam eder.</p>
+  <p>Süre dolduğunda çalma durur ve bildirim kaybolur. Başka bir şey olmaz: uygulama açık kalır, istasyon seçili kalır, bu yüzden Play'e bir dokunuş onu yeniden açar.</p>
+  <p class="tip">İpucu: çalmayı kendiniz durdurmak da zamanlayıcıyı siler – uygulamadan, bildirimden, araçtan veya kulaklık düğmesiyle. Bu bilerek yapılmıştır: aksi halde daha sonra açılan bir istasyon çoktan unutulmuş bir saatte kesilirdi. İstemediğiniz bir kesinti farklı ele alınır – bir telefon görüşmesi veya kulaklığın çıkarılması müziği duraklatır, ama zamanlayıcı saymaya devam eder. Zamanlayıcı uygulamanın yeniden başlatılmasından da sağ çıkmaz.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="ekolayzer">
+  <h2>10 bantlı ekolayzer</h2>
+  <p>Yerleşik ekolayzer gerçek zamanlı çalışır ve düşük bit hızlı yayınlarda bile sesi belirgin şekilde iyileştirir. Radio veya Stations sekmesindeki <span class="mi">tune</span> düğmesiyle açılır.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b> – geçerli ayarı <code>Downloads/RadioAndroid/EQ/</code> klasörüne .json dosyası olarak kaydeder.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b> – dosya seçici ile herhangi bir .json ayar dosyasını yükler.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b> – uygulamanın başlangıç eğrisini geri yükler. Düz değildir: bir istasyonu tam yayınlandığı gibi duymak için ekolayzeri kapatın.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b> – eğrinin tamamını şeklini koruyarak 2 dB daha sessiz veya daha yüksek kaydırır.</li>
+    <li><span class="mi">link</span> <b>Link</b> – sürüklediğiniz bantla birlikte komşu bantları da hareket ettirir.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b> – sağdaki yuvarlak düğme ekolayzerin tamamını kapatıp açar. Kapalıyken ayarlarınız korunur.</li>
+  </ul>
+  <p>Bir ayarı paylaşmak için PLS sekmesindeki <span class="mi">share</span> <b>Share PLS</b> düğmesini kullanın ve seçicide EQ klasörünü açın. Alıcı dosyayı aynı klasöre kaydeder ve Load EQ ile yükler.</p>
+  <h3>Eğrinin tamamının seviyesi (▼ ▲)</h3>
+  <p>Her dokunuş tüm bantları aynı anda 2 dB kaydırır, böylece eğrinin şekli tamamen aynı kalır. Bir ayar iyi duyulduğunda ama ses düğmeleriyle bile fazla yüksek veya fazla sessiz olduğunda işe yarar. Adım, ilk bant aralığın sonuna ulaştığında durur ve düğme griye döner. Hiçbir şey düzleştirilmez – ters oka dokunun, eğri geri gelir.</p>
+  <p class="tip">İpucu: bir istasyon yüksek bölümlerde bozuluyorsa eğriyi birkaç adım düşürün.</p>
+  <h3>Bağlı bantlar (<span class="mi">link</span>)</h3>
+  <p>Link açıkken bir kaydırıcıyı sürüklemek komşularını da aynı yöne çeker – bant ne kadar yakınsa o kadar güçlü. Dar bir çentik yerine yumuşak bir eğri oluşur (daha fazla bas, daha parlak tizler). Link kapalıyken her bant tek başına hareket eder – tek bir frekansın küçük düzeltmeleri için. Düğme yalnızca sürükleme biçimini değiştirir; kendisi hiçbir şeyi kaydırmaz, Load ve Reset her zaman tam ayarı verir.</p>
+  <p class="tip">İpucu: bir sesi hızla bulmak için Link'i açın, sonra kapatıp tek tek bantları ince ayarlayın.</p>
+  <h3>Araçta ekolayzer ayarları (Android Auto) <span class="ao">Android only</span></h3>
+  <p>Android Auto'da istasyonların yanında bir <b>Presets EQU</b> sekmesi vardır. Save EQ ile kaydedilen ayarları gösterir – başka bir şey değil. Birine dokunun, dinlediğinize uygulanır; müzik durmaz, böylece birbiri ardına deneyebilirsiniz. Bir ayar seçmek ekolayzeri de açar. Ekolayzer işlenmemiş sinyalin birkaç desibel altında çalıştığı için EQ Off'tan bir ayara geçiş biraz daha sessiz de duyulur – sesi bir adım açın veya eğriyi ▲ ile yükseltin.</p>
+  <p>Burada değiştirdiğinizi araçta görürsünüz, araçta seçtiğinizi de bu kaydırıcılarda – bu tek bir ayardır, iki değil.</p>
+  <p>Sekme, uygulamanın bu kurulumunun kaydettiği ayarları gösterir. Güncelleme hiçbir şeyi değiştirmez. Birinin size gönderdiği ya da önceki bir kurulumun klasörde bıraktığı bir ayar (güncelleme değil, sıfırdan kurulum) orada görünmez: Android, bir uygulamanın ortak bir klasörde kendisinin kaydetmediği dosyaları okumasına izin vermez. Kaybolmadılar: dosyayı Load EQ ile açın ve Save EQ ile yeniden kaydedin – o andan itibaren araçta görünür.</p>
+  <p class="tip">İpucu: her sorunlu kaynak için (zayıf bir AAC yayını veya araçtaki hoparlörler) ayrı bir ayar kaydedin ve sekmede aralarında geçiş yapın.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="pls">
+  <h2>PLS sekmesi: çalma listelerini kaydetme, yükleme ve paylaşma</h2>
+  <p>İstasyon listenizi bir çalma listesi olarak kaydedin, geri yükleyin, dosyaları başkalarına gönderin veya listeyi temizleyip baştan başlayın.</p>
+  <p class="lead">Dosyaların yeri:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code> – çalma listeleri (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code> – ekolayzer ayarları (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code> – arka planlar (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: çalma listelerini ve ayarları Downloads/RadioAndroid/ içine kaydetmek için depolama izni gerekir. Sistem penceresi çıktığında Allow düğmesine dokunun; bu izin olmadan kaydetme ve yükleme çalışmaz.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Geçerli istasyon listesini <code>Downloads/RadioAndroid/PLS/</code> klasörüne kaydeder.</li>
+    <li>Bu adda bir dosya zaten varsa ada bir numara eklenir.</li>
+    <li>Addan sonra bir biçim seçersiniz ve tek bir dosya kaydedilir:
+      <ul>
+        <li><b>JSON</b> – yalnızca RadioAndroid ve RadioA için (Android, Windows, Linux). Favorileri ve kendi logolarınızı da taşır; üç sistem arasında her yönde çalışır. Yedek olarak veya listeyi başka bir telefona veya bilgisayara taşımak için kullanın. En yeni sürümler gerekir: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14 veya daha yenisi; eski sürümler logoları yüklemez.</li>
+        <li><b>PLS</b> – diğer uygulamalar ve oynatıcılar için. Ek bilgi içermez: yalnızca istasyon adları ve adresleri.</li>
+      </ul>
+    </li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Sistem dosya seçicisini açar – bir .json veya .pls dosyası seçin.</li>
+    <li>İçe aktarmadan sonra uygulama kendiliğinden Stations sekmesine geçer.</li>
+    <li>Tekrarlanan kayıtlar (aynı adres veya aynı ad) otomatik olarak kaldırılır.</li>
+    <li>Dosyada bir favori ya da kendi logonuzu taşıyan bir istasyon eksikse uygulama önce sorar. Favoriler ve logolar JSON dosyasından gelir; PLS dosyasında, zaten sahip olduğunuz istasyonlar kendilerininkini korur.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Seçiciyi <code>Downloads/RadioAndroid/PLS/</code> içinde açar – bir veya birkaç dosya seçin ve herhangi bir uygulamayla gönderin (Gmail, WhatsApp, Drive…).</li>
+    <li>Her dosya türü için aynı seçici – bir ekolayzer ayarı göndermek için EQ klasörüne, bir arka plan göndermek için Skins klasörüne gidin. Alıcı dosyayı uygun klasöre kaydeder ve uygulamada yükler.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b> – listedeki TÜM istasyonları siler (dikkat!).</p>
+  <h3>Desteklenen içe aktarma biçimleri</h3>
+  <ul>
+    <li><b>JSON</b> – yalnızca RadioAndroid biçimi; bu uygulamanın Android, Windows veya Linux sürümünden dışa aktarılır.</li>
+    <li><b>PLS</b> – standart biçim. Tüm http:// ve https:// adresleri içe aktarılır. Yerel dosyalar ve yerel ağ yolları atlanır.</li>
+  </ul>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: kayıtlı listelerden yeni bir çalma listesi</h2>
+  <p>PLS sekmesinde bulunur. Zaten kaydedilmiş çalma listelerindeki istasyonlardan yeni bir çalma listesi oluşturur – sıfırdan istasyon yaratmaz.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Seçiciyi açar (<code>Downloads/RadioAndroid/PLS/</code> içinde başlar). Bir veya birkaç .json ya da .pls çalma listesi seçin.</li>
+    <li>Tüm yayınlar tek bir listede birleşir. Adı tekrarlanan kayıtlar otomatik olarak kaldırılır.</li>
+  </ul>
+  <h3>☑ Yayın seçimi</h3>
+  <ul>
+    <li>Yeni çalma listesine girecek her yayının yanındaki kutuyu işaretleyin.</li>
+    <li><b>Select all</b> her şeyi bir seferde işaretler veya işareti kaldırır. Listenin üstündeki sayaç kaç tanesinin işaretli olduğunu gösterir.</li>
+  </ul>
+  <h3>↕ Sıralama</h3>
+  <ul>
+    <li>Bir yayını basılı tutun ve sağdaki ≡ tutamağından sürükleyin.</li>
+    <li>Liste hiçbir zaman kendiliğinden sıralanmaz – sırayı siz belirlersiniz ve yeni çalma listesi tam olarak öyle kaydedilir.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Dosya adını ve biçimi (PLS veya JSON) sorar, ardından yeni çalma listesini sizin sıranızla <code>Downloads/RadioAndroid/PLS/</code> içine kaydeder. JSON favorileri ve kendi logolarınızı saklar.</li>
+    <li><b>Yeni çalma listesi yalnızca kaydedilir, uygulamaya YÜKLENMEZ.</b> İçe aktarmak için PLS sekmesi → Load PLS kullanın.</li>
+  </ul>
+  <p class="tip">💡 Tarif: arkadaşlarınızdan Gmail, WhatsApp veya Drive ile çalma listeleri mi aldınız? .json / .pls dosyalarını telefona kaydedin, Load düğmesine dokunup hepsini birden seçin, beğendiğiniz istasyonları işaretleyin, sıralayın ve Create düğmesine dokunun – kendi birleşik çalma listeniz hazır.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="gorunum">
+  <h2><span class="mi">palette</span> Görünüm</h2>
+  <p>Görünümü birbirinden bağımsız birkaç yolla değiştirebilirsiniz – istediğiniz gibi birleştirin.</p>
+  <h3>Uygulama teması: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Sistem temasından bağımsız olarak sekmelerin ve üst çubuğun rengini belirler:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b> – beyaz çubuklar, koyu yazı.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b> – siyah çubuklar, turuncu yazı.</li>
+    <li><span class="mi">palette</span> <b>Auto</b> – çubuklar geçerli arka planın ortalama rengini alır ve üzerlerindeki her şey, hangisi daha iyi görünüyorsa beyaz veya siyah olur.</li>
+  </ul>
+  <h3>Oynatıcı stili: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b> – kapak ekranı doldurur; kartlar çubukların rengini alır ve ana turuncu eylem dışındaki her tuş, arka plana uyumlu arduvaz grisidir.</li>
+    <li><b>Vintage</b> – bir hi-fi seti: kare bir pencerede kapak, nokta matrisli istasyon adı, ibreli göstergeler ve metal tuşlar; uygulamanın geri kalanı da aynı stildedir.</li>
+  </ul>
+  <p class="lead">Kapağın yanındaki tuşlar (Vintage):</p>
+  <ul>
+    <li><b>EQ</b> – ekolayzer aç/kapat, lamba durumu gösterir.</li>
+    <li><b>EDIT</b> – ekolayzer sayfasını açar.</li>
+    <li><b>SILVER / BLACK</b> – kaplama; Modern arka planınızı ve temanızı geri getirir.</li>
+    <li><span class="ao">Android only</span> <b>DUCK</b> – lamba yanıyor: navigasyon yönlendirmeleri ve bildirimler sırasında radyonun sesi kısılır; lamba sönük: tam seviyede çalar. Telefon görüşmesi her zaman duraklatır, ardından devam eder. Settings → Sound içinde de vardır.</li>
+  </ul>
+  <p>Adın üstündeki lambalar istasyonun bildirdiklerini gösterir: biçim, bit hızı, STEREO, DIGITAL EQ ve favori için bir yıldız. Sönük bir lamba yalnızca istasyonun bunu bildirmediği anlamına gelir. İbreleri parlayan nokta sütunlarıyla değiştirmek ve geri dönmek için göstergenin üzerinde yana kaydırın. İkisi de görünümdür – sesi ölçmez. İstasyon listesinde çalan istasyon turkuaz renkte vurgulanır.</p>
+  <p class="tip">Küçük bir ekranda kapak penceresi küçülür veya gizlenir. Uygulama Modern stilde başlar.</p>
+  <h3>Arka plan (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 hazır arka plan ve tamamen size ait bir tane. Hemen değiştirmek için bir renk örneğine dokunun: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b> – RGB kaydırıcılarıyla kendi arka planınızı tasarlayın. Örneğe dokunduktan sonra üç kaydırıcı grubu görünür:</p>
+  <ul>
+    <li><b>Start colour</b> – degradenin sol üst köşesi.</li>
+    <li><b>End colour</b> – degradenin sağ alt köşesi.</li>
+    <li><b>Dots colour</b> – nokta deseninin rengi ve opaklığı.</li>
+  </ul>
+  <p class="tip">Her hareket hemen etkili olur – Uygula düğmesi olmadan – ve kendiliğinden kaydedilir. Kaydırıcıların altındaki önizleme çubuğuna dokunarak büyütebilirsiniz.</p>
+  <h3><span class="mi">save</span> Arka plan setleri: kaydetme, yükleme, paylaşma</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b> – renk kombinasyonunuza bir ad verin; Skins klasörüne kaydedilir.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b> – seçiciyi Skins klasöründe açar; hemen uygulamak için bir dosya seçin.</li>
+  </ul>
+  <p>VU göstergesinin modunu ve rengini, kapak opaklığını, Track covers anahtarını ve Dark/Light temasını eklemek için kaydetmeden önce <b>„Also save VU meter, cover art &amp; theme”</b> seçeneğini işaretleyin. Seti yüklemek o zaman her şeyi geri getirir. İşaretlenmezse set yalnızca arka plan renklerini değiştirir.</p>
+  <p class="tip">⚠️ Yanlış bir dosyayı yüklemek (bir ekolayzer ayarı, çalma listesi veya başka bir JSON) güvenlidir – uygulama onu kontrol eder ve hiçbir şeyi değiştirmeden bir hata gösterir.</p>
+  <p class="lead">7 arka plan × 5 VU modu × 9 VU rengi = 315 kombinasyon, artı istediğiniz kadar kendi degradeniz. Her şey kendiliğinden kaydedilir.</p>
+  <p class="tip">💡 İpucu: koyu arka planlarda (Black, Purple, Ocean) en iyi kontrastı White VU rengi verir; Brown arka planı Rainbow şemasıyla iyi uyum sağlar.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> VU göstergesi</h2>
+  <h3>Görüntüleme modu (göstergeyi sola / sağa kaydırın)</h3>
+  <ul>
+    <li>▬▬ Yatay çubuklar – beş bant.</li>
+    <li>▮▮ Dikey çubuklar – spektrum analizöründeki gibi sütunlar.</li>
+    <li>〜 Osiloskop – akan eğriler.</li>
+    <li>░░ LED cetveli – nokta matrisli seviye göstergesi.</li>
+    <li>▀▀ LED pankartı – tüm genişlik boyunca kayan bir şerit.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="Modern oynatıcıda VU göstergesi stilleri" loading="lazy"/></figure>
+  <p>Bu 5 stil Modern oynatıcıya aittir. Vintage'in camın arkasında kendi iki göstergesi vardır – sapan ibreler veya on parlayan nokta sütunu – ve göstergenin üzerinde kaydırmak aralarında geçiş yapar. Her stil kendi seçimini hatırlar.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="Vintage oynatıcının VU göstergesi" loading="lazy"/></figure>
+  <p class="tip">Vintage'de göstergeye dokunmak hiçbir şeyi değiştirmez – rengi ekranın kendi parıltısıdır.</p>
+  <p class="tip">Gösterge, çalmaya eşlik eden bir animasyondur – istasyonun çaldığını gösterir, sesi ölçmez.</p>
+  <p>VU göstergesini ayarlardan tamamen gizleyebilirsiniz (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). İstasyon çalarken ekranda sürekli hareket eden tek şeydir. Kapatıldığında uygulama her iki stilde de yaklaşık üçte bir daha az işlemci zamanı kullanır – eski veya zayıf bir telefonda ya da pille uzun bir yolculukta işe yarar. Ses değişmez.</p>
+  <h3>Gösterge renkleri (değiştirmek için göstergeye dokunun)</h3>
+  <p>9 palet: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="kapaklar">
+  <h2>🖼 Kapaklar: istasyon logosu ve albüm kapağı</h2>
+  <p>RadioAndroid kapakları kendisi bulur ve gösterir – hiçbir ayar gerekmeden.</p>
+  <ul>
+    <li><b>İstasyon logosu</b> – bir istasyon başladığında uygulama logosunu web'de arar (Radio Browser ve RadioTunes kataloğu) ve istasyon adına uyanı gösterir. Adın tam olması gerekmez ama tanınabilir olmalıdır.</li>
+    <li><b>Albüm kapağı</b> – yayın „Sanatçı - Başlık” bildirdiğinde uygulama şarkının kapağını iTunes ve Deezer kataloglarında arar ve her şarkı değişiminde değiştirir. Bu verileri gönderen her istasyonla çalışır. Kapak, şarkının ilk çıktığı albümden gelir – önce orijinal albüm, derlemeler ve yeniden basımlar en sonda.</li>
+  </ul>
+  <p><b>Müziğe uymayan kapaklar</b> – kapak sanatçı ve başlığa göre aranır, bu yüzden başlığa program adı veya reklam yazan bir istasyon alakasız bir resim alabilir. Ayarlarda (⚙) <b>Track covers</b> seçeneğini kapatın: o zaman ekranda istasyon logosu, logo yoksa radyo resmi kalır.</p>
+  <p><b>Logosuz mu tercih edersiniz?</b> Ayarlarda <b>Station logos</b> seçeneğini kapatın: uygulama istasyon logolarını aramayı bırakır ve onların yerine RadioAndroid resmini gösterir. Track covers açıkken şarkı kapağı bulunduğunda yine görünür.</p>
+  <p>Logo eksik mi ya da bulanık mı? <a href="#logo">Kendi istasyon logonuzu</a> yükleyin.</p>
+  <p><b>Resim çok mu parlak?</b> Settings (⚙) → <b>Cover Art Opacity</b> onu karartır. Modern ve Vintage her biri kendi seviyesini hatırlar.</p>
+  <p class="tip">Kapakları Radio sayfasında, bildirimde, Bluetooth cihazlarında ve Android Auto'da görürsünüz – Track covers ve Station logos anahtarları her yerde çalışır.</p>
+  <p class="tip">RadioTunes istasyonları için en kolayı, RadioTunes'tan favori listenizi .pls dosyası olarak indirip Load PLS ile yüklemektir – adlar zaten doğru biçimde gelir. Elle: „RadioTunes - ” ve tam kanal adı (ör. „RadioTunes - Smooth Jazz”).</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="logo">
+  <h2><span class="mi">image</span> Kendi istasyon logonuz</h2>
+  <p class="lead">Bu isteğe bağlıdır: uygulama istasyon logolarını kendisi arar. Kendi logonuz, logo eksik ya da bulanık olduğunda işe yarar.</p>
+  <p>Her istasyona kendi resminizi koyabilirsiniz. Şu sürümlerden itibaren: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14.</p>
+  <div class="shots two">
+    <figure><a href="../img/help_logo_1_icon.jpg"><img src="../img/help_logo_1_icon.jpg" width="884" height="680" alt="Stations sekmesinde yıldız ile kalem arasındaki resim simgesine tıklayın" loading="lazy"/></a><figcaption><b class="step">Adım 1</b><br/><span class="n">1</span> <b>Stations</b> sekmesinde yıldız <span class="mi">star</span> ile kalem <span class="mi">edit</span> arasındaki resim simgesine <span class="mi">image</span> tıklayın</figcaption></figure>
+    <figure><a href="../img/help_logo_2_save.jpg"><img src="../img/help_logo_2_save.jpg" width="884" height="680" alt="Load image düğmesine tıklayıp bir resim seçin. İki önizleme, resmin oynatıcıda ve kutucukta nasıl görüneceğini gösterir. Save logo düğmesine tıklayın" loading="lazy"/></a><figcaption><b class="step">Adım 2</b><br/><span class="n">2</span> <b>Load image</b> düğmesine tıklayıp bir resim seçin. İki önizleme, resmin oynatıcıda ve kutucukta nasıl görüneceğini gösterir.<br/><span class="n">3</span> <b>Save logo</b> düğmesine tıklayın</figcaption></figure>
+  </div>
+  <ul>
+    <li>Resim kutucuğun tamamını doldurur, bu yüzden en iyisi kare resimdir: geniş resmin yanları kesilir, dikey fotoğraflar kabul edilmez. JPG, PNG, WebP, BMP ve GIF dosyaları kullanılabilir.</li>
+    <li>Logo istasyon listesinde, oynatıcıda ve mini oynatıcıda görünür. Ayarlarda <b>Station logos</b> kapalıysa kendi logolarınız da oynatıcıda gizlenir; listede kalır.</li>
+    <li><span class="ao">Android only</span> Kendi logonuz bildirimde, arabada ve televizyonda da görünür.</li>
+    <li><b>Default logo</b>, ardından <b>Save logo</b>, uygulamanın kendi bulduğu logoyu geri getirir.</li>
+    <li>Uygulama kendi kopyasını saklar, bu yüzden özgün resmi silebilirsiniz. Bir istasyonu silerseniz, 30 gün içinde o istasyonu içeren bir liste yüklediğinizde logosu geri gelir.</li>
+    <li>Logolarınızı başka bir telefona veya bilgisayara taşımak için listeyi <b>JSON</b> olarak kaydedin (<a href="#pls">Save PLS</a>). RadioAndroid ile Windows ve Linux için RadioA, dosyayı logolarınız ve favorilerinizle birlikte açar. PLS biçimi logoları taşımaz.</li>
+  </ul>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="arka-plan">
+  <h2>Arka planda çalma</h2>
+  <p>Radyo arka planda çalmaya devam eder. Şunları yapabilirsiniz:</p>
+  <ul>
+    <li>dinlerken başka uygulamalara geçmek,</li>
+    <li>ekranı kapatıp dinlemeye devam etmek,</li>
+    <li>çalmayı bildirim panelinden kontrol etmek,</li>
+    <li>doğrudan radyoya dönmek için bildirime veya hızlı ayarlardaki medya kartına dokunmak – uygulama kapalı olsa ve ekranda başka bir oynatıcı olsa bile RadioAndroid'i açar.</li>
+  </ul>
+  <h3>Pencereyi kapatmak radyoyu durdurmaz</h3>
+  <p>Bu bilerek yapılmıştır: ekrandan çıkmak veya Geri düğmesi uygulamayı yalnızca kenara koyar – müzik, bir müzik çalarda olduğu gibi çalmaya devam eder. Radyoyu cepte, araçta ve ekran kapalıyken hayatta tutan da tam olarak budur.</p>
+  <p>Çalmayı nasıl bitirirsiniz:</p>
+  <ul>
+    <li>Uygulamada <b>Stop</b> düğmesine basın – kırmızı kare. Oturumu bitiren ve uygulamanın kapanmasına izin veren tek düğme budur.</li>
+    <li>Araçta: araç radyosundan veya Android Auto'dan Stop komutu aynısını yapar.</li>
+    <li>Kilit ekranından, bildirimden veya kulaklık düğmesiyle duraklatabilirsiniz: ses durur, bir basış onu geri getirir.</li>
+  </ul>
+  <p>Uygulamayı son uygulamalar listesinden kaydırarak kaldırmak çalmayı bitirmez – radyo bilerek çalmaya devam eder. Stop kullanın.</p>
+  <h3>Radyo kendiliğinden susarsa <span class="ao">Android only</span></h3>
+  <p>Bazı telefonlar, tabletler ve araç radyolarının arka plandaki uygulamaları uyutan kendi pil tasarrufu veya bellek temizleyicisi vardır – radyo bu durumda Stop'a basmamış olsanız bile ekran kapalıyken bir süre sonra susabilir.</p>
+  <ul>
+    <li>Telefon ayarlarında Uygulamalar → RadioAndroid → Pil'i açın ve „Kısıtlanmamış” seçeneğini seçin (ad üreticiye göre değişir).</li>
+    <li>Cihazda korunan uygulamalar veya otomatik başlatma listesi varsa RadioAndroid'i ekleyin.</li>
+    <li>Telefon izin veriyorsa son uygulamalar listesinde RadioAndroid kartını kilitleyin (genellikle bir kilit simgesi veya uzun basma).</li>
+  </ul>
+  <p class="tip">İpucu: ayrı bir Çıkış düğmesi yoktur. Android'de Stop ile tamamen aynı şeyi yapardı.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Bluetooth cihazları <span class="ao">Android only</span></h2>
+  <p class="lead">Tam Bluetooth desteği – kulaklıklar, hoparlörler, araç radyoları ve yerleşik Bluetooth'lu hi-fi setleri ve amfiler.</p>
+  <ul>
+    <li>Herhangi bir Bluetooth cihazına ses.</li>
+    <li>Kontrol düğmeleri (Play / Next / Prev / Stop / ses).</li>
+    <li>Cihazın ekranında istasyon adı ve kapak.</li>
+    <li>Hi-fi setinin veya amfinin uzaktan kumandası da çalışır: çalma ve atlama düğmeleri istasyonları başlatır, durdurur ve değiştirir.</li>
+    <li>Cihazın bağlantısı kesildiğinde radyo, telefonun hoparlöründen yüksek sesle çalmaya devam etmek yerine duraklar – devam etmek için Play'e basın.</li>
+  </ul>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto ve araç modu <span class="ao">Android only</span></h2>
+  <p class="lead">Android Auto ile tam entegrasyon – araçta eller serbest ve dikkat dağıtmayan radyo.</p>
+  <p>Android Auto'nun çalışması için uygulamada en az bir istasyon olmalıdır. Bir istasyon eklemek, silmek veya yüklemek Android Auto'yu yeniden başlatmadan kendiliğinden yeniler.</p>
+  <p class="lead">Araç ekranında ve direksiyonda şunları yapabilirsiniz:</p>
+  <ul>
+    <li>tam istasyon listesine göz atmak ve çalması için herhangi birine dokunmak,</li>
+    <li>Play / Pause / Stop ve sonraki / önceki istasyonu kullanmak,</li>
+    <li>istasyon adını ve kapağı görmek,</li>
+    <li>yayın bildirdiğinde şarkıyı ve sanatçıyı görmek,</li>
+    <li>çalma düğmelerinin yanında (Android 13 ve sonrası) iki düğme kullanmak: kaydırıcılar, ekolayzer sayfasındaki On/Off gibi ekolayzeri açar veya kapatır (gri = kapalı). Kapalıyken uygulamanın dokunmadığı temiz ses verir – aracın kendi ekolayzeri varsa doğru seçimdir. Yıldız çalan istasyonu favorilere ekler veya çıkarır; çıkarmak müziği durdurmaz. Telefon hemen eşitlenir. İki düğme yalnızca Android Auto bağlıyken görünür,</li>
+    <li>sesle aramak – arama simgesine dokunun ve adı veya bir kısmını söyleyin (aşağıya bakın).</li>
+  </ul>
+  <p>Araçta favoriler – <span class="mi">star</span> filtresi açıkken araç da yalnızca favorileri gösterir ve aralarında geçiş yapar.</p>
+  <h3>Araçta ekolayzer ayarları</h3>
+  <p>İstasyonların sesi farklıdır, bu yüzden biri için iyi olan eğri bir sonrakine uymayabilir. Android Auto'da istasyonların yanında bir <b>Presets EQU</b> sekmesi vardır: Save EQ ile kaydedilmiş bir ayarı seçin, telefona uzanmadan uygulanır. Müzik çalmaya devam eder, böylece birbiri ardına deneyebilirsiniz. Yalnızca sizin kaydettiğiniz ayarlar görünür – uygulamanın kendi ayarları yoktur; kaydedilmiş ayar yoksa sekme bu bilgiyi içeren tek bir satır gösterir.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="ses">
+  <h2>Sesle istasyon arama <span class="ao">Android only</span></h2>
+  <p class="lead">Yazmadan istasyona ulaşmanın iki yolu: uygulamadaki arama alanı ve asistan. Hareket halindeki araçta doğru olan arama alanıdır.</p>
+  <h3>Araçta – arama alanı</h3>
+  <p>Araç ekranında RadioAndroid'i açın ve arama simgesine dokunun. Sürüş sırasında araç radyosu yazmaya izin vermez, bu yüzden mikrofonu önerir – bu bir kısıtlama değil, giriş yoludur.</p>
+  <p>Yalnızca adı veya bir parçasını söyleyin. Uygulama adı olmadan, „çal” demeden – zaten RadioAndroid'in içindesiniz.</p>
+  <p class="say">„Caroline”   „Top Hits”   „Blue”</p>
+  <ul>
+    <li>Eşleşen her şey istasyon kutucukları olarak gelir, en iyi eşleşme başta – birine dokunun ve çalar.</li>
+    <li>Birkaç sonuç burada normaldir ve yardımcıdır; daraltmak için adın daha fazlasını söyleyin.</li>
+    <li>Boş bir arama tüm istasyon listesini gösterir.</li>
+  </ul>
+  <h3>Asistan (Google Asistan / Gemini)</h3>
+  <p>Uygulama zaten çalarken ve ekrana hiç bakmak istemediğinizde işe yarar. Bir koşulu ve sabit bir biçimi vardır.</p>
+  <p>Sesiniz RadioAndroid'i sizin yerinize başlatmaz. Uygulamayı kendiniz açın – araç ekranında veya telefonda – ve ancak ondan sonra bir istasyon isteyin. Uygulama kapalıyken asistan kendisi yanıt verir ve istek asla istasyon listenize ulaşmaz.</p>
+  <p class="lead">Şöyle söyleyin:</p>
+  <p class="say">„RadioAndroid'de Groove Salad çal”</p>
+  <p>Burada önemli olan uygulamanın adıdır – asistana, kendisi yanıt vermek yerine isteği RadioAndroid'e iletmesini söyleyen odur. Bu, uygulama adının yalnızca engel olduğu arama alanının tam tersidir.</p>
+  <p class="tip">„İstasyon” kelimesinden kaçının – birçok araç ekranında asistan o zaman Haritalar'ı açar ve benzin istasyonu arar. Bir müzik çalara konuşur gibi konuşun: „çal”, „aç”, „şarkıyı çal”.</p>
+  <h3>İkisinin de anladıkları</h3>
+  <ul>
+    <li>Dolgu kelimeleri yok sayılır – „radyo”, „şarkı”, „parça”, „çal” vb.</li>
+    <li>Aksanlar ve küçük hatalar affedilir – „groov salat” yine de Groove Salad'ı bulur.</li>
+    <li>Adın bir kısmı yeterlidir – genellikle üç kelimeden biri.</li>
+    <li>Ad olmadan „müzik çal” en son dinlenen istasyonu sürdürür.</li>
+    <li>Play, Duraklat, Sonraki ve Önceki kendi başlarına çalışır ve uygulama adına ihtiyaç duymaz.</li>
+  </ul>
+  <h3>Farkları</h3>
+  <p>Arama alanı belirsiz olabilir: eşleşen tüm istasyonları gösterir ve seçmenize izin verir. Asistan olamaz – birini seçip başlatmak zorundadır, bu yüzden istasyonlarınızdan ikisi eşit derecede iyi eşleşirse bilerek hiçbirini başlatmaz. Sürüş sırasında yanlış istasyon hiç olmamasından kötüdür. Adın daha fazlasını söyleyin veya arama alanını kullanın. Her durumda hiçbir şeyle eşleşmeyen bir komut çalanı asla kesmez.</p>
+  <p class="tip">Not: ikisi de araçta (Android Auto) RadioAndroid açıkken çalışır. Uygulamayı başlatması gereken komutlar – uygulama kapalıyken „RadioAndroid'de Groove Salad'ı aç” – hiçbir şey yapmaz. Telefonda Gemini en iyi ihtimalle istasyon adını iletmeden RadioAndroid'i açar; orada Stations ekranındaki arama simgesini kullanın. Her iki kısıtlama da Google tarafındadır ve uygulama bunları düzeltemez.</p>
+  <p class="tip">İpucu: istasyonlara yüksek sesle söylediğiniz gibi ad verin. Sembollerle dolu bir adı sesle yakalamak daha zordur.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="tv">
+  <h2>Chromecast ile televizyon <span class="ao">Android only</span></h2>
+  <p>Televizyon, tıpkı bir Bluetooth hoparlör gibi ses çıkışı olarak çalışır. Telefonda Chromecast'i ses çıkışı olarak seçin – bildirim panelindeki oynatıcı kartının çıkış düğmesiyle. Televizyon o zaman radyoyu çalar ve istasyon logosunu, istasyon adını, şarkıyı ve albüm kapağını gösterir.</p>
+  <p>Uygulama televizyona kurulmaz – oynatıcı telefon olarak kalır, bu yüzden istasyonları telefonda değiştirir ve radyoyu telefonda durdurursunuz.</p>
+  <p class="tip">İpucu: telefonu ve Chromecast'i aynı Wi-Fi ağında tutun.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="baglanti">
+  <h2>Yayın koruması ve yeniden bağlanma</h2>
+  <p class="lead">Kesintiler uygulamadan değil bağlantıdan kaynaklanır – ve her seferinde Play'e basmak zorunda kalmamalısınız. Bu yüzden basmanız gerekmez.</p>
+  <p>Bir yayın, hiçbir uygulamanın etkileyemeyeceği nedenlerle kesilebilir: sürüş sırasında çekim düşer, Wi-Fi geçiş yapar, istasyonun sunucusu takılır. O zaman RadioAndroid kendiliğinden yeniden bağlanır ve çalma neredeyse anında geri gelir – kapatılacak bir mesaj ve basılacak bir düğme olmadan.</p>
+  <p class="lead">Bilinmesi iyi olan iki durum:</p>
+  <ul>
+    <li><span class="ao">Android only</span> Wi-Fi bağlı ama hiçbir şey iletmiyorsa – menzilinden çıktığınız bir erişim noktası – uygulama çalmayı mobil veriye taşır ve „Playing via mobile data” gösterir. Bu veri paketinizi kullanır ve Wi-Fi yeniden çalışınca uygulama kendiliğinden ona döner. Wi-Fi tamamen kaybolursa mesaj kaybolur ve çalma mobil veride kalır.</li>
+    <li>Kısa bir kesinti – Wi-Fi geçişi, bir anlık çekim kaybı – genellikle duyulmaz: radyo zaten indirdiğinden çalmaya devam eder. Bağlantı geri gelmezse çalma duraklar ve bekler. 3 dakika içinde yeniden çevrimiçi olursanız kendiliğinden başlar. Beklerken Play tuşu Stop gösterir: beklemeyi bırakmak için ona dokunun. Bu arada istasyon değiştirirseniz ağ geri geldiğinde yenisi çalar.</li>
+  </ul>
+  <p>Sonsuz denemeler yalnızca pili bitirirdi, bu yüzden uygulama sonunda vazgeçer ve hangi durum olduğunu söyler. İstasyon hâlâ ulaşılamıyor: „Lost connection to this station — pick another from the list, or press &lt; or &gt;.” 3 dakika boyunca ağ yok: „No internet connection — playback stopped.” – yeniden çevrimiçi olduğunuzda Play'e basın.</p>
+  <p class="lead">Uygulamanın ne yaptığını ekrana bakmadan, kulakla anlarsınız – kulaklıkta, araçta veya telefonun hoparlöründen, radyonun ses düzeyinde:</p>
+  <ul>
+    <li>Kısa bir „please wait, connecting” anonsuyla sakin müzik: uygulama hâlâ istasyonu geri almaya çalışıyor veya ağı bekliyor. Birkaç saniyede geçen bir kesinti sessizdir.</li>
+    <li>Radyo: geri geldi. İstasyon yeniden çalar çalmaz müzik kesilir.</li>
+    <li>„connection failed” diyen bir ses: uygulama vazgeçti ve Play'i bekliyor.</li>
+  </ul>
+  <p>Müzik bir telefon görüşmesi sırasında asla çalmaz ve Stop veya Pause'a basıldığında ya da kulaklık çıkarıldığında hemen susar.</p>
+  <p class="tip">İpucu: bir istasyon sürekli başarısız olurken diğerleri iyi çalıyorsa sorun bağlantınızda değil, o istasyonun sunucusundadır. Farkı en hızlı başka bir istasyonu açarak anlarsınız.</p>
+  <p class="tip">İpucu: VPN (örneğin Tailscale) mi kullanıyorsunuz? Mobil veride VPN istasyon adreslerini bulmayı bırakabilir ve o zaman ağ çalışmasına rağmen hepsi birden başarısız olur. VPN'i veya kendi DNS seçeneğini kapatın, radyo hemen bağlanır.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="yasal">
+  <h2>Yasal bilgi</h2>
+  <p class="lead">RadioAndroid bir internet radyosu yayın oynatıcısıdır. Hiçbir ses içeriğini depolamaz, paylaşmaz veya yeniden yayınlamaz.</p>
+  <p>İstasyonları herkese açık bir yayın adresi girerek kendiniz eklersiniz. Bunu yaparak onları dinleme hakkınız olduğunu ve her işletmecinin koşullarına uyduğunuzu onaylarsınız. Her yayının hakları işletmecisine veya lisans verenlerine aittir.</p>
+  <p>Uygulama yalnızca SomaFM ve Radio France örnek istasyonlarını içerir. Onları istediğiniz zaman silebilirsiniz.</p>
+  <p>Uygulama „olduğu gibi” sunulur. Üçüncü tarafların yayınlarından sorumlu değiliz.</p>
+  <h3>Sevgili kullanıcı</h3>
+  <p>RadioAndroid bir araçtır. Onu nasıl kullanacağınız yalnızca size bağlıdır. Sizin katkınız olmadan her şeyi hazır sunan bir uygulama değildir – biraz çaba ister, ama dinleme hakkınız olan her istasyonu ekleyebilirsiniz. Uygulama, istasyonun o anda yayın yapıp yapmadığı dışında hiçbir kısıtlama koymaz. Uygulamanın güvenilir çalışması için elimden geleni yapıyorum. İyi eğlenceler. Bol şans.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="hakkinda">
+  <h2>Uygulama hakkında</h2>
+  <p class="lead">RadioAndroid</p>
+  <p>Yazar: Tomasz Masłowski (tmfgroup), 2026.</p>
+  <p><i>Bu kişisel projeyi herkese açık bir sürüme taşımaya yardım eden 12 test kullanıcısına, özellikle Ian Davidson, Rudolf K. ve Nikos Skiadas'a özel teşekkürler.</i></p>
+  <p>Destek: <a href="../../index.html">proje sitesi</a> – ayrıca hemen aşağıdaki „RadioAndroid'i destekleyin” bölümüne bakın. Kurulu sürümü uygulama, yardımın About bölümünde gösterir.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="destek">
+  <h2>RadioAndroid'i destekleyin</h2>
+  <p class="lead">Bu, tek bir kişinin kişisel projesidir. Şirket yok, sponsor yok, reklam yok.</p>
+  <p>RadioAndroid boş zamanımda ve kendi paramla geliştiriliyor – geliştirici hesabı, test cihazları, çalışma saatleri. Uygulamanın tüm özellikleri herkese açıktır: her istasyon, ekolayzer, çalma listeleri, arka planlar, Android Auto. Ücretli sürüm yok ve hiçbir şey kilitli değil.</p>
+  <p class="lead">Yardım etmek isterseniz</p>
+  <ul>
+    <li>Üst çubuktaki fincana <span class="mi">local_cafe</span> dokunun. O sayfada bağış için iki bağlantı vardır; ikisi de normal tarayıcıda açılır.</li>
+  </ul>
+  <p class="tip">Bağış tamamen gönüllüdür ve uygulamada hiçbir şeyi değiştirmez. Özellik açmaz ve avantaj sağlamaz – destekleyenler ve diğer herkes tamamen aynı RadioAndroid'i kullanır.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+
+<section id="teknik">
+  <h2>Teknik ve uyumluluk</h2>
+  <p>Uygulama C# ile .NET MAUI kullanılarak, .NET 10 üzerinde yazılmıştır.</p>
+  <h3>Hibrit mod – iki ses motoru <span class="ao">Android only</span></h3>
+  <p>Uygulama iki motorla çalar ve her istasyon için doğru olanı kendisi seçer:</p>
+  <ul>
+    <li><b>VLC</b> – LibVLC (LGPL lisansı). İstasyonların çoğunu çalar.</li>
+    <li><b>EXO</b> – ExoPlayer / AndroidX Media3 (Apache 2.0 lisansı). HLS (.m3u8) istasyonlarını çalar.</li>
+  </ul>
+  <p>Ekolayzer ve ayarlarınız ikisinde de tamamen aynı çalışır – hiçbir şey ayarlamanız gerekmez.</p>
+  <p>Android 8 ve sonrasını (API 26+) destekler, Android 17'ye kadar test edilmiştir.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – Windows bilgisayarlar için aynı radyo, Microsoft Store'da.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – Linux bilgisayarlar için aynı radyo, .deb paketi olarak (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>İkisi hakkında daha fazlası <a href="../../index.html">RadioAndroid sitesinde</a>. Açık kaynak bileşenlerin lisansları: bkz. <a href="#lisanslar">Lisanslar</a>.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+<section id="lisanslar">
+  <h2>Lisanslar</h2>
+  <p class="tip">Bilgilendirme amaçlı çeviri. Şüphe halinde uygulamadaki İngilizce metin geçerlidir (yardım → Licenses).</p>
+  <h3>RadioAndroid (bu uygulama)</h3>
+  <p class="lead">Copyright © 2026 Tomasz Masłowski. Tüm hakları saklıdır.</p>
+  <p>RadioAndroid kişisel, ticari olmayan amaçlarla ücretsiz olarak indirilebilir ve kullanılabilir. Uygulamayı satamaz, kiralayamaz, dağıtamaz veya yeniden yayınlayamazsınız; ayrıca kaynak koda dönüştüremez, tersine mühendislik uygulayamaz veya değiştiremezsiniz – birlikte gelen açık kaynak bileşenlerin lisanslarının açıkça izin verdiği ölçü dışında (özellikle LGPL-2.1, LibVLC kitaplığında hata ayıklamak ve onu değiştirmek için gereken tersine mühendislik ve değişikliklere izin verir). Uygulama herhangi bir garanti olmaksızın „olduğu gibi” sunulur. Bu lisans uygulamanın kendisi için geçerlidir; kullandığı açık kaynak bileşenler aşağıda listelenen kendi lisanslarını korur.</p>
+  <h3>Açık kaynak bileşenler</h3>
+  <ul>
+    <li><b>LibVLC 3.7.0-beta ve LibVLCSharp 3.10.2</b> — GNU Lesser General Public License v2.1 veya sonrası (LGPL-2.1-or-later). Copyright © VideoLAN. VideoLAN'ın resmi, değiştirilmemiş derlemeleri. Kaynak kod: <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a></li>
+    <li><b>AndroidX Media3 / ExoPlayer 1.11.1</b> — Apache License 2.0. Copyright © The Android Open Source Project. Kaynak kod: <a href="https://github.com/androidx/media">github.com/androidx/media</a></li>
+    <li><b>Material Icons</b> — Apache License 2.0. Copyright © Google LLC. Çubuklardaki ve istasyon listesindeki simgeler. Kaynak: <a href="https://github.com/google/material-design-icons">github.com/google/material-design-icons</a></li>
+    <li><b>.NET MAUI 10.0.130 ve Microsoft.Extensions.*</b> — MIT License. Copyright © Microsoft Corporation ve .NET Foundation. Kaynak kod: <a href="https://github.com/dotnet/maui">github.com/dotnet/maui</a></li>
+    <li><b>CommunityToolkit.Maui 16.0.0</b> — MIT License. Copyright © .NET Foundation and Contributors. Kaynak kod: <a href="https://github.com/CommunityToolkit/Maui">github.com/CommunityToolkit/Maui</a></li>
+    <li><b>Xamarin.AndroidX.* bağlama kitaplıkları</b> (Media3 ve Media dahil) — bağlamalar için MIT License (Copyright © Microsoft), sarmalanan AndroidX kitaplıkları için Apache License 2.0 (Copyright © The Android Open Source Project). Kaynak kod: <a href="https://github.com/dotnet/android-libraries">github.com/dotnet/android-libraries</a></li>
+    <li><b>Doto yazı tipi</b> — SIL Open Font License 1.1. Copyright © 2024 The Doto Project Authors. Vintage stilinin nokta matrisli harfleri; Latin karakterlerle sınırlı tek bir sabit kesim olarak eklenmiştir. Kaynak: <a href="https://github.com/oliverlalan/Doto">github.com/oliverlalan/Doto</a></li>
+  </ul>
+  <p class="tip">Tüm açık kaynak kitaplıklar değiştirilmeden, dağıtıldıkları biçimde kullanılır ve dinamik olarak bağlanır. Kaynak kodları değiştirilmemiştir. Tek istisna Doto yazı tipidir: lisansının izin verdiği şekilde kırpılmış bir kopya (tek kesim, yalnızca Latin karakterler) olarak eklenmiştir.</p>
+  <h3>Ticari markalar ve atıf</h3>
+  <p class="tip">VLC, LibVLC ve VideoLAN, VideoLAN kuruluşunun ticari markalarıdır. ExoPlayer, Media3 ve Android, Google LLC'nin ticari markalarıdır. RadioAndroid bağımsız bir uygulamadır ve VideoLAN veya Google ile bağlantılı değildir, onlar tarafından desteklenmez ya da onaylanmaz. Yukarıda adı geçen motor adları, bu kitaplıkların LGPL-2.1 ve Apache-2.0 lisanslarının gerektirdiği bilgilendirici atıftır – yazılımın ve kaynak kodunun indirilebildiği resmi proje sitelerine düz metin bağlantıları olarak. Reklam veya onay işareti değildir ve hiçbir üçüncü taraf logosu kullanılmaz.</p>
+  <a class="top" href="#icindekiler">⤴ İçindekiler</a>
+</section>
+</main>
+
+<footer>
+  RadioAndroid'i kullandığınız için teşekkürler · <a href="../../index.html">RadioAndroid</a> · Yazar: Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>

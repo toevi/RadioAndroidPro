@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RadioAndroid — Uživatelská příručka (čeština)</title>
+<meta name="description" content="Uživatelská příručka RadioAndroid pro Android v češtině: přidávání stanic, ekvalizér, playlisty PLS, Android Auto, Bluetooth a opětovné připojení."/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="../help.css?v=3"/>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../../index.html">Radio<em>Android</em></a>
+  <div class="langs" aria-label="Jazyk">
+    <a href="../es/index.html">ES</a><a href="../de/index.html">DE</a><a href="../pt-br/index.html">PT</a><a href="../it/index.html">IT</a><a href="../fr/index.html">FR</a><a href="../pl/index.html">PL</a><a href="../nl/index.html">NL</a><a href="../tr/index.html">TR</a><span class="on">CS</span><a href="../hr/index.html">HR</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Radio<em>Android</em> — Uživatelská příručka</h1>
+  <p>Vše, co umí aplikace pro internetové rádio na Androidu, Windows a Linuxu, krok za krokem.</p>
+  <div class="note">Přeloženo z angličtiny. Aplikace je v angličtině, proto jsou názvy tlačítek uvedeny tak, jak je vidíte na obrazovce (například <b>Find Stations</b> nebo <b>Save Station</b>). Příručka platí pro Android, Windows i Linux. Co má značku <span class="ao">Android only</span>, funguje jen na Androidu. Na počítači jsou soubory ve složce <code>Documents/RadioA</code>, zavření okna schová hrající rádio do oznamovací oblasti a klávesové zkratky popisuje nápověda v aplikaci (F1).</div>
+</header>
+
+<main>
+<div class="toc" id="obsah">
+  <h2>Obsah</h2>
+  <h3>STANICE</h3>
+  <a href="#vitejte">• Vítejte</a>
+  <a href="#pridavani">• Přidávání stanic</a>
+  <a href="#adresa">• Adresa streamu: co funguje</a>
+  <a href="#sprava">• Správa stanic (editor)</a>
+  <a href="#seznam">• Tlačítka seznamu stanic</a>
+  <a href="#prehravac">• Ovládání přehrávače</a>
+  <a href="#casovac">• Časovač vypnutí</a>
+  <h3>ZVUK A PLAYLISTY</h3>
+  <a href="#ekvalizer">• 10pásmový ekvalizér</a>
+  <a href="#pls">• PLS: uložení, načtení a sdílení</a>
+  <a href="#reconstructor">• Reconstructor PLS</a>
+  <h3>VZHLED</h3>
+  <a href="#vzhled">• Pozadí, motiv a styl přehrávače</a>
+  <a href="#vu">• VU metr</a>
+  <a href="#obaly">• Obaly (logo a album)</a>
+  <a href="#logo">• Vlastní logo stanice</a>
+  <h3>KDE RÁDIO HRAJE</h3>
+  <a href="#pozadi">• Přehrávání na pozadí</a>
+  <a href="#bluetooth">• Bluetooth <span class="ao">Android only</span></a>
+  <a href="#android-auto">• Android Auto a režim auta <span class="ao">Android only</span></a>
+  <a href="#hlas">• Hledání stanic hlasem <span class="ao">Android only</span></a>
+  <a href="#tv">• Televize (Chromecast) <span class="ao">Android only</span></a>
+  <h3>DALŠÍ</h3>
+  <a href="#pripojeni">• Ochrana streamu a opětovné připojení</a>
+  <a href="#pravni">• Právní informace</a>
+  <a href="#o-aplikaci">• O aplikaci</a>
+  <a href="#podpora">• Podpořte RadioAndroid</a>
+  <a href="#technika">• Technika a kompatibilita</a>
+  <a href="#licence">• Licence</a>
+</div>
+
+<section id="vitejte">
+  <h2>Vítejte!</h2>
+  <p>S RadioAndroid posloucháte internetové rozhlasové stanice, vytváříte si vlastní playlisty a díky 10pásmovému ekvalizéru si užíváte dobrý zvuk.</p>
+  <p class="lead">Při prvním spuštění se Android zeptá, zda aplikace smí posílat oznámení. Rádio funguje při jakékoli odpovědi: přehrávání na pozadí, Android Auto ani karta přehrávače v panelu oznámení na tom nezávisí.</p>
+  <p class="lead">Na Androidu 8–9 aplikace požádá také o přístup k úložišti – je potřeba k ukládání a načítání playlistů a nastavení ekvalizéru. Když se okno objeví, klepněte na <b>Allow</b>.</p>
+  <p>Aplikace začíná s několika ukázkovými stanicemi (již označenými jako oblíbené <span class="mi">star</span>), abyste ji mohli hned vyzkoušet – také v Android Auto: několik kanálů SomaFM (vysílatel bez reklam podporovaný posluchači, který povoluje aplikace třetích stran) a France Musique veřejnoprávního Radio France. Jsou to jen příklady – kdykoli je smažte nebo nahraďte vlastními stanicemi.</p>
+  <p class="tip">Ukázkové stanice se používají legálně: jsou to veřejné adresy streamů, jejichž provozovatelé povolují přístup z aplikací třetích stran. Aplikace neukládá zvuk ani nic dál nevysílá; pouze se připojuje k vlastním streamům stanic. Za stanice, které přidáte sami, odpovídáte vy – ujistěte se, že máte právo je poslouchat.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="pridavani">
+  <h2>Jak přidat stanici</h2>
+  <p>Jsou dva způsoby: <b>Find Stations</b> – hledání v aplikaci, nejrychlejší – a <b>Find in Web</b>, tedy web fmstream.org, když stanice ve hledání není.</p>
+  <h3>Nejrychleji: Find Stations</h3>
+  <p class="lead">Nemusíte znát název žádné stanice. Stačí vybrat zemi nebo žánr.</p>
+  <ol>
+    <li>Karta <b>Stations</b> → oranžové ➕. Otevře se editor stanice: nic do něj nepište, klepněte na <span class="mi">search</span> <b>Find Stations</b>.</li>
+    <li>Vyplňte <b>jedno</b> pole, to, které vám vyhovuje. Hledání začne samo:
+      <ul>
+        <li><b>Country</b>: klepněte na pole a pod ním se otevře seznam zemí, nejdřív ty s nejvíce stanicemi. Klepněte na zemi nebo nejdřív napište několik písmen, například „cze” pro Czechia. Prázdné pole znamená všechny země.</li>
+        <li><b>Genre</b>: funguje stejně: klepněte na pole a vyberte ze seznamu (pop, rock, news…) nebo napište několik písmen, například „ja” pro jazz. Můžete napsat i libovolné vlastní slovo.</li>
+        <li><b>Station name</b>: jen pokud hledáte konkrétní stanici. Stačí část názvu.</li>
+      </ul>
+      <b>Pole lze kombinovat</b>, například Czechia + pop, France + dance nebo název Virgin + rock: čím víc jich vyplníte, tím kratší seznam. Příliš mnoho filtrů a žádné výsledky? Jedno pole vymažte.</li>
+    <li>Klepněte na ▶ před ＋: stanice chvíli hraje, takže ji nejdřív uslyšíte. Stanice, která teď nehraje, nebude hrát ani po přidání – uslyšíte jen čekací hudbu a „Connection failed”. Po opuštění hledání se vrátí to, co hrálo předtím.</li>
+    <li>＋ vyplní název a adresu – zkontrolujte název a klepněte na <b>Save Station</b>.</li>
+  </ol>
+  <div class="shots">
+    <figure><a href="../../img/add-1-plus.jpg"><img src="../../img/add-1-plus.jpg" alt="① Klepněte na Stations, ② klepněte na oranžové ➕" loading="lazy"/></a><figcaption><b class="step">Krok 1</b><br/><span class="n">1</span> Klepněte na <b>Stations</b>, <span class="n">2</span> klepněte na oranžové <span class="mi">add_circle</span></figcaption></figure>
+    <figure><a href="../../img/add-2-find.jpg"><img src="../../img/add-2-find.jpg" alt="① Klepněte na Find Stations. Na této obrazovce nic nepište" loading="lazy"/></a><figcaption><b class="step">Krok 2</b><br/><span class="n">1</span> Klepněte na <b>Find Stations</b>. Na této obrazovce nic nepište</figcaption></figure>
+    <figure><a href="../../img/add-3-country.jpg"><img src="../../img/add-3-country.jpg" alt="① Klepněte na Country, ② klepněte v seznamu na svou zemi" loading="lazy"/></a><figcaption><b class="step">Krok 3</b><br/><span class="n">1</span> Klepněte na <b>Country</b>, <span class="n">2</span> klepněte v seznamu na svou zemi</figcaption></figure>
+    <figure><a href="../../img/add-4-country-typed.jpg"><img src="../../img/add-4-country-typed.jpg" alt="Dlouhý seznam? ① Napište několik písmen, ② klepněte na zemi" loading="lazy"/></a><figcaption><b class="step">Krok 3</b><br/>Dlouhý seznam? <span class="n">1</span> Napište několik písmen, <span class="n">2</span> klepněte na zemi</figcaption></figure>
+    <figure><a href="../../img/add-5-genre.jpg"><img src="../../img/add-5-genre.jpg" alt="Nebo podle hudby: ① klepněte na Genre, ② klepněte v seznamu na žánr" loading="lazy"/></a><figcaption><b class="step">Krok 3</b><br/>Nebo podle hudby: <span class="n">1</span> klepněte na <b>Genre</b>, <span class="n">2</span> klepněte v seznamu na žánr</figcaption></figure>
+    <figure><a href="../../img/add-6-genre-typed.jpg"><img src="../../img/add-6-genre-typed.jpg" alt="① Napište část žánru, ② klepněte na něj" loading="lazy"/></a><figcaption><b class="step">Krok 3</b><br/><span class="n">1</span> Napište část žánru, <span class="n">2</span> klepněte na něj</figcaption></figure>
+    <figure><a href="../../img/add-7-listen.jpg"><img src="../../img/add-7-listen.jpg" alt="① ▶ nejdřív poslech, ② ＋ vybrat tuto stanici" loading="lazy"/></a><figcaption><b class="step">Krok 4</b><br/><span class="n">1</span> ▶ nejdřív poslech, <span class="n">2</span> ＋ vybrat tuto stanici</figcaption></figure>
+    <figure><a href="../../img/add-8-save.jpg"><img src="../../img/add-8-save.jpg" alt="① Klepněte na Save Station. Hotovo, stanice je v seznamu" loading="lazy"/></a><figcaption><b class="step">Krok 5</b><br/><span class="n">1</span> Klepněte na <b>Save Station</b>. Hotovo, stanice je v seznamu</figcaption></figure>
+  </div>
+  <p>Hledání si pamatuje poslední název, zemi a žánr. Po uložení stanice otevřete Find Stations znovu – stejný seznam čeká na další. Vymazáním pole tento filtr odstraníte.</p>
+  <p>Seznam ukazuje 50 stanic najednou, nejposlouchanější první. Je-li jich víc, tlačítka pod seznamem jdou dál (<b>Next 50</b>) nebo zpět (<b>Prev 50</b>).</p>
+  <p class="tip">Hledání využívá Radio Browser (radio-browser.info), bezplatný katalog udržovaný posluchači. Je to nezávislý komunitní projekt: aplikace s ním není spojena a za jeho záznamy neodpovídá; stanice a jejich obsah patří vysílatelům. Co napíšete, odejde do tohoto katalogu. Když neodpovídá, hledání to samo zkusí znovu. Některé místní stanice v něm chybí a stanice nebo její adresa může být zastaralá. Pokud výsledek nehraje, uslyšíte čekací hudbu s hlasem „Please wait, connecting” a pak „Connection failed”: to není chyba aplikace, ta stanice už prostě neexistuje – zvolte jiný výsledek nebo stanici najděte na webu.</p>
+
+  <h3>Find in Web krok za krokem</h3>
+  <ol>
+    <li>Otevřete kartu <b>Stations</b>.</li>
+    <li><b>Klepněte na oranžové ➕</b> – otevře se editor stanice.</li>
+    <li>Klepnutím na <span class="mi">public</span> <b>Find in Web</b> otevřete fmstream.org.</li>
+    <li>Najděte svou oblíbenou stanici.</li>
+    <li><b>Na webu ověřte, že stream funguje!</b></li>
+    <li>Zkopírujte adresu (URL) streamu.</li>
+    <li>Vraťte se do aplikace – zkopírovaná adresa se sama objeví v poli <b>Stream URL</b> (Android může krátce ukázat, že aplikace četla schránku).</li>
+    <li>Napište název stanice.</li>
+    <li>Klepnutím na <span class="mi">save</span> <b>Save Station</b> stanici přidáte.</li>
+  </ol>
+  <figure><img src="../img/help_add_station.jpg" alt="fmstream.org: klepněte na bitrate, ověřte, že hraje, zkopírujte adresu" loading="lazy"/></figure>
+  <h3>Snadněji: odkaz DIRECT</h3>
+  <p>Po výběru datového toku klepněte na <b>↗DIRECT</b> pod přehrávačem dole na stránce. Stream se sám otevře v nové kartě prohlížeče, takže adresní řádek obsahuje přesnou adresu streamu připravenou ke zkopírování, a tlačítkem ▶ v té kartě ověříte, že hraje. Obvykle rychlejší než označovat adresu pod přehrávačem.</p>
+  <p class="tip">Tip: můžete použít i vlastní streamy – rádio přehraje každou funkční, veřejně dostupnou adresu.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="adresa">
+  <h2>Adresa streamu: co funguje</h2>
+  <p>Stanice potřebuje funkční adresu streamu (http://, https://, rtsp://, rtsps://, mms://, mmsh:// nebo mmst://). Aplikace před uložením kontroluje formát. Je-li adresa chybná nebo nedostupná, aplikace jen přestane hrát – nezamrzne.</p>
+  <p>Odkaz na playlist (.pls nebo .m3u) se při uložení nahradí streamem, na který ukazuje – stanice uchovává adresu streamu, ne playlistu.</p>
+  <ul>
+    <li>Adresa může pocházet z jakéhokoli webu, který stanici přehrává v prohlížeči.</li>
+    <li>Raději zvolte stabilní, veřejně dostupnou adresu.</li>
+  </ul>
+  <p class="lead">Doporučený datový tok: v autě / přes Bluetooth 32–96 kb/s; na domácí Wi-Fi 128–320 kb/s. Nejlepší připojení: Wi-Fi, 5G nebo 4G.</p>
+  <p class="tip">Kvůli obrovské rozmanitosti formátů není úplná automatická kontrola možná – krátký ruční test je vždy nejjistější.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="sprava">
+  <h2>Správa stanic</h2>
+  <p>Tlačítka editoru stanice (karta Stations → <span class="mi">edit</span> Edit):</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save Station</b> – přidá novou stanici nebo aktualizuje existující (se stejným názvem).</li>
+    <li><span class="mi">delete</span> <b>Delete Station</b> – smaže vybranou stanici.</li>
+    <li><span class="mi">public</span> <b>Find in Web</b> – otevře fmstream.org (viz „Jak přidat stanici”).</li>
+    <li><span class="mi">search</span> <b>Find Stations</b> – hledání stanice podle země, žánru nebo názvu, poslech, přidání (viz „Jak přidat stanici”).</li>
+  </ul>
+  <p class="tip">Ukládání, načítání a sdílení celých playlistů se dělá na kartě PLS (viz sekce PLS).</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="seznam">
+  <h2>Tlačítka seznamu stanic</h2>
+  <p class="lead">Kulatá tlačítka nahoře na kartě Stations:</p>
+  <h3>➕ Přidat stanici</h3>
+  <p>Oranžový kroužek ➕ otevře editor stanice (viz „Správa stanic”).</p>
+  <h3>⊞ / ☰ Zobrazení</h3>
+  <ul>
+    <li>⊞ <b>Seznam</b> – stanice jako posuvný seznam s tlačítkem úprav <span class="mi">edit</span>.</li>
+    <li>☰ <b>Dlaždice</b> – stanice jako mřížka čtvercových dlaždic: dva sloupce na telefonu, více na tabletu nebo širokém displeji. Nová instalace začíná v zobrazení dlaždic.</li>
+  </ul>
+  <h3>Změna pořadí přetažením</h3>
+  <p>Podržte stanici a přetáhněte ji na nové místo. Pořadí se uloží samo.</p>
+  <h3><span class="mi">radio</span> / <span class="mi">format_list_bulleted</span> Co udělá klepnutí</h3>
+  <ul>
+    <li><span class="mi">radio</span> <b>Přejít na rádio</b> – klepnutí na stanici spustí přehrávání a přepne na kartu Radio.</li>
+    <li><span class="mi">format_list_bulleted</span> <b>Zůstat zde</b> – klepnutí na stanici spustí přehrávání a zůstanete na kartě Stations.</li>
+  </ul>
+  <p>Klepnutím na dlaždici hrající stanice ji zastavíte; dalším klepnutím ji znovu pustíte. V autě je dlaždice největším tlačítkem Play / Stop na obrazovce.</p>
+  <p class="lead">Minipřehrávač – v režimu „Zůstat zde” se pod seznamem objeví oranžový pruh: logo stanice, ▶/⏹ vlevo a název stanice se šipkou ⌃ vpravo – klepnutím na kterékoli z nich otevřete celý přehrávač.</p>
+  <figure><img src="../img/help_list_playback.jpg" alt="Seznam stanic s oranžovým minipřehrávačem" loading="lazy"/></figure>
+  <h3><span class="mi">star</span> Oblíbené</h3>
+  <ul>
+    <li>Klepnutím na hvězdičku u stanice ji označíte jako oblíbenou. Hvězdička zezlátne.</li>
+    <li>Tlačítko <span class="mi">star</span> na liště zapne filtr oblíbených. Když je zapnutý, seznam stanic, Prev/Next, přejetí prstem, fronta Android Auto i tlačítka Bluetooth pracují jen s oblíbenými.</li>
+  </ul>
+  <p class="tip">⚠ Se zapnutým filtrem oblíbených je přetahování vypnuté – přeskupení části seznamu by rozházelo pořadí celého playlistu.</p>
+  <p class="tip">Zapnete-li filtr, když ještě nemáte oblíbené, aplikace sama ukáže celý seznam – žádná stanice nezmizí.</p>
+  <p class="tip">Zobrazení, chování klepnutí a oblíbené se ukládají samy a vrátí se při dalším spuštění.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="prehravac">
+  <h2>Ovládání přehrávače</h2>
+  <ul>
+    <li>▶ <b>Play</b> spustí přehrávání, ■ <b>Stop</b> ho zastaví.</li>
+    <li>◀ <b>Prev</b> / ▶ <b>Next</b> přepínají stanice – totéž udělá přejetí doleva / doprava po kartě stanice nebo obalu.</li>
+    <li>Dvojité klepnutí na obal nebo kartu stanice spustí či zastaví přehrávání – celý obrázek je tlačítko, takže v jedoucím autě nemusíte mířit na malé ▶. Tlačítko ▶ / ■ na potvrzení pulzuje. Záměrně jsou potřeba dvě rychlá klepnutí: jeden dotek nebo díra na silnici nic neudělá.</li>
+    <li>Řádek pod názvem stanice ukazuje Interpret - Název, a když se album najde, i album. Příliš dlouhý řádek pomalu posouvá do strany. Název, který stanice pošle dvakrát po sobě, se zobrazí jednou. Když rádio stojí, je tam <i>♪ RadioAndroid welcome</i>.</li>
+  </ul>
+  <figure><img src="../img/help_player_gestures.jpg" alt="Gesta přehrávače: přejetí a dvojité klepnutí" loading="lazy"/></figure>
+  <ul>
+    <li>Posuvník pod Play / Stop je hlasitost médií telefonu – ta, kterou mění boční tlačítka. Stisknete-li tlačítko, posuvník se pohne; posunete-li posuvník, telefon ho následuje. Mění i hlasitost všech ostatních mediálních aplikací.</li>
+    <li><span class="mi">volume_up</span> na levém konci posuvníku ztlumí zvuk bez zastavení rádia: stanice hraje potichu dál, takže se zvuk vrátí hned, bez nového připojení. Ikona zoranžoví a ukáže <span class="mi">volume_off</span>. Ztlumení zrušíte dalším klepnutím, posunutím posuvníku nebo zesílením. Na některých telefonech první stisk „zesílit” jen ukáže panel hlasitosti – stiskněte ještě jednou.</li>
+    <li>Zlatá <span class="mi">star</span> se objeví vedle názvu, když je hrající stanice oblíbená.</li>
+    <li>Posuvník hlasitosti a Prev / Next jsou jen na této obrazovce. Na kartě Stations je Play / Stop dlaždice hrající stanice nebo minipřehrávač.</li>
+  </ul>
+  <h3>Ikony v horní liště (stránka Radio)</h3>
+  <ul>
+    <li><span class="mi">star_border</span>/<span class="mi">star</span> – označí aktuální stanici jako oblíbenou; uloží se okamžitě.</li>
+    <li><span class="mi">tune</span> – otevře 10pásmový ekvalizér.</li>
+    <li><span class="mi">settings</span> – otevře nastavení: <b>Sound</b> (zda oznámení jiných aplikací ztiší rádio, <b>Play on start</b>) a <b>Appearance</b> (VU metr, motiv, styl přehrávače, průhlednost obalu, obaly skladeb, pozadí).</li>
+    <li><span class="mi">menu_book</span> – otevře příručku.</li>
+    <li><span class="mi">bedtime</span> – časovač vypnutí, vlevo od <span class="mi">star</span>. Nastavíte ho klepnutím na měsíc.</li>
+    <li>Štítek u levého okraje (mp3, AAC, m3u8…) je formát toho, co hraje. Klepněte na něj pro zbytek – viz níže.</li>
+  </ul>
+  <p class="tip">Play on start (Settings → Sound, ve výchozím stavu vypnuto): otevření aplikace ikonou přehraje poslední stanici. Bez sítě čeká až 30 s. Nespustí se, pokud rádio už hraje, například z Android Auto.</p>
+  <h3>Co stream říká sám o sobě</h3>
+  <p>Štítek ukazuje formát hrajícího streamu, například mp3, AAC nebo m3u8. Klepněte na něj a rozbalí vše, co stream hlásí: stanici a její adresu, datový tok, vzorkovací frekvenci, počet kanálů a žánr, pokud ho server uvádí. Dalším klepnutím se sbalí.</p>
+  <p>Řádky, které nevidíte, stream neuvedl. Nic stanici nenutí hlásit datový tok a mnoho jich to nedělá – místo nuly nebo „neznámo” panel takový řádek vynechá. Chybějící datový tok znamená mlčenlivou stanici, ne chybu aplikace. Když je hodnota změřená, a ne přečtená, má před sebou ~.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="casovac">
+  <h2>Časovač vypnutí</h2>
+  <p class="lead">Ať se rádio vypne samo. Měsíc v horní liště je tlačítko, a když časovač běží, i odpočet.</p>
+  <p>Klepněte na měsíc <span class="mi">bedtime</span> vlevo od <span class="mi">star</span> a vyberte jednu ze dvou možností:</p>
+  <ul>
+    <li><b>Stop playback after</b> – 15, 30 nebo 45 minut, 1 h, 1,5 h nebo 2 h. Panel zůstane otevřený, takže můžete ještě upravit.</li>
+    <li>…nebo <b>Stop at a set time</b> – otevře dvě kolečka, hodiny a minuty. Řídí se nastavením hodin telefonu: 00–23 ve 24hodinovém režimu, jinak 1–12 s AM/PM. Nastavte, klepněte na OK a časovač hned startuje; Cancel nic nezmění. Čas, který dnes už minul, platí pro zítřek – jako u budíku. Tato volba panel zavře.</li>
+  </ul>
+  <p>Když je něco nastaveno, objeví se <b>+5 min</b>. Přičítá k tomu, co už je: 15 min a jedno klepnutí dá 20 – jakýkoli součet, nejen šest pevných hodnot. Klepnutí na jinou hodnotu časovač nahradí, nepřičte. Panel zavřete ✕ nebo klepnutím mimo něj.</p>
+  <h3>Během odpočtu</h3>
+  <p>Z měsíce se stane oranžový štítek s odpočtem a oznámení o přehrávání ukazuje, kolik zbývá – vidíte to bez otevření aplikace. Pro +5 min nebo <b>Cancel timer</b> otevřete panel znovu – zrušení odstraní jen časovač, hudba hraje dál.</p>
+  <p>Když čas vyprší, přehrávání se zastaví a oznámení zmizí. Nic víc: aplikace zůstane otevřená, stanice zůstane vybraná, takže ji jedno klepnutí na Play znovu zapne.</p>
+  <p class="tip">Tip: když přehrávání zastavíte sami, časovač se také smaže – z aplikace, z oznámení, z auta nebo tlačítkem sluchátek. Je to záměr: jinak by později spuštěná stanice skončila v dávno zapomenutou hodinu. Přerušení, o které jste nežádali, se řeší jinak – telefonní hovor nebo odpojení sluchátek hudbu pozastaví, ale časovač počítá dál. Časovač také nepřežije restart aplikace.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="ekvalizer">
+  <h2>10pásmový ekvalizér</h2>
+  <p>Vestavěný ekvalizér pracuje v reálném čase a znatelně zlepšuje zvuk i u streamů s nízkým datovým tokem. Otevírá se tlačítkem <span class="mi">tune</span> na kartě Radio nebo Stations.</p>
+  <ul>
+    <li><span class="mi">save</span> <b>Save EQ</b> – uloží aktuální nastavení jako soubor .json do <code>Downloads/RadioAndroid/EQ/</code>.</li>
+    <li><span class="mi">folder_open</span> <b>Load EQ</b> – načte libovolný soubor .json s nastavením přes výběr souborů.</li>
+    <li><span class="mi">refresh</span> <b>Reset EQ</b> – obnoví výchozí křivku aplikace. Není plochá: chcete-li slyšet stanici přesně tak, jak vysílá, ekvalizér vypněte.</li>
+    <li>▼ <b>Down</b> / ▲ <b>Up</b> – posune celou křivku o 2 dB tišeji nebo hlasitěji a zachová její tvar.</li>
+    <li><span class="mi">link</span> <b>Link</b> – s tahaným pásmem se pohybují i sousední pásma.</li>
+    <li><span class="mi">power_settings_new</span> <b>EQ On / EQ Off</b> – kulaté tlačítko vpravo vypíná a zapíná celý ekvalizér. Vaše nastavení se při vypnutí zachová.</li>
+  </ul>
+  <p>Nastavení sdílíte tlačítkem <span class="mi">share</span> <b>Share PLS</b> na kartě PLS a ve výběru otevřete složku EQ. Příjemce uloží soubor do stejné složky a načte ho přes Load EQ.</p>
+  <h3>Úroveň celé křivky (▼ ▲)</h3>
+  <p>Každé klepnutí posune všechna pásma najednou o 2 dB, takže tvar křivky zůstane přesně stejný. Hodí se, když nastavení zní dobře, ale je příliš hlasité nebo tiché i s tlačítky hlasitosti. Krok se zastaví, jakmile první pásmo dosáhne konce rozsahu, a tlačítko zešedne. Nic se nezplošťuje – klepněte na opačnou šipku a křivka se vrátí.</p>
+  <p class="tip">Tip: pokud stanice v hlasitých pasážích zkresluje, snižte křivku o několik kroků.</p>
+  <h3>Propojená pásma (<span class="mi">link</span>)</h3>
+  <p>Se zapnutým Link táhne posun jednoho posuvníku i sousední stejným směrem – čím bližší pásmo, tím silněji. Vznikne plynulá křivka (víc basů, jasnější výšky) místo úzkého zářezu. S vypnutým Link se každé pásmo hýbe samo – pro drobné opravy jedné frekvence. Tlačítko mění jen způsob tažení; samo nic neposune a Load i Reset vždy dají přesné nastavení.</p>
+  <p class="tip">Tip: zapněte Link pro rychlé nalezení zvuku, pak ho vypněte a dolaďte jednotlivá pásma.</p>
+  <h3>Nastavení ekvalizéru v autě (Android Auto) <span class="ao">Android only</span></h3>
+  <p>Android Auto má vedle stanic kartu <b>Presets EQU</b>. Ukazuje nastavení uložená přes Save EQ – nic jiného. Klepněte na jedno a použije se na to, co posloucháte; hudba se nezastaví, takže je můžete zkoušet jedno po druhém. Výběr nastavení také zapne ekvalizér. Protože ekvalizér pracuje o několik decibelů pod nezpracovaným signálem, přechod z EQ Off na nastavení zní i o něco tišeji – zesilte o stupeň nebo zvedněte křivku ▲.</p>
+  <p>Co změníte tady, uvidíte v autě, a co vyberete v autě, uvidíte na těchto posuvnících – je to jedno nastavení, ne dvě.</p>
+  <p>Karta ukazuje nastavení uložená touto instalací aplikace. Aktualizace nic nemění. Nastavení, které vám někdo poslal, nebo které ve složce zanechala předchozí instalace (nová instalace, ne aktualizace), se tam neobjeví: Android nedovolí aplikaci číst ve sdílené složce soubory, které sama neuložila. Neztratila se: otevřete soubor přes Load EQ a znovu ho uložte přes Save EQ – od té chvíle se v autě objeví.</p>
+  <p class="tip">Tip: uložte si samostatné nastavení pro každý problematický zdroj (slabý stream AAC nebo reproduktory v autě) a přepínejte je na kartě.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="pls">
+  <h2>Karta PLS: uložení, načtení a sdílení playlistů</h2>
+  <p>Uložte svůj seznam stanic jako playlist, načtěte ho zpět, pošlete soubory ostatním nebo seznam vymažte a začněte znovu.</p>
+  <p class="lead">Kde soubory jsou:</p>
+  <ul>
+    <li><code>Downloads/RadioAndroid/PLS/</code> – playlisty (.json / .pls)</li>
+    <li><code>Downloads/RadioAndroid/EQ/</code> – nastavení ekvalizéru (.json)</li>
+    <li><code>Downloads/RadioAndroid/Skins/</code> – pozadí (.json)</li>
+  </ul>
+  <p class="lead">⚠ Android 8–9: k ukládání playlistů a nastavení do Downloads/RadioAndroid/ je potřeba oprávnění k úložišti. Když se objeví systémové okno, klepněte na Allow; bez tohoto oprávnění ukládání a načítání nefunguje.</p>
+  <h3><span class="mi">save</span> Save PLS</h3>
+  <ul>
+    <li>Uloží aktuální seznam stanic do <code>Downloads/RadioAndroid/PLS/</code>.</li>
+    <li>Pokud soubor s tímto názvem už existuje, k názvu se přidá číslo.</li>
+    <li>Po zadání názvu zvolíte jeden formát a uloží se jeden soubor:
+      <ul>
+        <li><b>JSON</b> – jen pro RadioAndroid a RadioA (Android, Windows, Linux). Přenáší i oblíbené a vlastní loga, mezi všemi třemi systémy a všemi směry. Hodí se jako záloha nebo k přenesení seznamu do jiného telefonu nebo počítače. Potřebujete nejnovější verze: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14 nebo novější; starší verze loga nenačtou.</li>
+        <li><b>PLS</b> – pro jiné aplikace a přehrávače. Bez doplňků: jen názvy a adresy stanic.</li>
+      </ul>
+    </li>
+  </ul>
+  <h3><span class="mi">folder_open</span> Load PLS</h3>
+  <ul>
+    <li>Otevře systémový výběr souborů – zvolte soubor .json nebo .pls.</li>
+    <li>Po importu aplikace sama přepne na kartu Stations.</li>
+    <li>Duplicitní položky (stejná adresa nebo stejný název) se automaticky odstraní.</li>
+    <li>Když v souboru chybí oblíbená stanice nebo stanice s vaším logem, aplikace se nejdřív zeptá. Oblíbené a loga přicházejí ze souboru JSON; u souboru PLS si stanice, které už máte, nechají svoje.</li>
+  </ul>
+  <h3><span class="mi">share</span> Share PLS</h3>
+  <ul>
+    <li>Otevře výběr v <code>Downloads/RadioAndroid/PLS/</code> – zvolte jeden nebo více souborů a pošlete je libovolnou aplikací (Gmail, WhatsApp, Drive…).</li>
+    <li>Stejný výběr pro každý typ souboru – pro poslání nastavení ekvalizéru přejděte do složky EQ, pro poslání pozadí do Skins. Příjemce uloží soubor do správné složky a načte ho v aplikaci.</li>
+  </ul>
+  <p><span class="mi">delete_sweep</span> <b>Clear PLS</b> – smaže VŠECHNY stanice ze seznamu (opatrně!).</p>
+  <h3>Podporované formáty importu</h3>
+  <ul>
+    <li><b>JSON</b> – pouze formát RadioAndroid, exportovaný touto aplikací na Androidu, Windows nebo Linuxu.</li>
+    <li><b>PLS</b> – standardní formát. Importují se všechny adresy http:// a https://. Místní soubory a cesty v místní síti se přeskočí.</li>
+  </ul>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="reconstructor">
+  <h2><span class="mi">build</span> Reconstructor PLS: nový playlist z uložených seznamů</h2>
+  <p>Najdete ho na kartě PLS. Skládá nový playlist ze stanic v již uložených playlistech – nevytváří stanice od nuly.</p>
+  <h3><span class="mi">folder_open</span> Load</h3>
+  <ul>
+    <li>Otevře výběr (začíná v <code>Downloads/RadioAndroid/PLS/</code>). Zvolte jeden nebo více playlistů .json či .pls.</li>
+    <li>Všechny streamy se spojí do jednoho seznamu. Položky s opakovaným názvem se automaticky odstraní.</li>
+  </ul>
+  <h3>☑ Výběr streamů</h3>
+  <ul>
+    <li>Zaškrtněte políčko u každého streamu, který má jít do nového playlistu.</li>
+    <li><b>Select all</b> zaškrtne nebo odškrtne vše najednou. Počítadlo nad seznamem ukazuje, kolik jich je zaškrtnuto.</li>
+  </ul>
+  <h3>↕ Změna pořadí</h3>
+  <ul>
+    <li>Podržte stream a táhněte ho za úchyt ≡ vpravo.</li>
+    <li>Seznam se nikdy neřadí sám – pořadí určujete vy a nový playlist se uloží přesně tak.</li>
+  </ul>
+  <h3><span class="mi">build</span> Create</h3>
+  <ul>
+    <li>Zeptá se na název souboru a formát (PLS nebo JSON) a uloží nový playlist do <code>Downloads/RadioAndroid/PLS/</code> ve vašem pořadí. JSON zachová oblíbené a vlastní loga.</li>
+    <li><b>Nový playlist se jen uloží, NENAČTE se do aplikace.</b> K importu použijte kartu PLS → Load PLS.</li>
+  </ul>
+  <p class="tip">💡 Recept: dostali jste playlisty od přátel přes Gmail, WhatsApp nebo Drive? Uložte soubory .json / .pls do telefonu, klepněte na Load a vyberte je všechny najednou, zaškrtněte stanice, které se vám líbí, seřaďte je a klepněte na Create – váš vlastní spojený playlist je hotový.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="vzhled">
+  <h2><span class="mi">palette</span> Vzhled</h2>
+  <p>Vzhled měníte několika nezávislými způsoby – kombinujte je, jak chcete.</p>
+  <h3>Motiv aplikace: Light / Dark / Auto (<span class="mi">settings</span> Settings → <span class="mi">brightness_6</span> App Theme)</h3>
+  <p>Určuje barvu karet a horní lišty nezávisle na motivu systému:</p>
+  <ul>
+    <li><span class="mi">light_mode</span> <b>Light</b> – bílé lišty, tmavý text.</li>
+    <li><span class="mi">dark_mode</span> <b>Dark</b> – černé lišty, oranžový text.</li>
+    <li><span class="mi">palette</span> <b>Auto</b> – lišty převezmou průměrnou barvu aktuálního pozadí a vše na nich bude bílé nebo černé podle toho, co je lépe čitelné.</li>
+  </ul>
+  <h3>Styl přehrávače: Modern / Vintage (<span class="mi">settings</span> Settings → <span class="mi">radio</span> Player Style)</h3>
+  <ul>
+    <li><b>Modern</b> – obal vyplní obrazovku; karty převezmou barvu lišt a každá klávesa kromě hlavní oranžové akce je břidlicově šedá, sladěná s pozadím.</li>
+    <li><b>Vintage</b> – hi-fi věž: obal ve čtvercovém okně, název stanice v bodové matici, ručkové měřiče a kovové klávesy; zbytek aplikace má stejný styl.</li>
+  </ul>
+  <p class="lead">Klávesy vedle obalu (Vintage):</p>
+  <ul>
+    <li><b>EQ</b> – zapnutí/vypnutí ekvalizéru, kontrolka ukazuje stav.</li>
+    <li><b>EDIT</b> – otevře stránku ekvalizéru.</li>
+    <li><b>SILVER / BLACK</b> – povrch; Modern vrátí vaše pozadí a motiv.</li>
+    <li><span class="ao">Android only</span> <b>DUCK</b> – kontrolka svítí: rádio se při pokynech navigace a oznámeních ztiší; kontrolka nesvítí: hraje naplno. Telefonní hovor vždy pozastaví a potom se pokračuje. Také v Settings → Sound.</li>
+  </ul>
+  <p>Kontrolky nad názvem ukazují, co stanice hlásí: formát, datový tok, STEREO, DIGITAL EQ a hvězdičku u oblíbené. Zhasnutá kontrolka jen znamená, že to stanice nenahlásila. Přejetím do strany po měřiči vyměníte ručky za sloupce svítících bodů a zpět. Obojí je vzhled – zvuk neměří. V seznamu stanic svítí hrající stanice tyrkysově.</p>
+  <p class="tip">Na malé obrazovce se okno obalu zmenší nebo skryje. Aplikace začíná ve stylu Modern.</p>
+  <h3>Pozadí (<span class="mi">settings</span> Settings → Background Skin)</h3>
+  <p>6 hotových pozadí a jedno zcela vlastní. Klepnutím na vzorek barvy hned přepnete: ⬜ White, 🌫 Mist, ⬛ Black, 🌊 Ocean, 🔮 Purple, 🍂 Brown.</p>
+  <p><span class="mi">edit</span> <b>Custom</b> – navrhněte vlastní pozadí posuvníky RGB. Po klepnutí na vzorek se objeví tři sady posuvníků:</p>
+  <ul>
+    <li><b>Start colour</b> – levý horní roh přechodu.</li>
+    <li><b>End colour</b> – pravý dolní roh přechodu.</li>
+    <li><b>Dots colour</b> – barva a průhlednost vzoru teček.</li>
+  </ul>
+  <p class="tip">Každý pohyb se projeví hned – bez tlačítka Použít – a uloží se sám. Náhledový pruh pod posuvníky lze klepnutím zvětšit.</p>
+  <h3><span class="mi">save</span> Sady pozadí: uložení, načtení, sdílení</h3>
+  <ul>
+    <li><span class="mi">save</span> <b>Save</b> – pojmenujte svou kombinaci barev; uloží se do složky Skins.</li>
+    <li><span class="mi">folder_open</span> <b>Load</b> – otevře výběr ve složce Skins; zvolte soubor a hned se použije.</li>
+  </ul>
+  <p>Před uložením zaškrtněte <b>„Also save VU meter, cover art &amp; theme”</b>, aby se přidal režim a barva VU metru, průhlednost obalu, přepínač Track covers a motiv Dark/Light. Načtení sady pak obnoví vše. Bez zaškrtnutí mění sada jen barvy pozadí.</p>
+  <p class="tip">⚠️ Načtení špatného souboru (nastavení ekvalizéru, playlistu nebo jiného JSON) je bezpečné – aplikace ho zkontroluje a ukáže chybu, aniž by cokoli změnila.</p>
+  <p class="lead">7 pozadí × 5 režimů VU × 9 barev VU = 315 kombinací, plus libovolně mnoho vlastních přechodů. Vše se ukládá samo.</p>
+  <p class="tip">💡 Tip: na tmavých pozadích (Black, Purple, Ocean) dává nejlepší kontrast barva VU White; pozadí Brown se hodí ke schématu Rainbow.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="vu">
+  <h2><span class="mi">graphic_eq</span> VU metr</h2>
+  <h3>Režim zobrazení (přejeďte po měřiči doleva / doprava)</h3>
+  <ul>
+    <li>▬▬ Vodorovné pruhy – pět pásem.</li>
+    <li>▮▮ Svislé pruhy – sloupce jako ve spektrálním analyzátoru.</li>
+    <li>〜 Osciloskop – plynulé křivky.</li>
+    <li>░░ LED stupnice – měřič úrovně v bodové matici.</li>
+    <li>▀▀ LED banner – pás posouvající se přes celou šířku.</li>
+  </ul>
+  <figure><img src="../img/help_vu_modern.jpg" alt="Styly VU metru v přehrávači Modern" loading="lazy"/></figure>
+  <p>Těchto 5 stylů patří k přehrávači Modern. Vintage má za sklem vlastní dva měřiče – výchylkové ručky nebo deset sloupců svítících bodů – a přejetí po měřiči mezi nimi přepíná. Každý styl si pamatuje svou volbu.</p>
+  <figure><img src="../img/help_vu_vintage.jpg" alt="VU metr přehrávače Vintage" loading="lazy"/></figure>
+  <p class="tip">Ve Vintage klepnutí na měřič nic nemění – barva je vlastní záře displeje.</p>
+  <p class="tip">Měřič je animace doprovázející přehrávání – ukazuje, že stanice hraje, zvuk neměří.</p>
+  <p>VU metr můžete v nastavení úplně skrýt (<span class="mi">settings</span> → <span class="mi">graphic_eq</span> VU Meter). Je to jediná věc na obrazovce, která se při hraní stanice neustále hýbe. Když je vypnutý, aplikace spotřebuje asi o třetinu méně času procesoru, v obou stylech – užitečné na starším či slabším telefonu nebo na dlouhé cestě na baterii. Zvuk se nemění.</p>
+  <h3>Barvy měřiče (klepnutím na měřič přepnete)</h3>
+  <p>9 palet: 🧡 Orange, 💙 Blue, 💛 Yellow, 💜 Purple, ⬛ Dark, 🌈 Rainbow, ⬜ White, 💗 Pink, 💚 Green.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="obaly">
+  <h2>🖼 Obaly: logo stanice a obal alba</h2>
+  <p>RadioAndroid hledá a zobrazuje obaly sám – bez jakéhokoli nastavení.</p>
+  <ul>
+    <li><b>Logo stanice</b> – když stanice začne hrát, aplikace hledá její logo na webu (Radio Browser a katalog RadioTunes) a ukáže to, které odpovídá názvu stanice. Název nemusí být přesný, ale musí být rozpoznatelný.</li>
+    <li><b>Obal alba</b> – když stream hlásí „Interpret - Název”, aplikace hledá obal skladby v katalozích iTunes a Deezer a mění ho při každé nové skladbě. Funguje s každou stanicí, která tyto údaje posílá. Obal pochází z alba, na kterém skladba vyšla poprvé – nejdřív původní album, výběry a reedice až nakonec.</li>
+  </ul>
+  <p><b>Obaly, které nesedí k hudbě</b> – obal se hledá podle interpreta a názvu, takže stanice, která do názvu píše jméno pořadu nebo reklamu, může dostat nesouvisející obrázek. Vypněte <b>Track covers</b> v nastavení (⚙): na obrazovce pak zůstane logo stanice, a bez loga obrázek rádia.</p>
+  <p><b>Raději bez loga?</b> Vypněte <b>Station logos</b> v nastavení: aplikace přestane hledat loga stanic a místo nich ukáže obrázek RadioAndroid. Se zapnutými Track covers se obal skladby stále objeví, když se najde.</p>
+  <p>Logo chybí nebo je rozmazané? Načtěte <a href="#logo">vlastní logo stanice</a>.</p>
+  <p><b>Obrázek příliš jasný?</b> Settings (⚙) → <b>Cover Art Opacity</b> ho ztlumí. Modern i Vintage si pamatují každý svou úroveň.</p>
+  <p class="tip">Obaly vidíte na stránce Radio, v oznámení, na zařízeních Bluetooth a v Android Auto – přepínače Track covers a Station logos platí všude.</p>
+  <p class="tip">U stanic RadioTunes je nejjednodušší stáhnout si z RadioTunes seznam oblíbených jako soubor .pls a načíst ho přes Load PLS – názvy pak přijdou už ve správném formátu. Ručně: „RadioTunes - ” a přesný název kanálu (např. „RadioTunes - Smooth Jazz”).</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="logo">
+  <h2><span class="mi">image</span> Vlastní logo stanice</h2>
+  <p class="lead">Je to volitelné: aplikace hledá loga stanic sama. Vlastní se hodí, když logo chybí nebo je rozmazané.</p>
+  <p>Každá stanice může mít váš obrázek. Od verze: RadioAndroid 6.11.1, RadioA for Windows 0.2.17, RadioA for Linux 0.1.14.</p>
+  <div class="shots two">
+    <figure><a href="../img/help_logo_1_icon.jpg"><img src="../img/help_logo_1_icon.jpg" width="884" height="680" alt="Na kartě Stations klikněte na ikonu obrázku mezi hvězdičkou a tužkou" loading="lazy"/></a><figcaption><b class="step">Krok 1</b><br/><span class="n">1</span> Na kartě <b>Stations</b> klikněte na ikonu obrázku <span class="mi">image</span> mezi hvězdičkou <span class="mi">star</span> a tužkou <span class="mi">edit</span></figcaption></figure>
+    <figure><a href="../img/help_logo_2_save.jpg"><img src="../img/help_logo_2_save.jpg" width="884" height="680" alt="Klikněte na Load image a vyberte obrázek. Dva náhledy ukazují, jak bude vypadat v přehrávači a na dlaždici. Klikněte na Save logo" loading="lazy"/></a><figcaption><b class="step">Krok 2</b><br/><span class="n">2</span> Klikněte na <b>Load image</b> a vyberte obrázek. Dva náhledy ukazují, jak bude vypadat v přehrávači a na dlaždici.<br/><span class="n">3</span> Klikněte na <b>Save logo</b></figcaption></figure>
+  </div>
+  <ul>
+    <li>Obrázek vyplní celou dlaždici, proto je nejlepší čtvercový: širokému se oříznou strany a fotky na výšku se nepřijímají. Použít lze soubory JPG, PNG, WebP, BMP a GIF.</li>
+    <li>Logo se zobrazuje v seznamu stanic, v přehrávači a v mini přehrávači. Když v nastavení vypnete <b>Station logos</b>, vlastní loga zmizí i z přehrávače; v seznamu zůstanou.</li>
+    <li><span class="ao">Android only</span> Vlastní logo je vidět i v oznámení, v autě a na televizi.</li>
+    <li><b>Default logo</b> a potom <b>Save logo</b> vrátí logo, které aplikace najde sama.</li>
+    <li>Aplikace si nechává vlastní kopii, takže původní obrázek můžete smazat. Když stanici odstraníte, její logo se vrátí, pokud do 30 dnů načtete seznam s touto stanicí.</li>
+    <li>Loga do jiného telefonu nebo počítače přenesete tak, že seznam uložíte jako <b>JSON</b> (<a href="#pls">Save PLS</a>). RadioAndroid i RadioA pro Windows a Linux soubor otevřou i s vašimi logy a oblíbenými. Formát PLS loga nepřenáší.</li>
+  </ul>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="pozadi">
+  <h2>Přehrávání na pozadí</h2>
+  <p>Rádio hraje dál na pozadí. Můžete:</p>
+  <ul>
+    <li>při poslechu přejít do jiných aplikací,</li>
+    <li>vypnout obrazovku a poslouchat dál,</li>
+    <li>ovládat přehrávání z panelu oznámení,</li>
+    <li>klepnout na oznámení nebo na kartu médií v rychlém nastavení a vrátit se přímo k rádiu – otevře RadioAndroid, i když byla aplikace zavřená a na obrazovce je jiný přehrávač.</li>
+  </ul>
+  <h3>Zavření okna rádio nezastaví</h3>
+  <p>Je to záměr: odchod z obrazovky nebo tlačítko Zpět aplikaci jen odloží – hudba hraje dál, jako v hudebním přehrávači. Právě to udržuje rádio naživu v kapse, v autě a se zhasnutou obrazovkou.</p>
+  <p>Jak přehrávání ukončit:</p>
+  <ul>
+    <li>Stiskněte v aplikaci <b>Stop</b> – červený čtverec. Je to jediné tlačítko, které ukončí relaci a nechá aplikaci zavřít.</li>
+    <li>V autě: povel Stop z autorádia nebo Android Auto dělá totéž.</li>
+    <li>Ze zamykací obrazovky, z oznámení nebo tlačítkem sluchátek můžete pozastavit: zvuk ztichne, jeden stisk ho vrátí.</li>
+  </ul>
+  <p>Odsunutí aplikace ze seznamu posledních aplikací přehrávání neukončí – rádio záměrně hraje dál. Použijte Stop.</p>
+  <h3>Když se rádio samo odmlčí <span class="ao">Android only</span></h3>
+  <p>Některé telefony, tablety a autorádia mají vlastní spořič baterie nebo čistič paměti, který uspává aplikace na pozadí – rádio pak může po chvíli se zhasnutou obrazovkou ztichnout, i když jste Stop nestiskli.</p>
+  <ul>
+    <li>V nastavení telefonu otevřete Aplikace → RadioAndroid → Baterie a zvolte „Bez omezení” (název se u výrobců liší).</li>
+    <li>Má-li zařízení seznam chráněných aplikací nebo automatického spouštění, přidejte do něj RadioAndroid.</li>
+    <li>Pokud to telefon umožňuje, zamkněte kartu RadioAndroid v seznamu posledních aplikací (obvykle zámek nebo dlouhý stisk).</li>
+  </ul>
+  <p class="tip">Tip: samostatné tlačítko Ukončit neexistuje. Na Androidu by dělalo přesně totéž co Stop.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="bluetooth">
+  <h2>Zařízení Bluetooth <span class="ao">Android only</span></h2>
+  <p class="lead">Plná podpora Bluetooth – sluchátka, reproduktory, autorádia a hi-fi věže a receivery s vestavěným Bluetooth.</p>
+  <ul>
+    <li>Zvuk do libovolného zařízení Bluetooth.</li>
+    <li>Ovládací tlačítka (Play / Next / Prev / Stop / hlasitost).</li>
+    <li>Název stanice a obal na displeji zařízení.</li>
+    <li>Funguje i dálkový ovladač hi-fi věže nebo receiveru: tlačítka přehrávání a přeskočení spouštějí, zastavují a přepínají stanice.</li>
+    <li>Když se zařízení odpojí, rádio se pozastaví, místo aby hrálo naplno z reproduktoru telefonu – pro pokračování stiskněte Play.</li>
+  </ul>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="android-auto">
+  <h2>Android Auto a režim auta <span class="ao">Android only</span></h2>
+  <p class="lead">Plná integrace s Android Auto – rádio v autě, bez držení telefonu a bez rozptylování.</p>
+  <p>Aby Android Auto fungovalo, musí být v aplikaci aspoň jedna stanice. Přidání, smazání nebo načtení stanice Android Auto obnoví samo, bez restartu.</p>
+  <p class="lead">Na obrazovce auta a na volantu můžete:</p>
+  <ul>
+    <li>procházet celý seznam stanic a klepnutím kteroukoli přehrát,</li>
+    <li>používat Play / Pause / Stop a další / předchozí stanici,</li>
+    <li>vidět název stanice a obal,</li>
+    <li>vidět skladbu a interpreta, když je stream hlásí,</li>
+    <li>vedle tlačítek přehrávání (Android 13 a novější) používat dvě tlačítka: posuvníky zapínají či vypínají ekvalizér, stejně jako On/Off na stránce ekvalizéru (šedá = vypnuto). Vypnutí dá čistý zvuk, nezpracovaný aplikací – správná volba, má-li auto vlastní ekvalizér. Hvězdička přidá hrající stanici do oblíbených nebo ji odebere; odebrání hudbu nezastaví. Telefon se hned srovná. Obě tlačítka se objevují jen při připojeném Android Auto,</li>
+    <li>hledat hlasem – klepněte na ikonu hledání a řekněte název nebo jeho část (viz níže).</li>
+  </ul>
+  <p>Oblíbené v autě – se zapnutým filtrem <span class="mi">star</span> i auto ukazuje a přepíná jen oblíbené.</p>
+  <h3>Nastavení ekvalizéru v autě</h3>
+  <p>Stanice znějí různě, takže křivka dobrá pro jednu nemusí sedět další. Android Auto má vedle stanic kartu <b>Presets EQU</b>: vyberte nastavení uložené přes Save EQ a použije se, aniž byste sáhli po telefonu. Hudba hraje dál, takže je můžete zkoušet jedno po druhém. Uvidíte jen nastavení, která jste uložili sami – aplikace vlastní nemá; bez uložených nastavení karta ukáže jeden řádek s touto informací.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="hlas">
+  <h2>Hledání stanic hlasem <span class="ao">Android only</span></h2>
+  <p class="lead">Dva způsoby, jak se dostat ke stanici bez psaní: pole hledání v aplikaci a asistent. V jedoucím autě je správnou volbou pole hledání.</p>
+  <h3>V autě – pole hledání</h3>
+  <p>Otevřete RadioAndroid na obrazovce auta a klepněte na ikonu hledání. Za jízdy autorádio nedovolí psát, takže nabídne mikrofon – to je způsob zadání, ne omezení.</p>
+  <p>Řekněte jen název nebo jeho kousek. Bez názvu aplikace, bez „pusť” – už jste v RadioAndroid.</p>
+  <p class="say">„Caroline”   „Top Hits”   „Blue”</p>
+  <ul>
+    <li>Vše, co odpovídá, se vrátí jako dlaždice stanic, nejlepší shoda první – klepněte na jednu a hraje.</li>
+    <li>Několik výsledků je tady normální a pomáhá; pro zúžení řekněte víc z názvu.</li>
+    <li>Prázdné hledání ukáže celý seznam stanic.</li>
+  </ul>
+  <h3>Asistent (Google Asistent / Gemini)</h3>
+  <p>Hodí se, když aplikace už hraje a nechcete se na obrazovku vůbec dívat. Má jednu podmínku a jednu pevnou podobu.</p>
+  <p>Hlas za vás RadioAndroid nespustí. Otevřete aplikaci sami – na obrazovce auta nebo na telefonu – a teprve potom požádejte o stanici. Se zavřenou aplikací odpoví asistent sám a požadavek se k vašemu seznamu stanic nikdy nedostane.</p>
+  <p class="lead">Řekněte to takto:</p>
+  <p class="say">„Pusť Groove Salad v RadioAndroid”</p>
+  <p>Důležitý je tu název aplikace na konci – ten asistentovi říká, aby požadavek předal RadioAndroid, místo aby odpověděl sám. Je to opak pole hledání, kde název aplikace jen překáží.</p>
+  <p class="tip">Vyhněte se slovu „stanice” – na mnoha obrazovkách aut pak asistent otevře Mapy a hledá čerpací stanici. Mluvte jako k hudebnímu přehrávači: „pusť”, „zapni”, „přehraj skladbu”.</p>
+  <h3>Čemu rozumí oba</h3>
+  <ul>
+    <li>Výplňová slova se ignorují – „rádio”, „skladba”, „písnička”, „pusť” apod.</li>
+    <li>Přízvuk a drobné chyby se odpouštějí – „groov salat” přesto najde Groove Salad.</li>
+    <li>Stačí část názvu – obvykle jedno slovo ze tří.</li>
+    <li>„Pusť hudbu” bez názvu obnoví naposledy poslouchanou stanici.</li>
+    <li>Play, Pauza, Další a Předchozí fungují samy o sobě a název aplikace nepotřebují.</li>
+  </ul>
+  <h3>V čem se liší</h3>
+  <p>Pole hledání smí být nejasné: ukáže všechny odpovídající stanice a nechá vás vybrat. Asistent ne – musí jednu vybrat a spustit, takže když dvě vaše stanice odpovídají stejně dobře, záměrně nespustí žádnou. Špatná stanice za jízdy je horší než žádná. Řekněte víc z názvu nebo použijte pole hledání. V každém případě příkaz, který ničemu neodpovídá, nikdy nepřeruší to, co hraje.</p>
+  <p class="tip">Pozor: oba způsoby fungují v autě (Android Auto) s otevřenou aplikací RadioAndroid. Příkazy, které by měly aplikaci spustit – „otevři Groove Salad v RadioAndroid” se zavřenou aplikací – nic neudělají. Na telefonu Gemini v nejlepším případě otevře RadioAndroid bez předání názvu stanice; tam použijte ikonu hledání na obrazovce Stations. Obě omezení jsou na straně Googlu a aplikace je nemůže opravit.</p>
+  <p class="tip">Tip: pojmenujte stanice tak, jak je vyslovujete. Název plný symbolů se hlasem hůř trefuje.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="tv">
+  <h2>Televize přes Chromecast <span class="ao">Android only</span></h2>
+  <p>Televize funguje jako zvukový výstup, stejně jako reproduktor Bluetooth. Na telefonu zvolte Chromecast jako výstup zvuku – tlačítkem výstupu na kartě přehrávače v panelu oznámení. Televize pak hraje rádio a ukazuje logo stanice, název stanice, skladbu a obal alba.</p>
+  <p>Aplikaci do televize neinstalujete – přehrávačem zůstává telefon, takže stanice přepínáte a rádio zastavujete na telefonu.</p>
+  <p class="tip">Tip: mějte telefon a Chromecast ve stejné síti Wi-Fi.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="pripojeni">
+  <h2>Ochrana streamu a opětovné připojení</h2>
+  <p class="lead">Výpadky způsobuje připojení, ne aplikace – a neměli byste pokaždé mačkat Play. Proto nemusíte.</p>
+  <p>Stream může vypadnout z důvodů, které žádná aplikace neovlivní: za jízdy klesne signál, Wi-Fi se přepíná, server stanice zakolísá. Pak se RadioAndroid sám znovu připojí a přehrávání se vrátí téměř okamžitě – bez zprávy k zavírání a bez tlačítka k mačkání.</p>
+  <p class="lead">Dva případy, které je dobré znát:</p>
+  <ul>
+    <li><span class="ao">Android only</span> Když je Wi-Fi připojená, ale nic nepřenáší – hotspot, z jehož dosahu jste odjeli – aplikace přesune přehrávání na mobilní data a ukáže „Playing via mobile data”. To čerpá datový tarif, a jakmile Wi-Fi zase funguje, aplikace se k ní sama vrátí. Když Wi-Fi zmizí úplně, zpráva zmizí a přehrávání prostě zůstane na mobilních datech.</li>
+    <li>Krátký výpadek – přepnutí Wi-Fi, chvilková ztráta signálu – obvykle neuslyšíte: rádio hraje dál z toho, co už stáhlo. Když se spojení nevrátí, přehrávání se pozastaví a čeká. Spustí se samo, jakmile jste zase online, pokud se to stane do 3 minut. Během čekání ukazuje klávesa Play Stop: klepnutím přestanete čekat. Přepnete-li mezitím stanici, po návratu sítě hraje ta nová.</li>
+  </ul>
+  <p>Nekonečné pokusy by jen vybíjely baterii, takže to aplikace nakonec vzdá a řekne, o který případ šlo. Stanice stále nedostupná: „Lost connection to this station — pick another from the list, or press &lt; or &gt;.” Žádná síť po 3 minuty: „No internet connection — playback stopped.” – až budete zase online, stiskněte Play.</p>
+  <p class="lead">Co aplikace dělá, poznáte sluchem, bez dívání na obrazovku – ve sluchátkách, v autě nebo z reproduktoru telefonu, na hlasitosti rádia:</p>
+  <ul>
+    <li>Klidná hudba s krátkým hlášením „please wait, connecting”: aplikace se ještě snaží stanici získat zpět nebo čeká na síť. Výpadek, který skončí do několika sekund, je tichý.</li>
+    <li>Rádio: je zpět. Hudba skončí, jakmile stanice znovu hraje.</li>
+    <li>Hlas říkající „connection failed”: aplikace to vzdala a čeká na Play.</li>
+  </ul>
+  <p>Hudba nikdy nehraje během telefonního hovoru a ztichne hned po Stop nebo Pause nebo po odpojení sluchátek.</p>
+  <p class="tip">Tip: když jedna stanice stále selhává, zatímco jiné hrají dobře, problém je na serveru té stanice, ne ve vašem připojení. Rozdíl nejrychleji poznáte zapnutím jiné stanice.</p>
+  <p class="tip">Tip: používáte VPN (například Tailscale)? Na mobilních datech může VPN přestat nacházet adresy stanic, a pak selžou všechny najednou, i když síť funguje. Vypněte VPN nebo její vlastní volbu DNS a rádio se hned připojí.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="pravni">
+  <h2>Právní informace</h2>
+  <p class="lead">RadioAndroid je přehrávač streamů internetového rádia. Neukládá, nesdílí ani dál nevysílá žádný zvukový obsah.</p>
+  <p>Stanice přidáváte sami zadáním veřejné adresy streamu. Tím potvrzujete, že máte právo je poslouchat a že dodržujete podmínky každého provozovatele. Práva ke každému streamu patří jeho provozovateli nebo poskytovatelům licencí.</p>
+  <p>Aplikace obsahuje pouze ukázkové stanice SomaFM a Radio France. Můžete je kdykoli smazat.</p>
+  <p>Aplikace se poskytuje „tak, jak je”. Za streamy třetích stran neodpovídáme.</p>
+  <h3>Milý uživateli</h3>
+  <p>RadioAndroid je nástroj. Jak ho použijete, záleží jen na vás. Není to aplikace, která má vše připravené bez vašeho přispění – vyžaduje trochu úsilí, ale můžete přidat každou stanici, kterou smíte poslouchat. Aplikace neklade žádná jiná omezení než to, zda stanice právě vysílá. Dělám, co můžu, aby aplikace fungovala spolehlivě. Příjemný poslech. Hodně štěstí.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="o-aplikaci">
+  <h2>O aplikaci</h2>
+  <p class="lead">RadioAndroid</p>
+  <p>Autor: Tomasz Masłowski (tmfgroup), 2026.</p>
+  <p><i>Zvláštní poděkování 12 testerům, kteří pomohli dovést tento soukromý projekt k veřejnému vydání, zejména Ianu Davidsonovi, Rudolfu K. a Nikosi Skiadasovi.</i></p>
+  <p>Podpora: <a href="../../index.html">web projektu</a> – a také „Podpořte RadioAndroid” hned níže. Nainstalovanou verzi ukazuje sama aplikace v sekci About nápovědy.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="podpora">
+  <h2>Podpořte RadioAndroid</h2>
+  <p class="lead">Je to soukromý projekt jednoho člověka. Žádná firma, žádní sponzoři, žádné reklamy.</p>
+  <p>RadioAndroid vzniká v mém volném čase a za mé vlastní peníze – vývojářský účet, testovací zařízení, hodiny práce. Všechny funkce aplikace jsou dostupné všem: každá stanice, ekvalizér, playlisty, pozadí, Android Auto. Neexistuje placená verze a nic není zamčené.</p>
+  <p class="lead">Chcete-li pomoci</p>
+  <ul>
+    <li>Klepněte na hrnek <span class="mi">local_cafe</span> v horní liště. Na té stránce jsou dva odkazy na příspěvek; oba se otevřou v běžném prohlížeči.</li>
+  </ul>
+  <p class="tip">Příspěvek je zcela dobrovolný a v aplikaci nic nemění. Neodemyká funkce ani nedává výhody – podporovatelé i všichni ostatní používají úplně stejný RadioAndroid.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+
+<section id="technika">
+  <h2>Technika a kompatibilita</h2>
+  <p>Aplikace je napsána v C# s .NET MAUI, na .NET 10.</p>
+  <h3>Hybridní režim – dva zvukové enginy <span class="ao">Android only</span></h3>
+  <p>Aplikace hraje dvěma enginy a pro každou stanici sama zvolí ten správný:</p>
+  <ul>
+    <li><b>VLC</b> – LibVLC (licence LGPL). Hraje většinu stanic.</li>
+    <li><b>EXO</b> – ExoPlayer / AndroidX Media3 (licence Apache 2.0). Hraje stanice HLS (.m3u8).</li>
+  </ul>
+  <p>Ekvalizér a vaše nastavení fungují v obou úplně stejně – nemusíte nic nastavovat.</p>
+  <p>Podporuje Android 8 a novější (API 26+), testováno do Androidu 17.</p>
+  <ul>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Windows</b> – stejné rádio pro počítače s Windows, v Microsoft Store.</li>
+    <li><span class="mi">desktop_windows</span> <b>RadioA for Linux</b> – stejné rádio pro počítače s Linuxem, jako balíček .deb (Debian, Ubuntu, Linux Mint).</li>
+  </ul>
+  <p>Více o obou na <a href="../../index.html">webu RadioAndroid</a>. Licence komponent s otevřeným kódem: viz <a href="#licence">Licence</a>.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+<section id="licence">
+  <h2>Licence</h2>
+  <p class="tip">Informativní překlad. V případě pochybností platí anglický text v aplikaci (nápověda → Licenses).</p>
+  <h3>RadioAndroid (tato aplikace)</h3>
+  <p class="lead">Copyright © 2026 Tomasz Masłowski. Všechna práva vyhrazena.</p>
+  <p>RadioAndroid lze zdarma stáhnout a používat pro osobní, nekomerční účely. Aplikaci nesmíte prodávat, pronajímat, šířit ani znovu publikovat, ani ji dekompilovat, zpětně analyzovat či upravovat – kromě rozsahu, který výslovně povolují licence přiložených komponent s otevřeným kódem (zejména LGPL-2.1 povoluje zpětnou analýzu a úpravy potřebné k ladění a nahrazení knihovny LibVLC). Aplikace se poskytuje „tak, jak je”, bez jakékoli záruky. Tato licence se vztahuje na aplikaci samotnou; komponenty s otevřeným kódem, které používá, si ponechávají vlastní licence uvedené níže.</p>
+  <h3>Komponenty s otevřeným kódem</h3>
+  <ul>
+    <li><b>LibVLC 3.7.0-beta a LibVLCSharp 3.10.2</b> — GNU Lesser General Public License v2.1 nebo novější (LGPL-2.1-or-later). Copyright © VideoLAN. Oficiální, neupravená sestavení VideoLAN. Zdrojový kód: <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a></li>
+    <li><b>AndroidX Media3 / ExoPlayer 1.11.1</b> — Apache License 2.0. Copyright © The Android Open Source Project. Zdrojový kód: <a href="https://github.com/androidx/media">github.com/androidx/media</a></li>
+    <li><b>Material Icons</b> — Apache License 2.0. Copyright © Google LLC. Ikony na lištách a v seznamu stanic. Zdroj: <a href="https://github.com/google/material-design-icons">github.com/google/material-design-icons</a></li>
+    <li><b>.NET MAUI 10.0.130 a Microsoft.Extensions.*</b> — MIT License. Copyright © Microsoft Corporation a .NET Foundation. Zdrojový kód: <a href="https://github.com/dotnet/maui">github.com/dotnet/maui</a></li>
+    <li><b>CommunityToolkit.Maui 16.0.0</b> — MIT License. Copyright © .NET Foundation and Contributors. Zdrojový kód: <a href="https://github.com/CommunityToolkit/Maui">github.com/CommunityToolkit/Maui</a></li>
+    <li><b>Vazební knihovny Xamarin.AndroidX.*</b> (včetně Media3 a Media) — MIT License pro vazby (Copyright © Microsoft), Apache License 2.0 pro zabalené knihovny AndroidX (Copyright © The Android Open Source Project). Zdrojový kód: <a href="https://github.com/dotnet/android-libraries">github.com/dotnet/android-libraries</a></li>
+    <li><b>Písmo Doto</b> — SIL Open Font License 1.1. Copyright © 2024 The Doto Project Authors. Bodová písmena stylu Vintage; přiloženo jako jeden pevný řez omezený na latinku. Zdroj: <a href="https://github.com/oliverlalan/Doto">github.com/oliverlalan/Doto</a></li>
+  </ul>
+  <p class="tip">Všechny knihovny s otevřeným kódem se používají beze změn, v distribuované podobě, a jsou linkovány dynamicky. Jejich zdrojový kód nebyl upraven. Jedinou výjimkou je písmo Doto: přiloženo jako zkrácená kopie (jeden řez, jen latinka), což licence povoluje.</p>
+  <h3>Ochranné známky a uvedení původu</h3>
+  <p class="tip">VLC, LibVLC a VideoLAN jsou ochranné známky organizace VideoLAN. ExoPlayer, Media3 a Android jsou ochranné známky Google LLC. RadioAndroid je nezávislá aplikace a není spojena s VideoLAN ani Googlem, ani jimi sponzorována či schválena. Výše uvedené názvy enginů jsou informativním uvedením původu, které vyžadují licence LGPL-2.1 a Apache-2.0 těchto knihoven – jako prosté textové odkazy na oficiální stránky projektů, odkud lze software i zdrojový kód stáhnout. Nejsou reklamou ani známkou schválení a nepoužívají se žádná loga třetích stran.</p>
+  <a class="top" href="#obsah">⤴ Obsah</a>
+</section>
+</main>
+
+<footer>
+  Děkujeme, že používáte RadioAndroid · <a href="../../index.html">RadioAndroid</a> · Autor: Tomasz Masłowski (tmfgroup)
+</footer>
+</body>
+</html>
