@@ -830,7 +830,7 @@ public override void OnCreate()
     // Without it, AA and Bluetooth controls work initially but stop after inactivity
     SessionToken = _mediaSession.SessionToken;
 
-    _mediaSession.IsActive = true;
+    _mediaSession.Active = true;
 }
 ```
 
@@ -843,7 +843,7 @@ These are the points that were not obvious.
 
 #### How it works
 
-LibVLC exposes the equalizer API via the `AudioEqualizer` and `MediaPlayer` classes. You can create an equalizer, set band gains, and assign it to the player.
+LibVLC exposes the equalizer API via the `Equalizer` and `MediaPlayer` classes. You can create an equalizer, set band gains, and assign it to the player.
 
 #### Example: Configuring the equalizer (10 bands in the UI)
 
@@ -851,21 +851,21 @@ LibVLC exposes the equalizer API via the `AudioEqualizer` and `MediaPlayer` clas
 using LibVLCSharp.Shared;
 
 // Create equalizer instance
-var equalizer = new AudioEqualizer();
+var equalizer = new Equalizer();
 
-// Set gain for each band (example values)
-equalizer.SetAmp(0, 3.0f); // Band 0: +3dB
-equalizer.SetAmp(1, -2.0f); // Band 1: -2dB
+// Set gain for each band (example values) - the gain comes first, then the band
+equalizer.SetAmp(3.0f, 0); // Band 0: +3dB
+equalizer.SetAmp(-2.0f, 1); // Band 1: -2dB
 // ... repeat for other bands as needed
 
 // Optionally set preamp
-equalizer.Preamp = 0.0f;
+equalizer.SetPreamp(0.0f);
 
 // Assign equalizer to MediaPlayer
 mediaPlayer.SetEqualizer(equalizer);
 
 // To disable equalizer:
-mediaPlayer.SetEqualizer(null);
+mediaPlayer.UnsetEqualizer();
 ```
 
 #### Practical notes
@@ -878,14 +878,15 @@ mediaPlayer.SetEqualizer(null);
 #### Example: Displaying band frequencies
 
 ```csharp
-for (int i = 0; i < AudioEqualizer.BandCount; i++)
+using var equalizer = new Equalizer();
+for (uint i = 0; i < equalizer.BandCount; i++)
 {
-    float freq = AudioEqualizer.GetBandFrequency(i);
+    float freq = equalizer.BandFrequency(i);
     Console.WriteLine($"Band {i}: {freq} Hz");
 }
 ```
 
-**Reference:** [LibVLCSharp AudioEqualizer API](https://code.videolan.org/videolan/LibVLCSharp/-/blob/master/LibVLCSharp/AudioEqualizer.cs)
+**Reference:** [LibVLCSharp Equalizer API](https://code.videolan.org/videolan/LibVLCSharp/-/blob/3.x/src/LibVLCSharp/Shared/Equalizer.cs)
 
 ---
 
@@ -1103,7 +1104,7 @@ var artUri = $"android.resource://{PackageName}/drawable/radio1";
 var metadata = new MediaMetadataCompat.Builder()
     .PutString(MediaMetadataCompat.MetadataKeyTitle, stationName)
     .PutString(MediaMetadataCompat.MetadataKeyArtist, artist)
-    // Bitmap — for Bluetooth and Android Auto
+    // Bitmap — for Bluetooth and Android Auto (keep it small, see §13)
     .PutBitmap(MediaMetadataCompat.MetadataKeyAlbumArt, bitmap)
     .PutBitmap(MediaMetadataCompat.MetadataKeyDisplayIcon, bitmap)
     // URI — for AAOS (resolves cross-process via ContentResolver)
@@ -1146,7 +1147,7 @@ var desc = new MediaDescriptionCompat.Builder()
 ```csharp
 var builder = new Notification.Builder(this, channelId)
     .SetContentTitle(title)
-    .SetSmallIcon(Resource.Mipmap.appicon)
+    .SetSmallIcon(Resource.Drawable.ic_notification)  // one colour; a colour app icon shows as a blank disc
     .SetLargeIcon(bitmap)  // ← AAOS fallback
     .SetStyle(new Notification.MediaStyle()
         .SetMediaSession(sessionToken));
@@ -1510,7 +1511,7 @@ private bool StopPlayerBounded(string caller)
         return false;                       // completed normally
 
     // Stop() is still blocked in a stuck network read — abandon the player,
-    // build a fresh one, dispose the wedged instances much later.
+    // build a fresh one, dispose the wedged one only after its own Stop() has returned.
     RecoverFromWedgedPlayer(player);
     return true;
 }
@@ -2083,7 +2084,7 @@ Everything is drawn with MAUI's own `GraphicsView` and `IDrawable`, without imag
 // Skeleton — palette lookup only
 static class VuPalettes
 {
-    // 8 palettes × 3 stops each — actual colour values not published
+    // 9 palettes × 3 stops each — actual colour values not published
     static readonly Color[][] _palettes = { /* ... */ };
 
     public static VuPalette Get(int index) => new(_palettes[index % _palettes.Length]);
