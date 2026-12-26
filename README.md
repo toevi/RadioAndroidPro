@@ -351,7 +351,7 @@ Building a radio app sounds straightforward. Play a URL. Show a title. Stop when
 
 It is not straightforward. Not on Android, not with LibVLC, not in .NET MAUI, and not when the app needs to survive real-world conditions: network drops, phone calls, Bluetooth reconnects, Android Auto on a car head unit, and a native audio engine that deadlocks permanently if you call it from the wrong thread.
 
-This section describes what we ran into and what we concluded, not our implementation: problems that had no answer in any official documentation — only in crash logs, native debugger sessions, and LibVLC C source code. Each section is a problem that was hit in production, diagnosed, and fixed.
+This section documents the problems that had no answer in any official documentation — only in crash logs, native debugger sessions, and LibVLC C source code. Each section is a problem that was hit in production, diagnosed, and fixed.
 
 If you are building a radio or audio app with this stack and hitting walls, this is for you.
 
@@ -377,6 +377,47 @@ Leave the callback first, act later. The event handler should only pass the info
 
 The usual examples stop or restart the player right inside the handler. That works in a demo where a person clicks buttons, and freezes in production, where the network decides when events arrive.
 
+**The wrong pattern — do not do this**
+
+```csharp
+_mediaPlayer.EndReached += (sender, e) =>
+{
+    // ❌ DEADLOCK — this runs on a native VLC thread
+    // VLC holds internal mutexes while firing this event
+    _mediaPlayer.Stop();       // tries to acquire the same mutexes → freeze
+    _mediaPlayer.Media = null; // same problem
+    StartReconnect();          // if this calls Play() → freeze
+};
+```
+
+**The correct pattern**
+
+```csharp
+_mediaPlayer.EndReached += (sender, e) =>
+{
+    // ✅ Get off the native thread immediately — no VLC calls here
+    Task.Run(() => HandleEndReached());
+};
+
+_mediaPlayer.EncounteredError += (sender, e) =>
+{
+    Task.Run(() => HandleError());
+};
+
+_mediaPlayer.Stopped += (sender, e) =>
+{
+    Task.Run(() => HandleStopped());
+};
+
+private void HandleEndReached()
+{
+    // ✅ Now on thread pool — safe to call VLC methods
+    _mediaPlayer.Stop();
+    _mediaPlayer.Media = null;
+    StartReconnect();
+}
+```
+
 ---
 
 ### 2. SIGSEGV from LibVLCSharp Native Memory
@@ -399,6 +440,97 @@ Discipline about what may still use a stream when the player lets go of it, in e
 
 A second lesson came with it: a "stopped" event from the previous station can arrive after the next one has started. An app that believes it shows the wrong state.
 
+**The crash scenario**
+
+```csharp
+// Background metadata polling — runs every 2 seconds
+private async Task PollMetadataAsync()
+{
+    while (true)
+    {
+        await Task.Delay(2000);
+        // ❌ If Media was set to null between the delay and this line,
+        // native memory is already freed → SIGSEGV
+        var title = _mediaPlayer.Media?.Meta(MetadataType.Title);
+    }
+}
+
+// Meanwhile, on station switch:
+private void SwitchStation(string url)
+{
+    _mediaPlayer.Stop();
+    _mediaPlayer.Media = null; // ← native memory freed here
+    _mediaPlayer.Media = new Media(_libVlc, new Uri(url));
+    _mediaPlayer.Play();
+}
+```
+
+**The correct pattern**
+
+```csharp
+private CancellationTokenSource _metadataCts;
+private volatile bool _mediaReleasing = false;
+
+private async Task PollMetadataAsync(CancellationToken ct)
+{
+    while (!ct.IsCancellationRequested)
+    {
+        await Task.Delay(2000, ct);
+
+        // ✅ Check guard before touching native objects
+        if (_mediaReleasing) break;
+
+        try
+        {
+            var title = _mediaPlayer.Media?.Meta(MetadataType.Title);
+            UpdateUI(title);
+        }
+        catch (Exception)
+        {
+            // Native boundary — exceptions here can indicate freed memory
+            break;
+        }
+    }
+}
+
+private void SwitchStation(string url)
+{
+    // ✅ Step 1: Signal all consumers to stop
+    _mediaReleasing = true;
+
+    // ✅ Step 2: Cancel and wait for polling to stop
+    _metadataCts?.Cancel();
+    _metadataCts?.Dispose();
+
+    // ✅ Step 3: Give background tasks a moment to exit
+    // Thread.Sleep(50) is intentional here — not a hack.
+    // LibVLC has a known internal micro-freeze during media teardown on the native side.
+    // Without this pause, the cancellation token is set but the polling loop hasn't had
+    // a chance to observe it and exit before native memory is freed below.
+    // 50ms is the minimum reliable window; removing it reintroduces SIGSEGV crashes.
+    Thread.Sleep(50);
+
+    // ✅ Step 4: Now safe to free native memory
+    _mediaPlayer.Stop();
+    var oldMedia = _mediaPlayer.Media;
+    _mediaPlayer.Media = null;
+    oldMedia?.Dispose();
+
+    // ✅ Step 5: Reset guard and start new media
+    _mediaReleasing = false;
+    _metadataCts = new CancellationTokenSource();
+
+    var newMedia = new Media(_libVlc, new Uri(url));
+    newMedia.AddOption(":network-caching=5000");
+    newMedia.AddOption(":live-caching=5000");
+    newMedia.AddOption(":http-reconnect");
+    _mediaPlayer.Media = newMedia;
+
+    _ = PollMetadataAsync(_metadataCts.Token);
+    _mediaPlayer.Play();
+}
+```
+
 ---
 
 ### 3. Foreground Service Crash on Android 12 / 12.1 (API 31–32)
@@ -418,6 +550,78 @@ Additionally, `API 31–32` has a broken interaction with `StopForeground()`. Ca
 **What helped**
 
 Show the notification first, at once, on **every** command the service receives, and do the real work afterwards. The rule is easy to follow at the first start and easy to forget at a station change.
+
+**The crash sequence on API 31–32**
+
+```csharp
+// ❌ This works on API 33+, crashes on API 31-32
+[return: GeneratedEnum]
+public override StartCommandResult OnStartCommand(Intent intent, StartCommandFlags flags, int startId)
+{
+    var url = intent.GetStringExtra("station_url");
+
+    // Some async prep work here...
+    Task.Run(async () =>
+    {
+        await PrepareMediaAsync(url); // ← async gap here
+        StartForeground(NotificationId, BuildNotification()); // ← too late on API 31-32
+        _mediaPlayer.Play();
+    });
+
+    return StartCommandResult.Sticky;
+}
+```
+
+**The correct pattern for API 31–32**
+
+```csharp
+[return: GeneratedEnum]
+public override StartCommandResult OnStartCommand(Intent intent, StartCommandFlags flags, int startId)
+{
+    // ✅ Call StartForeground immediately — before any async work
+    StartForeground(NotificationId, BuildNotification());
+
+    var action = intent?.Action;
+    var url = intent?.GetStringExtra("station_url");
+
+    Task.Run(async () =>
+    {
+        switch (action)
+        {
+            case "ACTION_PLAY":
+                await StartPlaybackAsync(url);
+                break;
+            case "ACTION_STOP":
+                StopPlayback();
+                StopForegroundCompat(); // ← compatibility shim
+                break;
+        }
+        UpdateNotification();
+    });
+
+    return StartCommandResult.Sticky;
+}
+
+private void StopForegroundCompat()
+{
+    if (Build.VERSION.SdkInt >= BuildVersionCodes.N)
+    {
+        if (Build.VERSION.SdkInt >= BuildVersionCodes.S &&
+            Build.VERSION.SdkInt <= (BuildVersionCodes)32)
+        {
+            StopForeground(true); // bool overload still works on 31-32
+        }
+        else
+        {
+            StopForeground(StopForegroundFlags.Remove);
+        }
+    }
+    else
+    {
+        StopForeground(true);
+    }
+}
+```
 
 > **Testing tip:** use an API 31 or 32 image. Newer versions do not show this fault.
 
@@ -463,6 +667,127 @@ With 20 or 30 stations only the first 10 appeared in the car. No error, no "more
 
 **What helped:** a tree with two levels. The top level holds a few tabs, today **All stations**, **★ Favorites** and **Presets EQU** (equalizer presets); the stations sit below them as tiles with their logos.
 
+When the head unit supports pagination, it calls the **three-argument** overload of `OnLoadChildren` and passes a `Bundle` with two keys:
+
+```csharp
+// These constants are in MediaBrowserCompat:
+// MediaBrowserCompat.ExtraPage      — zero-based page index (0 = first page)
+// MediaBrowserCompat.ExtraPageSize  — how many items per page
+```
+
+**The wrong pattern — flat list at root**
+
+```csharp
+// ❌ Flat list — works fine with 8 stations, silently loses stations 11+ on most head units
+public override void OnLoadChildren(string parentId, Result result)
+{
+    var items = new List<MediaBrowserCompat.MediaItem>();
+    foreach (var station in _stations)
+        items.Add(CreateStation(station.Id, station.Name, station.Url));
+
+    var javaList = new ArrayList();
+    foreach (var item in items) javaList.Add(item);
+    result.SendResult(javaList);
+}
+```
+
+**The recommended pattern — two-level browse hierarchy**
+
+```csharp
+private const string BrowseIdAllStations = "__ALL_STATIONS__";
+
+public override void OnLoadChildren(string parentId, Result result)
+{
+    var mediaItems = new List<MediaBrowserCompat.MediaItem>();
+
+    if (parentId == "__ROOT__")
+    {
+        // ✅ Root: one browsable folder — always visible regardless of page size
+        var iconUri = Android.Net.Uri.Parse($"android.resource://{PackageName}/drawable/radio1");
+        var categoryDesc = new MediaDescriptionCompat.Builder()
+            .SetMediaId(BrowseIdAllStations)
+            .SetTitle("All Stations")
+            .SetSubtitle("Browse all radio stations")
+            .SetIconUri(iconUri)
+            .Build();
+        mediaItems.Add(new MediaBrowserCompat.MediaItem(
+            categoryDesc,
+            MediaBrowserCompat.MediaItem.FlagBrowsable));
+    }
+    else if (parentId == BrowseIdAllStations)
+    {
+        // ✅ Category: all stations — returned in full; head unit pages them as needed
+        lock (_queueGate)
+        {
+            _stations = LoadStationsFromFile();
+            try { _mediaSession.SetQueue(BuildQueueItems(_stations)); } catch { }
+        }
+        for (int i = 0; i < _stations.Count; i++)
+            mediaItems.Add(CreateStation(ToMediaId(i), _stations[i].Name, _stations[i].Url));
+    }
+
+    var javaList = new ArrayList();
+    foreach (var item in mediaItems) javaList.Add(item);
+    result.SendResult(javaList);
+}
+```
+
+**Implementing the three-argument overload for head units that request explicit pagination**
+
+Some head units call the three-argument version directly. To handle those correctly, override it and respect the page/size parameters:
+
+```csharp
+public override void OnLoadChildren(string parentId, Result result, Bundle options)
+{
+    int page = options?.GetInt(MediaBrowserCompat.ExtraPage, 0) ?? 0;
+    int pageSize = options?.GetInt(MediaBrowserCompat.ExtraPageSize, int.MaxValue) ?? int.MaxValue;
+
+    if (parentId == BrowseIdAllStations)
+    {
+        var allStations = LoadStationsFromFile();
+        var paged = allStations
+            .Skip(page * pageSize)
+            .Take(pageSize)
+            .ToList();
+
+        var mediaItems = new List<MediaBrowserCompat.MediaItem>();
+        for (int i = 0; i < paged.Count; i++)
+        {
+            int globalIndex = page * pageSize + i;
+            mediaItems.Add(CreateStation(ToMediaId(globalIndex), paged[i].Name, paged[i].Url));
+        }
+
+        var javaList = new ArrayList();
+        foreach (var item in mediaItems) javaList.Add(item);
+        result.SendResult(javaList);
+        return;
+    }
+
+    // Fall back to non-paginated overload for root and unknown IDs
+    OnLoadChildren(parentId, result);
+}
+```
+
+**Content style hints — grid vs list display**
+
+Android Auto and AAOS support display hints that control whether items are shown as a grid (tiles) or a list. These are set via extras on the `BrowserRoot` returned from `OnGetRoot()`:
+
+```csharp
+// Values: 1 = list, 2 = grid
+private const int ContentStyleList = 1;
+private const int ContentStyleGrid = 2;
+
+public override BrowserRoot OnGetRoot(string clientPackageName, int clientUid, Bundle rootHints)
+{
+    var extras = new Bundle();
+    // Show browsable items (folders) as a list
+    extras.PutInt("android.media.browse.CONTENT_STYLE_BROWSABLE_HINT", ContentStyleList);
+    // Show playable items (stations) as a list
+    extras.PutInt("android.media.browse.CONTENT_STYLE_PLAYABLE_HINT", ContentStyleList);
+    return new BrowserRoot("__ROOT__", extras);
+}
+```
+
 > **Testing tip:** test with more than ten stations in the Desktop Head Unit. A short test list never shows the fault.
 
 #### Issue B: Circular navigation on Next/Previous
@@ -470,6 +795,15 @@ With 20 or 30 stations only the first 10 appeared in the car. No error, no "more
 In the Android Auto interface, there is no visible end-of-list indicator. When your Next/Previous logic wraps from the last station back to the first (or vice versa), users have no way to know they've cycled. This is intentional app behavior for in-car use but non-obvious in the AA interface.
 
 Write it down for whoever maintains the code next, or somebody will "fix" it.
+
+```csharp
+private int GetNextStationIndex(int currentIndex)
+{
+    // Intentional circular wrap — there is no end-of-list indicator in Android Auto
+    // Last station → wraps to first; First station ← wraps to last
+    return (currentIndex + 1) % _stations.Count;
+}
+```
 
 #### Issue C: AndroidX.Lifecycle version pinning
 
@@ -480,6 +814,25 @@ The fix is to explicitly pin all Lifecycle packages in your `.csproj`. The full 
 #### Issue D: Media session stops responding
 
 When the media session and the browser service are not connected to each other, steering-wheel and Bluetooth buttons work at first and stop after a period of inactivity. Because it works at first, it passes a short test.
+
+```csharp
+public override void OnCreate()
+{
+    base.OnCreate();
+
+    _mediaSession = new MediaSessionCompat(this, "RadioAndroidPRO");
+    _mediaSession.SetCallback(new MediaSessionCallback(this));
+    _mediaSession.SetFlags(
+        MediaSessionCompat.FlagHandlesMediaButtons |
+        MediaSessionCompat.FlagHandlesTransportControls);
+
+    // ✅ This line is mandatory — connects session to browser service
+    // Without it, AA and Bluetooth controls work initially but stop after inactivity
+    SessionToken = _mediaSession.SessionToken;
+
+    _mediaSession.IsActive = true;
+}
+```
 
 ---
 
@@ -492,12 +845,45 @@ These are the points that were not obvious.
 
 LibVLC exposes the equalizer API via the `AudioEqualizer` and `MediaPlayer` classes. You can create an equalizer, set band gains, and assign it to the player.
 
+#### Example: Configuring the equalizer (10 bands in the UI)
+
+```csharp
+using LibVLCSharp.Shared;
+
+// Create equalizer instance
+var equalizer = new AudioEqualizer();
+
+// Set gain for each band (example values)
+equalizer.SetAmp(0, 3.0f); // Band 0: +3dB
+equalizer.SetAmp(1, -2.0f); // Band 1: -2dB
+// ... repeat for other bands as needed
+
+// Optionally set preamp
+equalizer.Preamp = 0.0f;
+
+// Assign equalizer to MediaPlayer
+mediaPlayer.SetEqualizer(equalizer);
+
+// To disable equalizer:
+mediaPlayer.SetEqualizer(null);
+```
+
 #### Practical notes
 
 - Ask the library for its bands and frequencies instead of assuming them.
 - Changes work at once, during playback.
 - The setting belongs to the player: after the engine is rebuilt it has to be applied again.
 - With two engines, the same slider has to sound the same in both. That took more work than the screen itself.
+
+#### Example: Displaying band frequencies
+
+```csharp
+for (int i = 0; i < AudioEqualizer.BandCount; i++)
+{
+    float freq = AudioEqualizer.GetBandFrequency(i);
+    Console.WriteLine($"Band {i}: {freq} Hz");
+}
+```
 
 **Reference:** [LibVLCSharp AudioEqualizer API](https://code.videolan.org/videolan/LibVLCSharp/-/blob/master/LibVLCSharp/AudioEqualizer.cs)
 
@@ -646,11 +1032,31 @@ Reconstructor PLS (PLS tab → Reconstructor) builds a brand-new playlist out of
 
 A deliberate product decision compounds this: the merged list is **never sorted automatically** (not alphabetically, not by source). The load order is preserved and the user arranges everything by hand. The app's guiding principle is "no restrictions — the user decides the order." Because the export step writes items in their current collection order, the user's arrangement flows into the saved file for free.
 
+```csharp
+// Skeleton — structure only
+private ObservableCollection<SelectableStacja> _items = new();   // not List<T>
+
+// XAML: <CollectionView CanReorderItems="True" ItemsSource="{...}">
+// On load: merge files, dedup by name, NO OrderBy — keep load order.
+```
+
 **Gotcha 2 — the `Switch` echo trap (a master "Select all" toggle)**
 
 A single `Switch` acts as a master "select all / clear all". The naive implementation — flip every item in the `Toggled` handler, and write the switch back to reflect "are all selected?" — creates a feedback loop, because **setting `Switch.IsToggled` in code raises the `Toggled` event again**. On Android this echo can fire **asynchronously**, so a synchronous "suppress" flag set around the assignment is already cleared by the time the echo arrives. The echoed `Toggled(false)` is then treated as a real user command and clears the whole selection — the switch visibly "springs back and deselects everything."
 
 The robust fix does not rely on timing. The handler acts **only when the requested value differs from the current reality**; any echo (where the value already matches reality) is ignored. This is immune to whether `Toggled` fires synchronously or asynchronously.
+
+```csharp
+// Skeleton — the echo-proof master toggle
+private void OnSelectAllToggled(object sender, ToggledEventArgs e)
+{
+    bool allSelected = _items.Count > 0 && _items.All(s => s.IsSelected);
+    if (e.Value == allSelected) return;   // echo from programmatic sync → ignore
+
+    foreach (var it in _items) it.IsSelected = e.Value;   // real user intent
+    UpdateSelCount();                                     // refresh label + switch
+}
+```
 
 > **The general lesson:** any time you write a control's value back to "reflect state" while the same control raises an event on change, assume the event can re-enter — and on Android, assume it can re-enter *asynchronously*. Guard by comparing intent to reality, not with a synchronous suppress flag.
 
@@ -673,6 +1079,78 @@ This is not documented in a single clear place. The Android developer docs menti
 **What helped**
 
 Give both: the picture itself for Bluetooth and Android Auto, and an address of the picture for AAOS. The same applies to the station list and the queue, not only to the "now playing" card, and the address has to use the resource's name rather than its number, which some builds do not resolve.
+
+**The wrong pattern — works on BT and AA, fails on AAOS**
+
+```csharp
+// ❌ Bitmap-only — BT and AA display it, AAOS ignores it
+var bitmap = BitmapFactory.DecodeResource(Resources, Resource.Drawable.radio1);
+var metadata = new MediaMetadataCompat.Builder()
+    .PutString(MediaMetadataCompat.MetadataKeyTitle, stationName)
+    .PutString(MediaMetadataCompat.MetadataKeyArtist, artist)
+    .PutBitmap(MediaMetadataCompat.MetadataKeyAlbumArt, bitmap)
+    .Build();
+_mediaSession.SetMetadata(metadata);
+```
+
+**The correct pattern — works on BT, AA, and AAOS**
+
+```csharp
+// ✅ Bitmap + URI — covers all three platforms
+var bitmap = BitmapFactory.DecodeResource(Resources, Resource.Drawable.radio1);
+var artUri = $"android.resource://{PackageName}/drawable/radio1";
+
+var metadata = new MediaMetadataCompat.Builder()
+    .PutString(MediaMetadataCompat.MetadataKeyTitle, stationName)
+    .PutString(MediaMetadataCompat.MetadataKeyArtist, artist)
+    // Bitmap — for Bluetooth and Android Auto
+    .PutBitmap(MediaMetadataCompat.MetadataKeyAlbumArt, bitmap)
+    .PutBitmap(MediaMetadataCompat.MetadataKeyDisplayIcon, bitmap)
+    // URI — for AAOS (resolves cross-process via ContentResolver)
+    .PutString(MediaMetadataCompat.MetadataKeyAlbumArtUri, artUri)
+    .PutString(MediaMetadataCompat.MetadataKeyArtUri, artUri)
+    .PutString(MediaMetadataCompat.MetadataKeyDisplayIconUri, artUri)
+    .Build();
+_mediaSession.SetMetadata(metadata);
+```
+
+**Browse tree and queue — also need URIs**
+
+```csharp
+// Browse tree items (OnLoadChildren → CreateStation)
+var iconUri = $"android.resource://{PackageName}/drawable/radio1";
+var metadata = new MediaMetadataCompat.Builder()
+    .PutString(MediaMetadataCompat.MetadataKeyMediaId, id)
+    .PutString(MediaMetadataCompat.MetadataKeyTitle, name)
+    .PutString(MediaMetadataCompat.MetadataKeyMediaUri, url)
+    .PutString(MediaMetadataCompat.MetadataKeyAlbumArtUri, iconUri)
+    .PutString(MediaMetadataCompat.MetadataKeyDisplayIconUri, iconUri)
+    .Build();
+return new MediaBrowserCompat.MediaItem(
+    metadata.Description,
+    MediaBrowserCompat.MediaItem.FlagPlayable);
+
+// Queue items (BuildQueueItems)
+var iconAndroidUri = Android.Net.Uri.Parse(
+    $"android.resource://{PackageName}/drawable/radio1");
+var desc = new MediaDescriptionCompat.Builder()
+    .SetMediaId(mediaId)
+    .SetTitle(stationName)
+    .SetMediaUri(Android.Net.Uri.Parse(streamUrl))
+    .SetIconUri(iconAndroidUri)
+    .Build();
+```
+
+**Notification large icon**
+
+```csharp
+var builder = new Notification.Builder(this, channelId)
+    .SetContentTitle(title)
+    .SetSmallIcon(Resource.Mipmap.appicon)
+    .SetLargeIcon(bitmap)  // ← AAOS fallback
+    .SetStyle(new Notification.MediaStyle()
+        .SetMediaSession(sessionToken));
+```
 
 > **If you are porting from Android Auto to AAOS:** artwork that works in one does not have to work in the other.
 
@@ -830,6 +1308,15 @@ Google Play's pre-launch robot connects to the `MediaBrowserService` programmati
 
 The review tool and the car's system connect under their own names, so the answer must be valid for them as well, never `null`.
 
+```csharp
+public override BrowserRoot OnGetRoot(string clientPackageName, int clientUid, Bundle rootHints)
+{
+    // Allow AAOS media framework and Android Auto
+    // Do not whitelist-only known packages — the review robot uses its own package name
+    return new BrowserRoot(MediaRoot, null);
+}
+```
+
 ---
 
 #### Requirement 6: `OnLoadChildren()` must return results synchronously (or signal completion)
@@ -837,6 +1324,14 @@ The review tool and the car's system connect under their own names, so the answe
 The Play review robot calls `OnLoadChildren()` and expects a result within a timeout. If your implementation defers the result and never calls `result.SendResult()` (or calls it too late), the review times out and the submission fails.
 
 Every path has to end with an answer, also the one with an error. An empty list is a valid answer; silence is not.
+
+```csharp
+public override void OnLoadChildren(string parentId, Result result)
+{
+    var items = BuildStationList(); // synchronous preferred
+    result.SendResult(new JavaList<MediaBrowserCompat.MediaItem>(items));
+}
+```
 
 ---
 
@@ -930,6 +1425,19 @@ A short list for code reviews. Every line has a crash or a freeze behind it.
 | A stop can wait for the network | On the main thread the system calls it "not responding" |
 | "Buffering" can be reported forever | It does not prove that anything plays |
 
+**Cleanup ordering — must be followed in every reset path**
+
+```
+1. _metaPollCts?.Cancel()                    ← stop polling
+2. _currentMediaForMeta.MetaChanged -= ...   ← detach handler
+3. _currentMediaForMeta = null               ← clear cached ref
+4. Thread.Sleep(50)                          ← wait for native teardown
+5. MediaPlayer.Stop()                        ← stop engine
+6. var old = MediaPlayer.Media
+7. MediaPlayer.Media = null                  ← free native memory
+8. old?.Dispose()                            ← explicit native dispose
+```
+
 **Quick diagnostic: which symptom points where**
 
 | Symptom | Likely cause | Section |
@@ -960,6 +1468,18 @@ Section §1 covers the *native-thread deadlock* (calling VLC from inside a VLC e
 
 Keeping the engine away from the main thread, so the screen never waits for the network. It has a price: a stuck engine can then block other things, which is the next chapter.
 
+```csharp
+// A BlockingCollection<Action> consumed by one long-lived background thread.
+private static readonly BlockingCollection<Action> _vlcCommandQueue = new();
+private static Thread? _vlcCommandThread;   // Name = "VlcCommandThread", IsBackground
+
+private static void RunOnVlcThread(Action action)
+{
+    EnsureVlcCommandThread();
+    _vlcCommandQueue.Add(action);   // enqueue; the loop drains it in order
+}
+```
+
 ---
 
 ### 12. HLS Packet-Loss Freeze — When Stop Never Returns
@@ -977,7 +1497,24 @@ When HLS loses segments, VLC's input thread gets stuck in a blocking network rea
 
 **What helped**
 
-The app no longer depends on the engine's good will: a stuck engine cannot take the buttons away, and silence is recognised as silence. This was one of the longest investigations in the project, because the obvious ways out crashed the app a moment later. How it is done stays with the app.
+The app no longer depends on the engine's good will: a stuck engine cannot take the buttons away, and silence is recognised as silence. This was one of the longest investigations in the project, because the obvious ways out crashed the app a moment later.
+
+```csharp
+private bool StopPlayerBounded(string caller)
+{
+    var player = MediaPlayerInstance;
+    if (player == null) return false;
+
+    var stopTask = Task.Run(() => { try { player.Stop(); } catch { } });
+    if (stopTask.Wait(StopVlcTimeoutMs))   // 6 s cap
+        return false;                       // completed normally
+
+    // Stop() is still blocked in a stuck network read — abandon the player,
+    // build a fresh one, dispose the wedged instances much later.
+    RecoverFromWedgedPlayer(player);
+    return true;
+}
+```
 
 > **If you test HLS:** a stream that is slowly starved of packets is a different test from a cut connection. Do both.
 
@@ -1021,6 +1558,20 @@ The app freezes / ANRs when the **system font size** is changed while it is runn
 **What helped**
 
 Settle the font scale before the screen is built, not while it is being rebuilt. The app sizes its own text, so it does not need the system multiplier.
+
+```csharp
+protected override void AttachBaseContext(Context? @base)
+{
+    // FontScale isn't in ConfigurationChanges, so pin it to 1.0 at the base
+    // context rather than reading it back through the live Resources getter.
+    if (@base?.Resources?.Configuration is { } baseConfig && baseConfig.FontScale != 1.0f)
+    {
+        var cfg = new Configuration(baseConfig) { FontScale = 1.0f };
+        @base = @base.CreateConfigurationContext(cfg);
+    }
+    base.AttachBaseContext(@base);
+}
+```
 
 ---
 
@@ -1109,6 +1660,20 @@ On Android 8–12 (API 26–32), posting notifications does not require any runt
 
 The rule: gate the runtime permission request on the API level.
 
+```csharp
+// Only prompt for notification permission on Android 13+
+if (Build.VERSION.SdkInt >= BuildVersionCodes.Tiramisu)
+{
+    if (ContextCompat.CheckSelfPermission(this, Manifest.Permission.PostNotifications)
+        != Permission.Granted)
+    {
+        ActivityCompat.RequestPermissions(this,
+            new[] { Manifest.Permission.PostNotifications }, 0);
+    }
+}
+// Android 8–12: notifications work without any runtime prompt
+```
+
 The foreground service and media session notifications — used for background playback, Android Auto controls, and Bluetooth media buttons — work on all API levels from 26 onward without any user interaction, as long as the app has `FOREGROUND_SERVICE` in the manifest.
 
 #### Storage and directory access — three different behaviors
@@ -1125,13 +1690,70 @@ Android storage access has gone through three distinct models across the support
 
 Writing files to `Downloads/RadioAndroid/` on Android 8–9 requires `WRITE_EXTERNAL_STORAGE` to be both declared in the manifest and granted at runtime. Without this, `File.Create()` on a public path silently fails or throws.
 
+Manifest:
+
+```xml
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+    android:maxSdkVersion="28" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+    android:maxSdkVersion="28" />
+```
+
+Runtime request in `MainActivity.OnCreate()`:
+
+```csharp
+if (Build.VERSION.SdkInt <= BuildVersionCodes.P) // API 28 = Android 9
+{
+    var permissions = new[]
+    {
+        Manifest.Permission.WriteExternalStorage,
+        Manifest.Permission.ReadExternalStorage
+    };
+    if (permissions.Any(p =>
+        ContextCompat.CheckSelfPermission(this, p) != Permission.Granted))
+    {
+        ActivityCompat.RequestPermissions(this, permissions, 0);
+    }
+}
+```
+
 **Android 10+ (API 29+): MediaStore replaces direct file writes**
 
 On Android 10 and above, writing to public directories (`Downloads`, `Music`, etc.) requires using the `MediaStore` API. Direct `File.Create()` on those paths fails even with the old permission declared.
 
+```csharp
+// Android 10+ — write via MediaStore
+var contentValues = new ContentValues();
+contentValues.Put(MediaStore.IMediaColumns.DisplayName, fileName);
+contentValues.Put(MediaStore.IMediaColumns.MimeType, "text/plain");
+contentValues.Put(MediaStore.IMediaColumns.RelativePath,
+    Android.OS.Environment.DirectoryDownloads + "/RadioAndroid/PLS");
+
+var uri = ContentResolver!.Insert(
+    MediaStore.Downloads.ExternalContentUri, contentValues)!;
+
+using var stream = ContentResolver.OpenOutputStream(uri);
+// write content to stream
+```
+
 **Creating the `Downloads/RadioAndroid/` folder structure**
 
 On Android 8–9, folders must be created explicitly with `Directory.CreateDirectory()` after storage permission is granted. On Android 10+, MediaStore creates the target path automatically when the first file is inserted.
+
+```csharp
+private static void EnsureAppFolders()
+{
+    if (Build.VERSION.SdkInt > BuildVersionCodes.P) return; // API 29+ uses MediaStore
+
+    var root = Path.Combine(
+        Android.OS.Environment.GetExternalStoragePublicDirectory(
+            Android.OS.Environment.DirectoryDownloads)!.AbsolutePath,
+        "RadioAndroid");
+
+    Directory.CreateDirectory(Path.Combine(root, "PLS")); // playlist files
+    Directory.CreateDirectory(Path.Combine(root, "EQ"));  // equalizer presets
+}
+```
 
 **Why not use app-private storage on all versions?**
 
@@ -1320,6 +1942,72 @@ The app ships with six preset background colour skins plus a fully user-designed
 
 MAUI gives the building blocks: `LinearGradientBrush` for the background, `GraphicsView` with `IDrawable` for the pattern.
 
+### How the gradient is applied
+
+```csharp
+// Skeleton — structure only, no implementation details
+
+// 1. Data model stored as JSON
+record SkinPreset(string StartHex, string EndHex, string DotsArgbHex /*, optional VU block */);
+
+// 2. Singleton service — survives page navigation
+class SkinService
+{
+    public static SkinService Instance { get; } = new();
+    public SkinPreset Current { get; private set; } = /* default */;
+
+    // Called by every page on OnAppearing and by the slider handlers
+    public void Apply(SkinPreset preset, ContentPage target) { /* ... */ }
+
+    // Persist / restore
+    public Task SavePresetAsync(string name, SkinPreset preset) { /* ... */ }
+    public Task<SkinPreset?> LoadPresetAsync() { /* ... */ }
+}
+
+// 3. Dot-pattern drawable — registered as a static singleton in XAML
+class BgDotsDrawable : IDrawable
+{
+    public static readonly BgDotsDrawable Instance = new();
+    public Color DotsColor { get; set; }   // set by SkinService
+
+    public void Draw(ICanvas canvas, RectF dirtyRect)
+    {
+        // iterate grid positions, canvas.FillCircle(...)
+    }
+}
+
+// 4. Applying a skin at runtime (called from SkinService.Apply)
+void ApplySkin(ContentPage page, SkinPreset preset)
+{
+    page.Background = new LinearGradientBrush
+    {
+        StartPoint = new Point(0, 0),
+        EndPoint   = new Point(1, 1),
+        GradientStops =
+        {
+            new GradientStop { Color = Color.FromArgb(preset.StartHex), Offset = 0f },
+            new GradientStop { Color = Color.FromArgb(preset.EndHex),   Offset = 1f },
+        }
+    };
+    BgDotsDrawable.Instance.DotsColor = /* parse preset.DotsArgbHex */;
+    // trigger redraw of GraphicsView
+}
+```
+
+### Custom skin editor flow
+
+```csharp
+// Skeleton — slider handler, no implementation details
+void OnCustomSkinSliderChanged(object sender, ValueChangedEventArgs e)
+{
+    if (_suppressSliderUpdate) return;  // guard during preset load
+
+    var preset = BuildPresetFromSliders();  // read all 10 slider values
+    SkinService.Instance.Apply(preset, this);
+    RefreshPreviewStrip(preset);            // live preview Border
+}
+```
+
 ---
 
 ## 📊 VU Meter — Architecture Guide
@@ -1357,7 +2045,56 @@ does not measure the sound.
 
 Horizontal bars, vertical bars, oscilloscope, LED graph and LED banner, each in nine colour themes. A swipe across the meter changes the style, a tap changes the colours, and a switch in the drawer turns the meter off.
 
+```csharp
+// Skeleton — IDrawable contract for any VU mode
+class VuHorizontalDrawable : IDrawable
+{
+    public float[] Bands { get; set; } = new float[5];
+    public int ThemeIndex { get; set; }
+
+    public void Draw(ICanvas canvas, RectF rect)
+    {
+        var palette = VuPalettes.Get(ThemeIndex);  // returns low/mid/high Colors
+        for (int i = 0; i < Bands.Length; i++)
+        {
+            var color = palette.Lerp(Bands[i]);    // map 0..1 energy → Color
+            // canvas.FillRectangle(...)            // draw one band bar
+        }
+    }
+}
+
+// Switching modes (swipe handler)
+void SetVuMode(int modeIndex)
+{
+    VuHorizontalLayout.IsVisible   = modeIndex == 0;
+    VuVerticalView.IsVisible       = modeIndex == 1;
+    VuOscilloscopeView.IsVisible   = modeIndex == 2;
+    VuLedView.IsVisible            = modeIndex == 3;
+    VuBannerView.IsVisible         = modeIndex == 4;
+    _settings.VuMode = modeIndex;
+}
+```
+
 Everything is drawn with MAUI's own `GraphicsView` and `IDrawable`, without images and without a graphics library. The meter is decoration, so it must stay cheap: no extra package, no extra permission, no effect on the sound.
+
+**Colour themes**
+
+```csharp
+// Skeleton — palette lookup only
+static class VuPalettes
+{
+    // 8 palettes × 3 stops each — actual colour values not published
+    static readonly Color[][] _palettes = { /* ... */ };
+
+    public static VuPalette Get(int index) => new(_palettes[index % _palettes.Length]);
+}
+
+struct VuPalette(Color[] stops)
+{
+    // Returns interpolated Color for a normalised energy level 0..1
+    public Color Lerp(float t) { /* linear blend between stops */ }
+}
+```
 
 ---
 
